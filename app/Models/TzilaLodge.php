@@ -9,6 +9,6 @@ class TzilaLodge extends Model
 {
     use HasFactory;
 
-    public $table = 'tzila_lodges';
+    public $table = 'tzila_lodge';
 
 }
