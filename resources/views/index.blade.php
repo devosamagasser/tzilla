@@ -5,42 +5,21 @@
 
         <div class="carousel-inner">
 
-            <div class="carousel-item active">
+            @foreach ($data['banners'] as $key => $item)
+
+            <div class="carousel-item {{$key == 0 ? "active" : ""}}">
                 <a href="{{ route('tzila-bahareya') }}">
                     <div class="overlay-gradient">
-                        <img class="d-block w-100 sliderImg" src="assets/images/slider1.jpg" alt="Slide">
+                        <img class="d-block w-100 sliderImg" src="{{asset($item->images)}}" alt="Slide">
                     </div>
                     <div class="slider-text">
-                        <p class="slide-title">Tzila Bahariya</p>
-                        <p class="slide-subtitle">An exquisite Ecofriendly Gateway</p>
+                        <p class="slide-title">{{$item->title}}</p>
+                        <p class="slide-subtitle">{{$item->body}}</p>
                     </div>
                 </a>
             </div>
+            @endforeach
 
-            <div class="carousel-item">
-                <a href="{{ route('tzila-camp') }}">
-                    <div class="overlay-gradient">
-                        <img class="d-block w-100 sliderImg" src="assets/images/camp-head.jpg" alt="Slide">
-                    </div>
-                    <div class="slider-text">
-                        <p class="slide-title">Tzila Camp</p>
-                        <p class="slide-subtitle side-title-gold w-75">Your ultimate glamping experience in the desert
-                        </p>
-                    </div>
-                </a>
-            </div>
-
-            <div class="carousel-item">
-                <a href="{{ route('tzila-lodge') }}">
-                    <img class="d-block w-100 sliderImg" src="assets/images/lodge-head.jpg" alt="Slide">
-                    <div class="slider-text">
-                        <p class="slide-title">Tzila Lodge</p>
-                        <p class="slide-subtitle side-title-green w-75">Your rustic escape in the heart of Fayoum’s
-                            Tunis Village
-                        </p>
-                    </div>
-                </a>
-            </div>
 
         </div>
         <a class="carousel-control-prev gold-arrow" href="#carouselExampleControls" role="button" data-slide="prev">
@@ -54,116 +33,22 @@
     </div>
     <main>
         <div class="container">
+            @foreach ($data['home'] as $item)
             <div class="section-space-top-100">
                 <div class="row justify-content-center align-items-center my-3">
                     <div class="col-md-6 mobile-spacing">
-                        <p class="side-double-line-blue side-title-darkBlue">Tzila <span
-                                class="side-title-lightBlue">Bahariya</span></p>
-                        <p class="medium-blue-text">Located 350km on the Cairo-Bahariya road; Tzila Bahariya originated
-                            in 2006
-                            under the name of Sands Bahariya Hotel. This exquisite place will introduce you to cities of
-                            ancient
-                            wonder throughout the Bahariya Oasis while making you feel at home in an ecological
-                            paradise.</p>
-                        <p class="medium-blue-text">Tzila Bahariya is an ecologically-friendly travel destination with
-                            an experience
-                            that embraces the local heritage while promoting water conservation, energy efficiency, and
-                            the recycling
-                            of the resort’s products.</p>
-                        <p class="medium-blue-text">Building architecture, interior decoration and land construction
-                            are made from
-                            indigenous materials that are harmonious with the traditional lifestyle of the breathtaking
-                            Western
-                            Desert. 36 acres of relaxing greenery and rolling hills, and a water spring that supplies
-                            the lodge with
-                            underground water filtered by an age old purifying mechanism.</p>
-                        <a href="{{ route('tzila-bahareya') }}"><button class="side-blue-btn my-3 animated-btn">Explore Now
-                                <span class="animated-arrow">&#8594;</span></button></a>
-
-                    </div>
-                    <div class="col-md-6">
-                        <img src="assets/images/pic.jpg" class="side-img w-100">
-                    </div>
-                </div>
-            </div>
-
-            <div class="section-space-top-100">
-                <div class="row justify-content-center align-items-center my-3">
-                    <div class="col-md-6 mobile-side mobile-spacing">
-                        <p class="side-double-line-green side-title-darkBlue">Tzila <span
-                                class="side-title-green">Lodge</span></p>
-                        <p class="medium-blue-text">Pottery schools, shops, arts centers and locally made handicrafts
-                            make Tunis
-                            Village an intriguing location for anyone. Whether you’re escaping the busy life, looking
-                            for something
-                            different or simply uncovering the beauty of Fayoum, Tzila Lodge and Restaurant is the ideal
-                            base for your
-                            locally influenced journey. The fresh air, the non-existent noise and light pollution, the
-                            simplicity and
-                            friendliness of the locals all make the back to nature experience so surreal. Tzila Lodge,
-                            the second
-                            oldest building in Tunis Village, was renovated multiple times along its forty-five years.
-                            Its
-                            architectural structure is designed to follow the ancestral Fayoum method of dome
-                            construction whilst
-                            meeting the requirements of modern day life thus adding a spice of culture to your stay.</p>
-                        <a href="{{ route('tzila-lodge') }}"><button class="side-green-btn my-3 animated-btn">Explore Now
-                                <span class="animated-arrow">&#8594;</span></button></a>
-                    </div>
-                    <div class="col-md-6">
-                        <img src="assets/images/pic2.jpg" class="side-img w-100">
-                    </div>
-                    <div class="col-md-6 desktop-side">
-                        <p class="side-double-line-green side-title-darkBlue">Tzila <span
-                                class="side-title-green">Lodge</span></p>
-                        <p class="medium-blue-text">Pottery schools, shops, arts centers and locally made handicrafts
-                            make Tunis
-                            Village an intriguing location for anyone. Whether you’re escaping the busy life, looking
-                            for something
-                            different or simply uncovering the beauty of Fayoum, Tzila Lodge and Restaurant is the ideal
-                            base for your
-                            locally influenced journey. The fresh air, the non-existent noise and light pollution, the
-                            simplicity and
-                            friendliness of the locals all make the back to nature experience so surreal. Tzila Lodge,
-                            the second
-                            oldest building in Tunis Village, was renovated multiple times along its forty-five years.
-                            Its
-                            architectural structure is designed to follow the ancestral Fayoum method of dome
-                            construction whilst
-                            meeting the requirements of modern day life thus adding a spice of culture to your stay.</p>
-                        <a href="{{ route('tzila-lodge') }}"><button class="side-green-btn my-3 animated-btn">Explore Now
-                                <span class="animated-arrow">&#8594;</span></button></a>
-                    </div>
-
-                </div>
-            </div>
-
-            <div class="section-space-top-100">
-                <div class="row justify-content-center align-items-center my-3">
-                    <div class="col-md-6 mobile-spacing">
-                        <p class="side-double-line-gold side-title-darkBlue">Tzila <span class="side-title-gold">Camp</span>
+                        <p class="side-double-line-gold side-title-darkBlue">{{$item->title}}
                         </p>
-                        <p class="medium-blue-text">For those looking for the ultimate desert experience, Tzila Camp is
-                            strategically located in the gorgeous dunes of Monqar Hill in Wadi el Rayan Protecterate.
-                            Its quiet and
-                            idyllic scenery make this spot the perfect place for those wanting to escape the busy city
-                            life, light and
-                            noise pollution to embrace nature and simply unwind. Our Camp is equipped to provide you
-                            with the utmost
-                            comfort through our glamping setup, authentic cuisines, friendly staff and onsite
-                            activities.</p>
-                        <p class="medium-blue-text">Note- A ticket is required to enter the protectorate. Protecterate
-                            tickets
-                            purchased separately at the entrance.</p>
+                        <p class="medium-blue-text">{{$item->body}}</p>
                         <a href="{{ route('tzila-camp') }}"><button class="side-gold-btn my-3 animated-btn">Explore Now
                                 <span class="animated-arrow">&#8594;</span></button></a>
                     </div>
                     <div class="col-md-6">
-                        <img src="assets/images/pic3.jpg" class="side-img w-100">
+                        <img src="{{asset($item->image)}}" class="side-img w-100">
                     </div>
                 </div>
             </div>
-
+            @endforeach
 
         </div>
 
