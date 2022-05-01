@@ -15,6 +15,8 @@ use Illuminate\Support\Facades\Route;
 
 
 Route::get('/',[App\Http\Controllers\HomeController::class,'index'])->name('home');
+Route::post('/contact',[App\Http\Controllers\HomeController::class,'contact'])->name('contact');
+Route::post('/booking',[App\Http\Controllers\HomeController::class,'booking'])->name('booking');
 Route::get('/events',[App\Http\Controllers\EventController::class,'index'])->name('events');
 Route::get('/gallery',[App\Http\Controllers\GalleryController::class,'index'])->name('gallery');
 Route::get('/who-we-are',[App\Http\Controllers\WhoWeAreController::class,'index'])->name('who-we-are');
