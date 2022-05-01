@@ -56,6 +56,6 @@ class HomeController extends Controller
 //        dd(trim($booking_data));
         $response = Http::get($booking_data);
 
-        return back()->with('success', 'Thank you for contacting me!');
+        return back()->with('success', 'Thank you for Booking me!');
     }
 }
