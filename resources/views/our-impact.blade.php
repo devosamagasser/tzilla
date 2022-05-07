@@ -5,7 +5,7 @@
         <div class="carousel-inner">
             <div class="carousel-item active">
                 <div class="overlay-gradient">
-                    <img class="d-block w-100 sliderImg" src="{{asset($data->banner)}}" alt="Slide">
+                    <img class="d-block w-100 sliderImg" src="{{asset('storage/'.$data->banner)}}" alt="Slide">
                 </div>
                 <div class="middle-slider-text">
                     <p class="slide-title text-center mb-0">Our Impact</p>
@@ -24,7 +24,7 @@
                         <p class="medium-blue-text">{{$data->first_body}}</p>
                     </div>
                     <div class="col-md-6">
-                        <img src="{{asset($data->first_image)}}" class="side-img w-100">
+                        <img src="{{asset('storage/'.$data->first_image)}}" class="side-img w-100">
                     </div>
                     <div class="col-md-6 desktop-side">
                         <p class="side-double-line-gold side-title-darkBlue"><span class="side-title-gold">Community</span>
@@ -45,7 +45,7 @@
                     </div>
 
                     <div class="col-md-6">
-                        <img src="{{asset($data->second_image)}}" class="side-img w-100">
+                        <img src="{{asset('storage/'.$data->second_image)}}" class="side-img w-100">
                     </div>
 
                 </div>
@@ -59,7 +59,7 @@
                         <p class="medium-blue-text">{{$data->third_body}}</p>
                     </div>
                     <div class="col-md-6">
-                        <img src="{{asset($data->third_image)}}" class="side-img w-100">
+                        <img src="{{asset('storage/'.$data->third_image)}}" class="side-img w-100">
                     </div>
                     <div class="col-md-6 desktop-side">
                         <p class="side-double-line-gold side-title-darkBlue"><span class="side-title-gold">Awareness</span>

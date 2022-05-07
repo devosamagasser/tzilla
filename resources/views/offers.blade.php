@@ -29,7 +29,7 @@
                             @foreach ($data['bahariya'] as $itme)
                                 <div class="item">
                                     <figure>
-                                        <img src="{{ asset($itme->image) }}" class="grid-img"
+                                        <img src="{{asset('storage/'.$itme->image) }}" class="grid-img"
                                             alt="Saharina Activity" />
                                         <figcaption>
                                             <p class="side-title-gold2 mt-4">{{ $itme->title }}</p>
@@ -61,7 +61,7 @@
                             @foreach ($data['lodge'] as $itme)
                                 <div class="item">
                                     <figure>
-                                        <img src="{{ asset($itme->image) }}" class="grid-img"
+                                        <img src="{{asset('storage/'.$itme->image) }}" class="grid-img"
                                             alt="Saharina Activity" />
                                         <figcaption>
                                             <p class="side-title-gold2 mt-4">{{ $itme->title }}</p>
@@ -92,7 +92,7 @@
                             @foreach ($data['camp'] as $itme)
                                 <div class="item">
                                     <figure>
-                                        <img src="{{ asset($itme->image) }}" class="grid-img"
+                                        <img src="{{asset('storage/'.$itme->image) }}" class="grid-img"
                                             alt="Saharina Activity" />
                                         <figcaption>
                                             <p class="side-title-gold2 mt-4">{{ $itme->title }}</p>

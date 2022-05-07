@@ -5,7 +5,7 @@
   <div class="carousel-inner">
     <div class="carousel-item active">
       <div class="overlay-gradient">
-        <img class="d-block w-100 sliderImg" src="{{asset($data->banner)}}" alt="Slide">
+        <img class="d-block w-100 sliderImg" src="{{asset('storage/'.$data->banner)}}" alt="Slide">
       </div>
       <div class="middle-slider-text">
         <div class=" text-center m-auto mb-4">
@@ -33,7 +33,7 @@
                 
             <a href="{{route('activities-bahareya')}}">
               <figure>
-                <img src="{{asset($item->image)}}" class="grid-img" alt="Saharina Activity"/>
+                <img src="{{asset('storage/'.$item->image)}}" class="grid-img" alt="Saharina Activity"/>
                 <figcaption>
                   <p class="side-title-gold2 mt-4">{{$item->title}}</p>
                 </figcaption>
@@ -58,7 +58,7 @@
                 
             <a href="{{route('activities-bahareya')}}">
               <figure>
-                <img src="{{asset($item->image)}}" class="grid-img" alt="Saharina Activity"/>
+                <img src="{{asset('storage/'.$item->image)}}" class="grid-img" alt="Saharina Activity"/>
                 <figcaption>
                   <p class="side-title-gold2 mt-4">{{$item->title}}</p>
                 </figcaption>

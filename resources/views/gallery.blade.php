@@ -50,7 +50,7 @@
                 <div class="row desktop-side mb-4">
                     @foreach ($galleries as $gallery)
                         <div class="col-md-4 mb-4">
-                            <img src="{{ asset($gallery->image) }}" class="w-100 shadow-1-strong m-0 gallery-side5"
+                            <img src="{{asset('storage/'.$gallery->image) }}" class="w-100 shadow-1-strong m-0 gallery-side5"
                                 alt="Boat on Calm Water" />
                         </div>
                     @endforeach
@@ -61,9 +61,9 @@
                     <div class="row mb-4">
                         @foreach ($galleries as $key => $gallery)
                             <div class="col-6">
-                                <img src="{{ asset($gallery->image) }}" class="w-100 shadow-1-strong mb-4 gallery-side2"
+                                <img src="{{asset('storage/'.$gallery->image) }}" class="w-100 shadow-1-strong mb-4 gallery-side2"
                                     alt="Waves at Sea" />
-                                <img src="{{ asset($gallery->image) }}" class="w-100 shadow-1-strong mb-4 gallery-side2"
+                                <img src="{{asset('storage/'.$gallery->image) }}" class="w-100 shadow-1-strong mb-4 gallery-side2"
                                     alt="Waves at Sea" />
 
                             </div>

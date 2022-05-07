@@ -4,7 +4,7 @@
     <div id="carouselExampleControls" class="carousel slide head-slider2">
         <div class="carousel-inner">
             <div class="carousel-item active">
-                <img class="d-block w-100 sliderImg" src="{{asset($data->banner)}}" alt="Slide">
+                <img class="d-block w-100 sliderImg" src="{{asset('storage/'.$data->banner)}}" alt="Slide">
                 <div class="slider-text">
                     <p class="slide-title">Tzila Lodge</p>
                     <p class="slide-subtitle side-title-green w-75">A rustic escape, in the heart of Fayoum</p>
@@ -24,7 +24,7 @@
                                 <span class="animated-arrow">&#8594;</span></button></a>
                     </div>
                     <div class="col-md-6">
-                        <img src="{{asset($data->rooms_image)}}" class="side-img w-100">
+                        <img src="{{asset('storage/'.$data->rooms_image)}}" class="side-img w-100">
                     </div>
                 </div>
             </div>
@@ -38,7 +38,7 @@
                       
                     </div>
                     <div class="col-md-6">
-                        <img src="{{asset($data->service_image)}}" class="side-img w-100">
+                        <img src="{{asset('storage/'.$data->service_image)}}" class="side-img w-100">
                     </div>
                     <div class="col-md-6 desktop-side">
                         <p class="side-double-line-green side-title-darkBlue">Lodge's <span class="side-title-green">Service
@@ -60,7 +60,7 @@
                                 Details <span class="animated-arrow">&#8594;</span></button></a>
                     </div>
                     <div class="col-md-6">
-                        <img src="{{asset($data->activities_image)}}" class="side-img w-100">
+                        <img src="{{asset('storage/'.$data->activities_image)}}" class="side-img w-100">
                     </div>
                 </div>
             </div>
@@ -75,7 +75,7 @@
                                 Details <span class="animated-arrow">&#8594;</span></button></a>
                     </div>
                     <div class="col-md-6">
-                        <img src="{{asset($data->dining_image)}}" class="side-img w-100">
+                        <img src="{{asset('storage/'.$data->dining_image)}}" class="side-img w-100">
                     </div>
                     <div class="col-md-6 desktop-side">
                         <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
@@ -96,31 +96,31 @@
 
                 <div class="row desktop-side">
                     <div class="col-md-6  mb-4 mb-lg-0">
-                        <img src="{{asset($data->right_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side1"
+                        <img src="{{asset('storage/'.$data->right_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side1"
                             alt="Boat" />
                     </div>
                     <div class="col-md-6  mb-4 mb-lg-0">
-                        <img src="{{asset($data->left_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side1"
+                        <img src="{{asset('storage/'.$data->left_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side1"
                             alt="Wintry" />
                     </div>
                 </div>
                 <div class="row desktop-side">
                     <div class="col-md-12">
-                        <img src="{{asset($data->big_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side4"
+                        <img src="{{asset('storage/'.$data->big_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side4"
                             alt="Waves" />
                     </div>
                 </div>
                 <div class="row desktop-side">
                     <div class="col-md-4">
-                        <img src="{{asset($data->first_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side3"
+                        <img src="{{asset('storage/'.$data->first_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side3"
                             alt="Boat" />
                     </div>
                     <div class="col-md-4">
-                        <img src="{{asset($data->midd_image)}}" class="w-100 shadow-1-strong m-0 gallery-side3"
+                        <img src="{{asset('storage/'.$data->midd_image)}}" class="w-100 shadow-1-strong m-0 gallery-side3"
                             alt="Boat" />
                     </div>
                     <div class="col-md-4">
-                        <img src="{{asset($data->second_image)}}" class="w-100 shadow-1-strong m-0 gallery-side3"
+                        <img src="{{asset('storage/'.$data->second_image)}}" class="w-100 shadow-1-strong m-0 gallery-side3"
                             alt="Boat" />
                     </div>
                 </div>
@@ -128,36 +128,36 @@
                 <div class="mobile-side">
                     <div class="row">
                         <div class="col-6">
-                            <img src="{{asset($data->right_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side2"
+                            <img src="{{asset('storage/'.$data->right_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side2"
                                 alt="Boat on Calm Water" />
                         </div>
                         <div class="col-6">
-                            <img src="{{asset($data->left_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side2"
+                            <img src="{{asset('storage/'.$data->left_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side2"
                                 alt="Wintry" />
                         </div>
                     </div>
 
                     <div class="row">
                         <div class="col-12 mb-4 mb-lg-0">
-                            <img src="{{asset($data->bit_image)}}" class="w-100 shadow-1-strong gallery-mid-img"
+                            <img src="{{asset('storage/'.$data->bit_image)}}" class="w-100 shadow-1-strong gallery-mid-img"
                                 alt="Mountains in the Clouds" />
                         </div>
                     </div>
 
                     <div class="row">
                         <div class="col-6">
-                            <img src="{{asset($data->first_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side2"
+                            <img src="{{asset('storage/'.$data->first_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side2"
                                 alt="Boat on Calm Water" />
                         </div>
                         <div class="col-6">
-                            <img src="{{asset($data->midd_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side2"
+                            <img src="{{asset('storage/'.$data->midd_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side2"
                                 alt="Boat on Calm Water" />
                         </div>
                     </div>
 
                     <div class="row">
                         <div class="col-12">
-                            <img src="{{asset($data->left_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side2"
+                            <img src="{{asset('storage/'.$data->left_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side2"
                                 alt="Boat on Calm Water" />
                         </div>
                     </div>
