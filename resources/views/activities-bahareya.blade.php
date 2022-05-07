@@ -36,7 +36,7 @@
      
         </div>
         <div class="col-md-6">
-          <img src="{{asset($data->offroading_image)}}" class="side-img w-100">
+          <img src="{{asset('storage/'.$data->offroading_image)}}" class="side-img w-100">
         </div>
         <div class="col-md-6 desktop-side">
           <p class="side-double-line-blue side-title-darkBlue">Offroading through <span class="side-title-lightBlue">the Black & White Desert</span></p>
