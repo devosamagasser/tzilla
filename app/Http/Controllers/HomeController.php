@@ -56,7 +56,7 @@ class HomeController extends Controller
 //        dd(trim($booking_data));
         $response = Http::get($booking_data);
        // $response = json_decode($response->getBody());
-        dd(json_decode($response));
+        dd($response);
         return back()->with('success', 'Thank you for Booking me!');
     }
 }
