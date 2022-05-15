@@ -63,7 +63,7 @@
                     <div class="col-lg-4 col-md-12 mb-4 mb-lg-0">
                         @foreach ($data['right_images'] as $image)
                         <img src="{{asset('storage/'.str_ireplace(['[', '"', ';', ']'], '', $image)) }}" class="w-100 shadow-1-strong mb-4 gallery-side1"
-                        alt="Boat on Calm Water" />
+                        alt="Home Gallery" />
 
                         @endforeach
                      
@@ -88,7 +88,7 @@
                     @foreach ($data['lower_images'] as $image)
                         <div class="col-md-3">
                             <img src="{{asset('storage/'.str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
-                                class="w-100 shadow-1-strong  m-0 gallery-side2" alt="Boat on Calm Water" />
+                                class="w-100 shadow-1-strong  m-0 gallery-side2" alt="Home Gallery" />
                         </div>
                     @endforeach
                 </div>
@@ -96,7 +96,7 @@
                     <div class="row">
                         <div class="col-6">
                             <img src="assets/images/Image-1.png" class="w-100 shadow-1-strong mb-4 gallery-side1"
-                                alt="Boat on Calm Water" />
+                                alt="Home Gallery" />
 
                             <img src="assets/images/Image1.png" class="w-100 shadow-1-strong  mb-4 gallery-side1"
                                 alt="Wintry Mountain Landscape" />
@@ -121,14 +121,14 @@
                     <div class="row">
                         <div class="col-6 mb-4">
                             <img src="assets/images/GettyImages-182131556_master.png"
-                                class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Boat on Calm Water" />
+                                class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Home Gallery" />
 
                             <img src="assets/images/slider2.png" class="w-100 shadow-1-strong mb-4 gallery-side2"
-                                alt="Boat on Calm Water" />
+                                alt="Home Gallery" />
                         </div>
                         <div class="col-6 mb-4">
                             <img src="assets/images/nariman-mesharrafa-P728LSy2GA8-unsplash.jpg"
-                                class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Boat on Calm Water" />
+                                class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Home Gallery" />
                             <img src="assets/images/3.png" class="w-100 shadow-1-strong mb-4 gallery-side2"
                                 alt="Waves at Sea" />
                         </div>

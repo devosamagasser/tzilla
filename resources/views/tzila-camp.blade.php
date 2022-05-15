@@ -26,7 +26,7 @@
                                 <span class="animated-arrow">&#8594;</span></button></a>
                     </div>
                     <div class="col-md-6">
-                        <img src="{{ asset('storage/' . 'storage/' . $data->tents_image) }}" class="side-img w-100">
+                        <img src="{{ asset('storage/' .$data->tents_image) }}" class="side-img w-100">
                     </div>
                 </div>
             </div>
