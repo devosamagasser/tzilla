@@ -152,7 +152,7 @@
                                 <div class="item">
                                     <img src="{{ asset('storage/' . $offer->image) }}" class="owl-slide-img">
                                     <div class="offer-caption">
-                                        <p class="offer-info">{{ $ffer->title }}</p>
+                                        <p class="offer-info">{{ $offer->title }}</p>
                                         <a href="{{ route('offers-inner') }}" class="caption-link">Book Now</a>
                                     </div>
                                 </div>
