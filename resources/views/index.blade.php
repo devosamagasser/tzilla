@@ -148,7 +148,7 @@
                     </div>
                     <div class="row">
                         <div class="owl-carousel owl-theme offers-carousel">
-                            @foreach ($offers as $offer)
+                            @foreach ($data['offers'] as $offer)
                                 <div class="item">
                                     <img src="{{ asset('storage/' . $offer->image) }}" class="owl-slide-img">
                                     <div class="offer-caption">
