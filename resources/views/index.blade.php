@@ -9,7 +9,7 @@
                 <div class="carousel-item {{ $key == 0 ? 'active' : '' }}">
                     <a href="{{ route('tzila-bahareya') }}">
                         <div class="overlay-gradient">
-                            <img class="d-block w-100 sliderImg" src="{{asset('storage/'.$item->images) }}" alt="Slide">
+                            <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . $item->images) }}" alt="Slide">
                         </div>
                         <div class="slider-text">
                             <p class="slide-title">{{ $item->title }}</p>
@@ -44,7 +44,7 @@
                                     <span class="animated-arrow">&#8594;</span></button></a>
                         </div>
                         <div class="col-md-6">
-                            <img src="{{asset('storage/'.$item->image) }}" class="side-img w-100">
+                            <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
                         </div>
                     </div>
                 </div>
@@ -62,22 +62,21 @@
                 <div class="row desktop-side">
                     <div class="col-lg-4 col-md-12 mb-4 mb-lg-0">
                         @foreach ($data['right_images'] as $image)
-                        <img src="{{asset('storage/'.str_ireplace(['[', '"', ';', ']'], '', $image)) }}" class="w-100 shadow-1-strong mb-4 gallery-side1"
-                        alt="Home Gallery" />
-
+                            <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
+                                class="w-100 shadow-1-strong mb-4 gallery-side1" alt="Home Gallery" />
                         @endforeach
-                     
+
                     </div>
 
                     <div class="col-lg-5 mb-4 mb-lg-0">
-                        <img src="{{asset('storage/'.$data['midd_image']) }}"
+                        <img src="{{ asset('storage/' . $data['midd_image']) }}"
                             class="w-100 shadow-1-strong gallery-mid-img" alt="Mountains in the Clouds" />
                     </div>
 
                     <div class="col-lg-3 mb-4 mb-lg-0">
 
                         @foreach ($data['lower_images'] as $image)
-                            <img src="{{asset('storage/'.str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
+                            <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
                                 class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Waves at Sea" />
                         @endforeach
 
@@ -87,7 +86,7 @@
 
                     @foreach ($data['lower_images'] as $image)
                         <div class="col-md-3">
-                            <img src="{{asset('storage/'.str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
+                            <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
                                 class="w-100 shadow-1-strong  m-0 gallery-side2" alt="Home Gallery" />
                         </div>
                     @endforeach
@@ -149,34 +148,15 @@
                     </div>
                     <div class="row">
                         <div class="owl-carousel owl-theme offers-carousel">
-                            <div class="item">
-                                <img src="assets/images/Group309.png" class="owl-slide-img">
-                                <div class="offer-caption">
-                                    <p class="offer-info">Get 10% Off on your first booking</p>
-                                    <a href="{{ route('offers-inner') }}" class="caption-link">Book Now</a>
+                            @foreach ($offers as $offer)
+                                <div class="item">
+                                    <img src="{{ asset('storage/' . $offer->image) }}" class="owl-slide-img">
+                                    <div class="offer-caption">
+                                        <p class="offer-info">{{ $ffer->title }}</p>
+                                        <a href="{{ route('offers-inner') }}" class="caption-link">Book Now</a>
+                                    </div>
                                 </div>
-                            </div>
-                            <div class="item">
-                                <img src="assets/images/Group310.png" class="owl-slide-img">
-                                <div class="offer-caption">
-                                    <p class="offer-info">It is a long established fact that a</p>
-                                    <a href="{{ route('offers-inner') }}" class="caption-link">Book Now</a>
-                                </div>
-                            </div>
-                            <div class="item">
-                                <img src="assets/images/Group311.png" class="owl-slide-img">
-                                <div class="offer-caption">
-                                    <p class="offer-info">Lorem ipsum dolor sit amet,</p>
-                                    <a href="{{ route('offers-inner') }}" class="caption-link">Book Now</a>
-                                </div>
-                            </div>
-                            <div class="item">
-                                <img src="assets/images/pic2.jpg" class="owl-slide-img">
-                                <div class="offer-caption">
-                                    <p class="offer-info">Get 10% Off on your first booking</p>
-                                    <a href="{{ route('offers-inner') }}" class="caption-link">Book Now</a>
-                                </div>
-                            </div>
+                            @endforeach
                         </div>
                     </div>
                 </div>

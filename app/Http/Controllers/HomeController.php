@@ -7,6 +7,7 @@ use App\Models\Home;
 use App\Models\Contact;
 use App\Models\HomeImage;
 use App\Models\HomeBanner;
+use App\Models\HomeOffer;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Http;
 
@@ -19,6 +20,7 @@ class HomeController extends Controller
         $data['banners'] = HomeBanner::get();
         $data['home'] = Home::get();
         $data['images'] = HomeImage::first();
+        $data['offers'] = HomeOffer::get();
         $data['lower_images'] = explode(",", $data['images']->lower_images);
         $data['right_images'] = explode(",", $data['images']->right_images);
         $data['left_images'] = explode(",", $data['images']->left_images);
