@@ -57,17 +57,17 @@
 
                 <div class="row">
                     <div class="col-md-6 col-6  mb-lg-0">
-                        <img src="{{$data->left_image}}" class="w-100 shadow-1-strong mb-4 gallery-side6"
+                        <img src="{{asset('storage/'.$data->left_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side6"
                             alt="Boat" />
                     </div>
                     <div class="col-md-6 col-6 mb-lg-0">
-                        <img src="{{$data->right_image}}" class="w-100 shadow-1-strong  mb-4 gallery-side6"
+                        <img src="{{asset('storage/'.$data->right_image)}}" class="w-100 shadow-1-strong  mb-4 gallery-side6"
                             alt="Wintry" />
                     </div>
                 </div>
                 <div class="row">
                     <div class="col-md-12">
-                        <img src="{{$data->lower_image}}" class="w-100 shadow-1-strong mb-4 gallery-mid-img2"
+                        <img src="{{asset('storage/'.$data->lower_image)}}" class="w-100 shadow-1-strong mb-4 gallery-mid-img2"
                             alt="Waves" />
                     </div>
                 </div>
