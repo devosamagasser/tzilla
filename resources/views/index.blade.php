@@ -39,7 +39,7 @@
                             <p class="side-double-line-gold side-title-darkBlue">{{ $item->title }}
                             </p>
                             <p class="medium-blue-text">{{ $item->body }}</p>
-                            <a href="{{ route('tzila-camp') }}"><button class="side-gold-btn my-3 animated-btn">Explore
+                            <a href="{{ $item->url }}"><button class="side-gold-btn my-3 animated-btn">Explore
                                     Now
                                     <span class="animated-arrow">&#8594;</span></button></a>
                         </div>
