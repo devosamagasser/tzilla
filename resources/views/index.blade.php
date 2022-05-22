@@ -77,7 +77,7 @@
 
                         @foreach ($data['lower_images'] as $image)
                             <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
-                                class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Waves at Sea" />
+                                class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Home Gallery" />
                         @endforeach
 
                     </div>
@@ -94,42 +94,28 @@
                 <div class="mobile-side">
                     <div class="row">
                         <div class="col-6">
-                            <img src="assets/images/Image-1.png" class="w-100 shadow-1-strong mb-4 gallery-side1"
-                                alt="Home Gallery" />
+                            @foreach ($data['right_images'] as $image)
+                                <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
+                                    class="w-100 shadow-1-strong mb-4 gallery-side1" alt="Home Gallery" />
+                            @endforeach
+                        </div>
 
-                            <img src="assets/images/Image1.png" class="w-100 shadow-1-strong  mb-4 gallery-side1"
-                                alt="Wintry Mountain Landscape" />
-                        </div>
-                        <div class="col-6">
-                            <img src="assets/images/pic.jpg" class="w-100 shadow-1-strong mb-4 gallery-side2"
-                                alt="Waves at Sea" />
-                            <img src="assets/images/Image3.png" class="w-100 shadow-1-strong mb-4 gallery-side2"
-                                alt="Waves at Sea" />
-                            <img src="assets/images/Image-3.png" class="w-100 shadow-1-strong mb-4 gallery-side2"
-                                alt="Waves at Sea" />
-                        </div>
                     </div>
 
                     <div class="row">
                         <div class="col-12 mb-4 mb-lg-0">
-                            <img src="assets/images/nariman-mesharrafa-w2iWGLvs9FI-unsplash.jpg"
-                                class="w-100 shadow-1-strong gallery-mid-img" alt="Mountains in the Clouds" />
+                            <img src="{{ asset('storage/' . $data['midd_image']) }}"
+                                class="w-100 shadow-1-strong gallery-mid-img" alt="Home Gallery" />
                         </div>
                     </div>
 
                     <div class="row">
                         <div class="col-6 mb-4">
-                            <img src="assets/images/GettyImages-182131556_master.png"
-                                class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Home Gallery" />
+                            @foreach ($data['lower_images'] as $image)
+                                <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
+                                    class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Home Gallery" />
+                            @endforeach
 
-                            <img src="assets/images/slider2.png" class="w-100 shadow-1-strong mb-4 gallery-side2"
-                                alt="Home Gallery" />
-                        </div>
-                        <div class="col-6 mb-4">
-                            <img src="assets/images/nariman-mesharrafa-P728LSy2GA8-unsplash.jpg"
-                                class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Home Gallery" />
-                            <img src="assets/images/3.png" class="w-100 shadow-1-strong mb-4 gallery-side2"
-                                alt="Waves at Sea" />
                         </div>
                     </div>
 
@@ -153,10 +139,11 @@
                                     <img src="{{ asset('storage/' . $offer->image) }}" class="owl-slide-img">
                                     <div class="offer-caption">
                                         <p class="offer-info">{{ $offer->title }}</p>
-                                        <a href="{{ route('offers-inner') }}" class="caption-link">Book Now</a>
+                                        <a href="{{ $offer->url }}" class="caption-link">Book Now</a>
                                     </div>
                                 </div>
                             @endforeach
+
                         </div>
                     </div>
                 </div>

@@ -25,11 +25,22 @@
                             </div>
                         </li>
                     </div>
-                    <div class="col-md-3 col-12">
+                    <div class="col-md-2 col-12">
                         <li class="nav-item mb-1 w-100">
                             <div class="input-group">
                                 <div class="select calendar-select">
                                     <input type="text" required name="date" placeholder="Check In - Out"
+                                        onfocus="(this.type='date')" class="form-control nav-selection-bar date-input"
+                                        data-date-format="dd-mm-yyyy">
+                                </div>
+                            </div>
+                        </li>
+                    </div> 
+                    <div class="col-md-2 col-12">
+                        <li class="nav-item mb-1 w-100">
+                            <div class="input-group">
+                                <div class="select calendar-select">
+                                    <input type="text" required name="departure" placeholder="Departure"
                                         onfocus="(this.type='date')" class="form-control nav-selection-bar date-input"
                                         data-date-format="dd-mm-yyyy">
                                 </div>
