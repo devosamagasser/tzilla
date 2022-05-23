@@ -59,24 +59,24 @@
                         <div class="row justify-content-center align-items-center my-3">
                             <div class="col-md-6 mobile-spacing">
                                 <p class="
-                                @if ($key == 0) 'side-double-line-blue'
+                                @if ($key == 0) side-double-line-blue
 
                         @elseif($key == 1)
-                        'side-double-line-green'
+                        side-double-line-green
                        @else
-                       'side-double-line-gold ' @endif
+                       side-double-line-gold @endif
 
                                 
                                 side-title-darkBlue">{{ $item->title }}
                                 </p>
                                 <p class="medium-blue-text">{{ $item->body }}</p>
                                 <a href="{{ $item->url }}"><button
-                                        class="@if ($key == 0) 'side-blue-btn'
+                                        class="@if ($key == 0) side-blue-btn
                         @elseif($key == 1)
 
-                        'side-green-btn'
+                        side-green-btn
                        @else
-                       'side-gold-btn' @endif my-3 animated-btn">Explore
+                       side-gold-btn @endif my-3 animated-btn">Explore
                                         Now
                                         <span class="animated-arrow">&#8594;</span></button></a>
                             </div>
