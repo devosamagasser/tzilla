@@ -32,22 +32,60 @@
     </div>
     <main>
         <div class="container">
-            @foreach ($data['home'] as $item)
-                <div class="section-space-top-100">
-                    <div class="row justify-content-center align-items-center my-3">
-                        <div class="col-md-6 mobile-spacing">
-                            <p class="side-double-line-gold side-title-darkBlue">{{ $item->title }}
-                            </p>
-                            <p class="medium-blue-text">{{ $item->body }}</p>
-                            <a href="{{ $item->url }}"><button class="side-gold-btn my-3 animated-btn">Explore
-                                    Now
-                                    <span class="animated-arrow">&#8594;</span></button></a>
-                        </div>
-                        <div class="col-md-6">
-                            <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
+            @foreach ($data['home'] as $key => $item)
+                @if ($item->url == 'right')
+                    <div class="section-space-top-100">
+                        <div class="row justify-content-center align-items-center my-3">
+                            <div class="col-md-6 mobile-side mobile-spacing">
+                                <p class="side-double-line-green side-title-darkBlue">{{ $item->title }}</span></p>
+                                <p class="medium-blue-text">{{ $item->body }}</p>
+                                <a href="{{ $item->url }}"><button class="side-green-btn my-3 animated-btn">Explore Now
+                                        <span class="animated-arrow">→</span></button></a>
+                            </div>
+                            <div class="col-md-6">
+                                <img src="ass{{ asset('storage/' . $item->image) }}" class="side-img w-100">
+                            </div>
+                            <div class="col-md-6 desktop-side">
+                                <p class="side-double-line-green side-title-darkBlue">{{ $item->title }}</p>
+                                <p class="medium-blue-text">{{ $item->body }}</p> <a href="{{ $item->url }}"><button
+                                        class="side-green-btn my-3 animated-btn">Explore Now <span
+                                            class="animated-arrow">→</span></button></a>
+                            </div>
+
                         </div>
                     </div>
-                </div>
+                @else
+                    <div class="section-space-top-100">
+                        <div class="row justify-content-center align-items-center my-3">
+                            <div class="col-md-6 mobile-spacing">
+                                <p class="
+                                @if ($key == 0) 'side-double-line-blue'
+
+                        @elseif($key == 1)
+                        'side-double-line-green'
+                       @else
+                       'side-double-line-gold ' @endif
+
+                                
+                                side-title-darkBlue">{{ $item->title }}
+                                </p>
+                                <p class="medium-blue-text">{{ $item->body }}</p>
+                                <a href="{{ $item->url }}"><button
+                                        class="@if ($key == 0) 'side-blue-btn'
+                        @elseif($key == 1)
+
+                        'side-green-btn'
+                       @else
+                       'side-gold-btn' @endif my-3 animated-btn">Explore
+                                        Now
+                                        <span class="animated-arrow">&#8594;</span></button></a>
+                            </div>
+                            <div class="col-md-6">
+                                <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
+                            </div>
+                        </div>
+                    </div>
+                @endif
             @endforeach
 
         </div>
