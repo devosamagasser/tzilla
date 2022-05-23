@@ -43,7 +43,7 @@
                                         <span class="animated-arrow">→</span></button></a>
                             </div>
                             <div class="col-md-6">
-                                <img src="ass{{ asset('storage/' . $item->image) }}" class="side-img w-100">
+                                <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
                             </div>
                             <div class="col-md-6 desktop-side">
                                 <p class="side-double-line-green side-title-darkBlue">{{ $item->title }}</p>
@@ -58,7 +58,8 @@
                     <div class="section-space-top-100">
                         <div class="row justify-content-center align-items-center my-3">
                             <div class="col-md-6 mobile-spacing">
-                                <p class="
+                                <p
+                                    class="
                                 @if ($key == 0) side-double-line-blue
 
                         @elseif($key == 1)
@@ -67,7 +68,8 @@
                        side-double-line-gold @endif
 
                                 
-                                side-title-darkBlue">{{ $item->title }}
+                                side-title-darkBlue">
+                                    {{ $item->title }}
                                 </p>
                                 <p class="medium-blue-text">{{ $item->body }}</p>
                                 <a href="{{ $item->url }}"><button

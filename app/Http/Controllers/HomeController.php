@@ -48,7 +48,7 @@ class HomeController extends Controller
         
         $date = new DateTime($request->departure);
         $departure = $date->format('d-m-Y');
-
+        dd($departure);
         if ($request->destination == 'tzila_bahariya') {
             $company = 540;
         } elseif ($request->destination == 'tzila_camp') {
