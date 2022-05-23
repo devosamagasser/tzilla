@@ -33,7 +33,7 @@
     <main>
         <div class="container">
             @foreach ($data['home'] as $key => $item)
-                @if ($item->url == 'right')
+                @if ($item->position == 'right')
                     <div class="section-space-top-100">
                         <div class="row justify-content-center align-items-center my-3">
                             <div class="col-md-6 mobile-side mobile-spacing">
