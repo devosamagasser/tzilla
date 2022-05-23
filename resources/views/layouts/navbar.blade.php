@@ -29,7 +29,7 @@
                         <li class="nav-item mb-1 w-100">
                             <div class="input-group">
                                 <div class="select calendar-select">
-                                    <input type="text" required name="date" placeholder="Arrive"
+                                    <input type="text" required name="date" placeholder="rrive"
                                         onfocus="(this.type='date')" class="form-control nav-selection-bar date-input"
                                         data-date-format="dd-mm-yyyy">
                                 </div>
@@ -54,11 +54,11 @@
                                     <select class="form-control nav-selection-bar pr-3" required name="adults_number"
                                         id="adultsNum" placeholder="Number of adults">
                                         <option disabled="true" selected="true">Number of adults</option>
-                                        <option>15</option>
-                                        <option>20</option>
-                                        <option>30</option>
-                                        <option>40</option>
-                                        <option>50</option>
+                                        <option>1</option>
+                                        <option>2</option>
+                                        <option>3</option>
+                                        <option>4</option>
+                                        <option>5</option>
                                     </select>
                                 </div>
                             </div>
