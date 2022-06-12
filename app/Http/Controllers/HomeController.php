@@ -6,9 +6,10 @@ use DateTime;
 use App\Models\Home;
 use App\Models\Contact;
 use App\Models\HomeImage;
-use App\Models\HomeBanner;
 use App\Models\HomeOffer;
+use App\Models\HomeBanner;
 use Illuminate\Http\Request;
+use App\Http\Requests\BookRequest;
 use Illuminate\Support\Facades\Http;
 
 
@@ -37,7 +38,7 @@ class HomeController extends Controller
         return back()->with('success', 'Thank you for contacting me!');
     }
 
-    public function booking(Request $request)
+    public function booking(BookRequest $request)
     {
         // dd($request->all());
         //Tzila Lodge: 541

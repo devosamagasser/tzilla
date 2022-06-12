@@ -1,14 +1,25 @@
 <nav class="navbar navbar-expand-sm navbar-dark fixed-top navi flex-column" id="navbar">
     <div class="navline1 w-100" id="navbarline">
         @if (Session::has('success'))
-        <div class="alert alert-success">
-            {{ Session::get('success') }}
-        </div>
-    @endif
+            <div class="alert alert-success">
+                {{ Session::get('success') }}
+            </div>
+        @endif
+        @if (count($errors) > 0)
+            <div class="alert alert-danger">
+                <ul>
+                    @foreach ($errors->all() as $error)
+                        <li>{{ $error }}</li>
+                    @endforeach
+                </ul>
+            </div>
+        @endif
         <form action="{{ route('booking') }}" method="POST">
             @csrf
             <div class="container w-100">
+
                 <ul class="navbar-nav justify-content-between my-3 w-100 align-items-center">
+
                     <div class="col-md-3 col-12">
                         <li class="nav-item mb-1 w-100">
                             <div class="input-group ">
@@ -29,18 +40,18 @@
                         <li class="nav-item mb-1 w-100">
                             <div class="input-group">
                                 <div class="select calendar-select">
-                                    <input type="text" required name="date" placeholder="Arrive"
+                                    <input type="text" required name="date" placeholder="Arrive" value="{{old('date')}}"
                                         onfocus="(this.type='date')" class="form-control nav-selection-bar date-input"
                                         data-date-format="dd-mm-yyyy">
                                 </div>
                             </div>
                         </li>
-                    </div> 
+                    </div>
                     <div class="col-md-2 col-12">
                         <li class="nav-item mb-1 w-100">
                             <div class="input-group">
                                 <div class="select calendar-select">
-                                    <input type="text" required name="departure" placeholder="Departure"
+                                    <input type="text" required name="departure" placeholder="Departure" value="{{old('departure')}}"
                                         onfocus="(this.type='date')" class="form-control nav-selection-bar date-input"
                                         data-date-format="dd-mm-yyyy">
                                 </div>
