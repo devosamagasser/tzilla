@@ -262,8 +262,7 @@
                     <div class="row mb-2">
                         <div class="col">
                             <label class="medium-dark-blue-text">What is your inquiry?</label>
-                            <textarea class="form-control" rows="5" id="comment" name="massage" required
-                                placeholder="Enter Your Paragraph..."></textarea>
+                            <textarea class="form-control" rows="5" id="comment" name="massage" required placeholder="Enter Your Paragraph..."></textarea>
                         </div>
                     </div>
                     <div class="row mb-2 my-5">
