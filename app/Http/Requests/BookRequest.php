@@ -24,7 +24,7 @@ class BookRequest extends FormRequest
     public function rules()
     {
         return [
-            'date' => 'required|after:tomorrow',
+            'date' => 'required|after:yasterday',
             'departure' => 'required|after:date',
             'destination' => 'required',
             'adults_number' => 'required',
