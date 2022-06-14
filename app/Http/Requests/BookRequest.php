@@ -30,4 +30,16 @@ class BookRequest extends FormRequest
             'adults_number' => 'required',
         ];
     }
+
+
+    /**
+     * @return array|string[]
+     */
+    public function messages(): array
+    {
+        return [
+            'date.after' => 'Please pick up a future date.',
+            'departure.after' => 'Please pick up a future date.',
+        ];
+    }
 }
