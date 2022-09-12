@@ -12,6 +12,7 @@ use App\Models\HomeBanner;
 use App\Models\RequestData;
 use Illuminate\Http\Request;
 use App\Http\Requests\BookRequest;
+use App\Models\Offer;
 use Illuminate\Support\Facades\Http;
 
 
@@ -23,9 +24,9 @@ class HomeController extends Controller
         $data['banners'] = HomeBanner::get();
         $data['home'] = Home::get();
         $data['galleries'] = Gallery::get();
-        $data['offers'] = HomeOffer::get();
+        $data['offers'] = Offer::get();
 
-        //dd($data);
+       // dd($data);
         // str_ireplace
         return view('index', compact('data'));
     }
