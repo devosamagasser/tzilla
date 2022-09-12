@@ -70,7 +70,7 @@
                         <p class="footer-title text-uppercase">Information</p>
                         <p class="mb-3 text-uppercase"><a href="{{ route('who-we-are') }}">Our Story</a></p>
                         <p class="mb-3 text-uppercase"><a href="{{ route('our-impact') }}">Our Impact</a></p>
-                        <p class="mb-3 text-uppercase"><a href="contact-us.html">Contact Us</a></p>
+                        <p class="mb-3 text-uppercase"><a href="{{route('contact-us')}}">Contact Us</a></p>
                         <p class="mb-3 text-uppercase"><a href="{{ route('offers') }}">Offers</a></p>
                         <p class="mb-3 text-uppercase"><a href="{{route('reservation-policy')}}">Reservation Policy</a>
                         </p>

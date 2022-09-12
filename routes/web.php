@@ -34,6 +34,7 @@ Route::get('/bahareya-rooms',[App\Http\Controllers\BahareyaRoomsController::clas
 Route::get('/camp-rooms',[App\Http\Controllers\CampRoomsController::class,'index'])->name('camp-rooms');
 Route::get('/send-request',[App\Http\Controllers\HomeController::class,'sendRequest'])->name('send.request');
 Route::get('/send',[App\Http\Controllers\HomeController::class,'send'])->name('send');
+Route::get('/contact-us',[App\Http\Controllers\HomeController::class,'contactUs'])->name('contact-us');
 
 
 

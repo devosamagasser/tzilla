@@ -82,12 +82,23 @@ class HomeController extends Controller
         return view('reservation-policy');
 
     }
-     public function sendRequest()
+     public function contactUs()
+    {
+        return view('contact-us');
+
+    } 
+      public function sendRequest()
     {
         return view('request');
 
     } 
-    public function send(Request $request)
+    public function sendContactUs(Request $request)
+    {
+        Con::create($request->all());
+
+        return back()->with('success', 'Thank you for contacting me!');
+    }
+        public function send(Request $request)
     {
         RequestData::create($request->all());
 
