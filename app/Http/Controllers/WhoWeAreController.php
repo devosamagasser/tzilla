@@ -11,7 +11,9 @@ class WhoWeAreController extends Controller
 
     public function index()
     {
-        $data = WhoWeAre::first();
+        $data['WhoWeAre'] = WhoWeAre::first();
+        $data['top'] = explode(",", $data['WhoWeAre']->top_images);
+        $data['down'] = explode(",", $data['WhoWeAre']->down_images);
       
         return view('who-we-are', compact('data'));
     }

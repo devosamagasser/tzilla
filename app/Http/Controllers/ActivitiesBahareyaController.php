@@ -11,7 +11,10 @@ class ActivitiesBahareyaController extends Controller
     public function index()
     {
         $data = ActivitiesBahareya::first();
-       // dd($data);
+
+      //  $array = explode("\n", $data->bahariya_extry);
+
+       // dd($array);
         return view('activities-bahareya', compact('data'));
     }
 }

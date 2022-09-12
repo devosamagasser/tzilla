@@ -9,8 +9,9 @@ class TzilaBahareyaController extends Controller
 
     public function index()
     {
-        $data = TzilaBahareya::first();
-      
+        $data['TzilaBahareya'] = TzilaBahareya::first();
+        $data['images'] = explode(",", $data['TzilaBahareya']->images);
+
         return view('tzila-bahareya', compact('data'));
     }
 }

@@ -1,75 +1,73 @@
 @extends('layouts.app')
 
 @section('content')
-    <div id="carouselExampleControls" class="carousel slide head-slider2">
-        <div class="carousel-inner">
-            <div class="carousel-item active">
-                <div class="overlay-gradient">
-                    <img class="d-block w-100 sliderImg" src="{{asset('storage/'.$data->banner)}}" alt="Slide">
+<div id="carouselExampleControls" class="carousel slide head-slider2">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="overlay-gradient">
+          <img class="d-block w-100 sliderImg" src="assets/images/impact-head.jpg" alt="Slide">
+        </div>
+        <div class="slider-text">
+          <p class="slide-title">Embracing</p>
+          <p class="side-subtitle">Unique Cultures</p>
+        </div>
+      </div>
+    </div>
+  </div>
+    <div class="contact-section">
+        <div class="section-space-yaxis-100">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-12 text-center">
+                        <p class="mid-title dark-blue-text">Community</p>
+                    </div>
                 </div>
-                <div class="middle-slider-text">
-                    <p class="slide-title text-center mb-0">Our Impact</p>
-                    <p class="slide-subtitle2 side-title-gold text-center">Embracing unique Cultures</p>
+                <div class="row align-items-center">
+                    <div class="col-md-12 text-center">
+                        <p class="dark-blue-text page-info">{{$data['ourImpact']->community}}.</p>
+                    </div>
+                </div>
+                <div class="row align-items-center">
+                    <div class="col-md-12 text-center pt-5">
+                        <p class="mid-title dark-blue-text">Sustainability</p>
+                    </div>
+                </div>
+                <div class="row align-items-center">
+                    <div class="col-md-12 text-center">
+                        <p class="dark-blue-text page-info">{{$data['ourImpact']->sustainability}}.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="owl-carousel owl-theme gallery-carousel">
+           @foreach ($data['images'] as $item)
+            <div class="item">
+                <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $item)) ?? ""}}" />
+            </div>
+            @endforeach
+        </div>
+
+
+        <div class="section-space-yaxis-100">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-12 text-center">
+                        <p class="mid-title dark-blue-text">Awareness</p>
+                    </div>
+                </div>
+                <div class="row align-items-center mb-5">
+                    <div class="col-md-12 text-center">
+                        <p class="dark-blue-text page-info">{{$data['ourImpact']->awareness}}.</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12 text-center">
+                        <img src="assets/images/pyramids-collection.svg" class="collection-pattern-icon" />
+                    </div>
                 </div>
             </div>
         </div>
+
     </div>
-    <main>
-        <div class="container">
-            <div class="section-space-top-100">
-                <div class="row justify-content-center align-items-center my-3">
-                    <div class="col-md-6 mobile-side">
-                        <p class="side-double-line-gold side-title-darkBlue"><span class="side-title-gold">Community</span>
-                        </p>
-                        <p class="medium-blue-text">{{$data->first_body}}</p>
-                    </div>
-                    <div class="col-md-6">
-                        <img src="{{asset('storage/'.$data->first_image)}}" class="side-img w-100">
-                    </div>
-                    <div class="col-md-6 desktop-side">
-                        <p class="side-double-line-gold side-title-darkBlue"><span class="side-title-gold">Community</span>
-                        </p>
-                        <p class="medium-blue-text">{{$data->first_body}}</p>
-                    </div>
-
-                </div>
-            </div>
-
-            <div class="section-space-top-100">
-                <div class="row justify-content-center align-items-center my-3">
-
-                    <div class="col-md-6">
-                        <p class="side-double-line-gold side-title-darkBlue"><span
-                                class="side-title-gold">Sustainability</span></p>
-                        <p class="medium-blue-text">"{{$data->first_body}}</p>
-                    </div>
-
-                    <div class="col-md-6">
-                        <img src="{{asset('storage/'.$data->second_image)}}" class="side-img w-100">
-                    </div>
-
-                </div>
-            </div>
-
-            <div class="section-space-yaxis-100">
-                <div class="row justify-content-center align-items-center my-3">
-                    <div class="col-md-6 mobile-side">
-                        <p class="side-double-line-gold side-title-darkBlue"><span class="side-title-gold">Awareness</span>
-                        </p>
-                        <p class="medium-blue-text">{{$data->third_body}}</p>
-                    </div>
-                    <div class="col-md-6">
-                        <img src="{{asset('storage/'.$data->third_image)}}" class="side-img w-100">
-                    </div>
-                    <div class="col-md-6 desktop-side">
-                        <p class="side-double-line-gold side-title-darkBlue"><span class="side-title-gold">Awareness</span>
-                        </p>
-                        <p class="medium-blue-text">{{$data->third_body}}</p>
-                    </div>
-
-                </div>
-            </div>
-
-
-    </main>
 @endsection

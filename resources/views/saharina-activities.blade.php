@@ -5,74 +5,105 @@
   <div class="carousel-inner">
     <div class="carousel-item active">
       <div class="overlay-gradient">
-        <img class="d-block w-100 sliderImg" src="{{asset('storage/'.$data->banner)}}" alt="Slide">
+        <img class="d-block w-100 sliderImg" src="assets/images/saharina-head.jpg" alt="Slide">
       </div>
       <div class="middle-slider-text">
         <div class=" text-center m-auto mb-4">
-          <img src="assets/images/saharina-logo.png" alt="Saharina Logo" class="slide-logo mb-4"  />
+          <img src="assets/images/saharina-ball.png" alt="Saharina Logo" class="slide-logo mb-4"  />
         </div>
         
-        <p class="text-center mt-2">{{$data->body}}</p>
+        <!-- <p class="text-center mt-2">We are pleased to announce our collaboration with Saharina Adventure Club, the go-to travel agency for accommodating all your adventurous and educational desires. Whether you’re one person, a group of friends and family, or a multinational corporation, Saharina will find the perfect itinerary tailored and customized specifically for your needs.</p> -->
       </div>
     </div>
   </div>
 </div>
-<main>
+    <div class="section-space-yaxis-100">
+        <div class="container">
+            <div class="row my-3 mb-4">
+                <div class="col-md-12 text-center">
+                    <img src="assets/images/saharina-text-logo.png" class="middle-logo" />
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-8 offset-md-2 text-center">
+                    <p class="dark-blue-text page-info">We are pleased to announce our collaboration with Saharina Adventure
+                        Club, the go-to travel agency for accommodating all your adventurous and educational desires.
+                        Whether you're one person, a group of friends and family, or a multinational corporation. Saharina
+                        will find the perfect itinerary tailed and customized specifically for your needs</p>
+                </div>
+            </div>
 
-  <div class="section-space-yaxis-100">
-    <div class="container">
-      <div class="row my-3 mb-4">
-        <div class="col-md-6">
-          <p class="side-double-line-blue side-title-darkBlue">Bahariya's Activities</p>
+            <div class="row mt-5">
+                <div class="col-md-4 offset-md-4">
+                    <div class="d-flex justify-content-between">
+                        <a href="{{ $data->facebook }}" class="bold-social"><i class="fab fa-facebook-f"></i></a>
+                        <a href="{{ $data->instagram }}" class="bold-social"><i class="fab fa-instagram"></i></a>
+                        <a href="{{ $data->youtube }}" class="bold-social"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="row my-5">
+                <div class="col-md-12 text-center">
+                    <a href="send-request.html"><button class="bold-btn">Send a Request</button></a>
+                </div>
+            </div>
         </div>
-      </div>
-      <div class="row">
-        <div class="col-md-12">
-          <div class="page-grid">
-            @foreach ($data->bahariyas as $item)
-                
-            <a href="{{route('activities-bahareya')}}">
-              <figure>
-                <img src="{{asset('storage/'.$item->image)}}" class="grid-img" alt="Saharina Activity"/>
-                <figcaption>
-                  <p class="side-title-gold2 mt-4">{{$item->title}}</p>
-                </figcaption>
-              </figure>
-            </a>
-            @endforeach
-
-            
-          </div>
-        </div>
-      </div>
-
-      <div class="row my-3 mb-4">
-        <div class="col-md-6">
-          <p class="side-double-line-green side-title-darkBlue">Fayoum Activities</p>
-        </div>
-      </div>
-      <div class="row">
-        <div class="col-md-12">
-          <div class="page-grid">
-            @foreach ($data->fayoums as $item)
-                
-            <a href="{{route('activities-bahareya')}}">
-              <figure>
-                <img src="{{asset('storage/'.$item->image)}}" class="grid-img" alt="Saharina Activity"/>
-                <figcaption>
-                  <p class="side-title-gold2 mt-4">{{$item->title}}</p>
-                </figcaption>
-              </figure>
-            </a>
-            @endforeach
-
-          </div>
-        </div>
-      </div>
-
     </div>
-  </div>
 
-
-</main>  
+    <img src="{{ asset('storage/' . $data->cover) }}" class="middle-image" />
+    <div class="section-space-yaxis-100">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 offset-md-2">
+                    <p class="dark-blue-text page-info">Explore all the activities that you can enjoy through all of Tzila
+                        locations</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <div class="item">
+                    <img src="{{ asset('storage/' . $data->bahareya) }}" class="owl-slide-img">
+                    <div class="activities-caption text-center">
+                        <p class="dark-blue-text page-info2 bold-font">Bahareya Oasis</p>
+                        <a href="activities-bahareya.html"><button class="side-blue-btn">View Activities</button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="item">
+                    <img src="{{ asset('storage/' . $data->fayoum) }}" class="owl-slide-img">
+                    <div class="activities-caption text-center">
+                        <p class="dark-blue-text page-info2 bold-font">Fayoum</p>
+                        <a href="activities-lodge.html"><button class="side-gold-btn">View Activities</button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="item">
+                    <img src="{{ asset('storage/' . $data->destinations) }}" class="owl-slide-img">
+                    <div class="activities-caption text-center">
+                        <p class="dark-blue-text page-info2 bold-font">Other Destinations</p>
+                        <a href="activities-camp.html"><button class="side-dark-blue-btn">View Activities</button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="section-space-yaxis-100">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <p class="side-subtitle-darkBlue mb-5">Who We Worked With</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 offset-md-3">
+                    <img src="{assets/images/sponsors.jpg}" class="w-100" />
+                </div>
+            </div>
+        </div>
+    </div>
 @endsection

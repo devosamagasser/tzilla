@@ -1,254 +1,130 @@
 @extends('layouts.app')
 
 @section('content')
-    <div id="carouselExampleControls" class="carousel slide head-slider2">
-        <div class="carousel-inner">
-            <div class="carousel-item active">
-                <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . $data->banner) }}" alt="Slide">
-                <div class="slider-text">
-                    <p class="slide-title">Tzila Lodge</p>
-                    <p class="slide-subtitle side-title-green w-75">A rustic escape, in the heart of Fayoum</p>
+<div id="carouselExampleControls" class="carousel slide head-slider2">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img class="d-block w-100 sliderImg" src="assets/images/lodge-head.jpg" alt="Slide" />
+        <div class="slider-text">
+          <p class="slide-title">Tzila Lodge</p>
+          <p class="slide-subtitle side-title-green w-75">The Heart Of Tunis Village, Fayoum</p>
+        </div>
+      </div>
+    </div>
+  </div>
+    <div class="section-space-yaxis-100">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <img src="assets/images/pyramids-icon.svg" class="pattern-icon mb-4" />
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 offset-md-3 text-center">
+                    <p class="dark-blue-text side-subtitle-darkBlue">Discover</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-8 offset-md-2 text-center">
+                    <p class="dark-blue-text page-info">{{ $data['TzilaLodge']->body }}</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <img src="assets/images/pyramids-icon.svg" class="reverse-pattern" />
                 </div>
             </div>
         </div>
     </div>
-    <main>
-        <div class="container">
-            <div class="section-space-top-100">
-                <div class="row justify-content-center align-items-center my-3">
-                    <div class="col-md-6 mobile-spacing">
-                        <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
-                                class="side-title-green">Rooms</span></p>
-                        <p class="medium-blue-text">{{ $data->rooms_body }}</p>
-                        <a href="{{ route('lodge-rooms') }}"><button class="side-green-btn my-3 animated-btn">View Details
-                                <span class="animated-arrow">&#8594;</span></button></a>
-                    </div>
-                    <div class="col-md-6">
-                        <img src="{{ asset('storage/' . $data->rooms_image) }}" class="side-img w-100">
-                    </div>
+    <div class="owl-carousel owl-theme gallery-carousel">
+        @foreach ($data['images'] as $item)
+            <div class="item">
+                <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $item)) ?? '' }}" />
+            </div>
+        @endforeach
+    </div>
+    <div class="container my-5">
+        <div class="row">
+            <div class="col-md-12 text-center">
+                <img src="assets/images/pyramids-collection2.svg" class="pattern-icon mt-5" />
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="section-space-top-100">
+            <div class="row justify-content-center align-items-center my-3">
+                <div class="col-md-6 mobile-spacing">
+                    <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
+                            class="side-title-green">Rooms</span></p>
+                    <p class="medium-blue-text">{{ $data['TzilaLodge']->rooms_body }}</p>
+                    <a href="{{ route('lodge-rooms') }}"><button class="side-green-btn my-3 animated-btn">View Details
+                            <span class="animated-arrow">&#8594;</span></button></a>
+                </div>
+                <div class="col-md-6">
+                    <img src="{{ asset('storage/' . $data['TzilaLodge']->rooms_image) }}" class="side-img w-100">
                 </div>
             </div>
-
-            <div class="section-space-top-100">
-                <div class="row justify-content-center align-items-center my-3">
-                    <div class="col-md-6 mobile-side mobile-spacing">
-                        <p class="side-double-line-green side-title-darkBlue">Lodge's <span class="side-title-green">Service
-                                & Facility</span></p>
-                        <p class="medium-blue-text">{{ $data->service_body }}</p>
-
-                    </div>
-                    <div class="col-md-6">
-                        <img src="{{ asset('storage/' . $data->service_image) }}" class="side-img w-100">
-                    </div>
-                    <div class="col-md-6 desktop-side">
-                        <p class="side-double-line-green side-title-darkBlue">Lodge's <span class="side-title-green">Service
-                                & Facility</span></p>
-                        <p class="medium-blue-text">{{ $data->service_body }}</p>
-
-                    </div>
-
-                </div>
-            </div>
-
-            <div class="section-space-top-100">
-                <div class="row justify-content-center align-items-center my-3">
-                    <div class="col-md-6">
-                        <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
-                                class="side-title-green">Activities</span></p>
-                        <p class="medium-blue-text">{{ $data->activities_body }}</p>
-                        <a href="{{ route('activities-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
-                                Details <span class="animated-arrow">&#8594;</span></button></a>
-                    </div>
-                    <div class="col-md-6">
-                        <img src="{{ asset('storage/' . $data->activities_image) }}" class="side-img w-100">
-                    </div>
-                </div>
-            </div>
-
-            <div class="section-space-top-100">
-                <div class="row justify-content-center align-items-center my-3">
-                    <div class="col-md-6 mobile-side mobile-spacing">
-                        <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
-                                class="side-title-green">Dining</span></p>
-                        <p class="medium-blue-text">{{ $data->dining_body }}</p>
-                        <a href="{{ route('eat_drink-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
-                                Details <span class="animated-arrow">&#8594;</span></button></a>
-                    </div>
-                    <div class="col-md-6">
-                        <img src="{{ asset('storage/' . $data->dining_image) }}" class="side-img w-100">
-                    </div>
-                    <div class="col-md-6 desktop-side">
-                        <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
-                                class="side-title-green">Dining</span></p>
-                        <p class="medium-blue-text">{{ $data->dining_body }}</p>
-                        <a href="{{ route('eat_drink-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
-                                Details <span class="animated-arrow">&#8594;</span></button></a>
-                    </div>
-
-                </div>
-            </div>
-
-
         </div>
 
-        <div class="section-space-yaxis-100">
-            <div class="container">
-
-                <div class="row desktop-side">
-                    <div class="col-md-6  mb-4 mb-lg-0">
-                        <img src="{{ asset('storage/' . $data->right_image) }}"
-                            class="w-100 shadow-1-strong mb-4 gallery-side1" alt="Boat" />
-                    </div>
-                    <div class="col-md-6  mb-4 mb-lg-0">
-                        <img src="{{ asset('storage/' . $data->left_image) }}"
-                            class="w-100 shadow-1-strong mb-4 gallery-side1" alt="Wintry" />
-                    </div>
-                </div>
-                <div class="row desktop-side">
-                    <div class="col-md-12">
-                        <img src="{{ asset('storage/' . $data->big_image) }}"
-                            class="w-100 shadow-1-strong mb-4 gallery-side4" alt="Waves" />
-                    </div>
-                </div>
-                <div class="row desktop-side">
-                    <div class="col-md-4">
-                        <img src="{{ asset('storage/' . $data->first_image) }}"
-                            class="w-100 shadow-1-strong mb-4 gallery-side3" alt="Boat" />
-                    </div>
-                    <div class="col-md-4">
-                        <img src="{{ asset('storage/' . $data->midd_image) }}"
-                            class="w-100 shadow-1-strong m-0 gallery-side3" alt="Boat" />
-                    </div>
-                    <div class="col-md-4">
-                        <img src="{{ asset('storage/' . $data->second_image) }}"
-                            class="w-100 shadow-1-strong m-0 gallery-side3" alt="Boat" />
-                    </div>
-                </div>
-
-                <div class="mobile-side">
-                    <div class="row">
-                        <div class="col-6">
-                            <img src="{{ asset('storage/' . $data->right_image) }}"
-                                class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Boat on Calm Water" />
-                        </div>
-                        <div class="col-6">
-                            <img src="{{ asset('storage/' . $data->left_image) }}"
-                                class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Wintry" />
-                        </div>
-                    </div>
-
-                    <div class="row">
-                        <div class="col-12 mb-4 mb-lg-0">
-                            <img src="{{ asset('storage/' . $data->bit_image) }}"
-                                class="w-100 shadow-1-strong gallery-mid-img" alt="Mountains in the Clouds" />
-                        </div>
-                    </div>
-
-                    <div class="row">
-                        <div class="col-6">
-                            <img src="{{ asset('storage/' . $data->first_image) }}"
-                                class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Boat on Calm Water" />
-                        </div>
-                        <div class="col-6">
-                            <img src="{{ asset('storage/' . $data->midd_image) }}"
-                                class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Boat on Calm Water" />
-                        </div>
-                    </div>
-
-                    <div class="row">
-                        <div class="col-12">
-                            <img src="{{ asset('storage/' . $data->left_image) }}"
-                                class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Boat on Calm Water" />
-                        </div>
-                    </div>
+        <div class="section-space-top-100">
+            <div class="row justify-content-center align-items-center my-3">
+                <div class="col-md-6 mobile-side mobile-spacing">
+                    <p class="side-double-line-green side-title-darkBlue">Lodge's <span class="side-title-green">Service
+                            & Facility</span></p>
+                    <p class="medium-blue-text">{{ $data['TzilaLodge']->service_body }}</p>
 
                 </div>
+                <div class="col-md-6">
+                    <img src="{{ asset('storage/' . $data['TzilaLodge']->service_image) }}" class="side-img w-100">
+                </div>
+                <div class="col-md-6 desktop-side">
+                    <p class="side-double-line-green side-title-darkBlue">Lodge's <span class="side-title-green">Service
+                            & Facility</span></p>
+                    <p class="medium-blue-text">{{ $data['TzilaLodge']->service_body }}</p>
 
+                </div>
 
             </div>
         </div>
 
-        <div class="contact-section d-flex align-items-center">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12 text-center">
-                        <p class="mid-title middle-single-line-green green-text">Contact Form</p>
-                    </div>
+        <div class="section-space-top-100">
+            <div class="row justify-content-center align-items-center my-3">
+                <div class="col-md-6">
+                    <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
+                            class="side-title-green">Activities</span></p>
+                    <p class="medium-blue-text">{{ $data['TzilaLodge']->activities_body }}</p>
+                    <a href="{{ route('activities-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
+                            Details <span class="animated-arrow">&#8594;</span></button></a>
                 </div>
-                <form action="{{ route('contact') }}" method="POST" class="contact-form my-3 mt-5">
-                    @csrf
-                    <div class="row mb-2">
-                        <div class="col">
-                            <label class="medium-dark-blue-text">First Name</label>
-                            <input type="text" class="form-control" required id="fname"
-                                placeholder="Enter Your First Name..." name="first_name">
-                        </div>
-                        <div class="col">
-                            <label class="medium-dark-blue-text">Last Name</label>
-                            <input type="text" class="form-control" required id="lname"
-                                placeholder="Enter Your Last Name..." name="last_name">
-                        </div>
-                    </div>
-                    <div class="row mb-2">
-                        <div class="col">
-                            <label class="medium-dark-blue-text">Email Address</label>
-                            <input type="email" class="form-control" required id="email"
-                                placeholder="Enter Your Email Address..." name="email">
-                        </div>
-                        <div class="col">
-                            <label class="medium-dark-blue-text">Mobile Number</label>
-                            <input type="text" class="form-control" required id="mobile"
-                                placeholder="Enter Your Mobile Number..." name="mobile">
-                        </div>
-                    </div>
-                    <div class="row mb-2">
-                        <div class="col">
-                            <label class="medium-dark-blue-text">Which Tzila?</label>
-                            <div class="contact-select">
-                                <select data-btn-class="btn-danger btn-block" name="type" required
-                                    class="form-control contact-selection-bar" id="destination"
-                                    placeholder="Enter Tzila Location">
-                                    <option disabled="true" selected="true">Enter Tzila Location</option>
-                                    <option>Tzila Bahariya</option>
-                                    <option>Tzila Camp</option>
-                                    <option>Tzila Lodge</option>
-                                </select>
-                            </div>
+                <div class="col-md-6">
+                    <img src="{{ asset('storage/' . $data['TzilaLodge']->activities_image) }}" class="side-img w-100">
+                </div>
+            </div>
+        </div>
 
-                        </div>
-                        <div class="col">
-                            <label class="medium-dark-blue-text">Subject</label>
-                            <div class="contact-select">
-                                <select data-btn-class="btn-danger btn-block" name="subject" required
-                                    class="form-control contact-selection-bar" id="destination"
-                                    placeholder="Enter Tzila Location">
-                                    <option disabled="true" selected="true">Enter Your Subject...</option>
-                                    <option>Reservation</option>
-                                    <option>Activities</option>
-                                    <option>Feedback</option>
-                                    <option>Complain</option>
-                                    <option>Special Requests & Events</option>
-                                </select>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="row mb-2">
-                        <div class="col">
-                            <label class="medium-dark-blue-text">What is your inquiry?</label>
-                            <textarea class="form-control" rows="5" id="comment" name="massage" required
-                                placeholder="Enter Your Paragraph..."></textarea>
-                        </div>
-                    </div>
-                    <div class="row mb-2 my-5">
-                        <div class="col text-center">
-                            <button class="mid-dark-blue-btn">Submit</button>
-                        </div>
-                    </div>
-                </form>
+        <div class="section-space-top-100">
+            <div class="row justify-content-center align-items-center my-3">
+                <div class="col-md-6 mobile-side mobile-spacing">
+                    <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
+                            class="side-title-green">Dining</span></p>
+                    <p class="medium-blue-text">{{ $data['TzilaLodge']->dining_body }}</p>
+                    <a href="{{ route('eat_drink-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
+                            Details <span class="animated-arrow">&#8594;</span></button></a>
+                </div>
+                <div class="col-md-6">
+                    <img src="{{ asset('storage/' . $data['TzilaLodge']->dining_image) }}" class="side-img w-100">
+                </div>
+                <div class="col-md-6 desktop-side">
+                    <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
+                            class="side-title-green">Dining</span></p>
+                    <p class="medium-blue-text">{{ $data['TzilaLodge']->dining_body }}</p>
+                    <a href="{{ route('eat_drink-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
+                            Details <span class="animated-arrow">&#8594;</span></button></a>
+                </div>
+
             </div>
         </div>
 
 
-
-    </main>
+    </div>
 @endsection

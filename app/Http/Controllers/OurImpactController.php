@@ -12,7 +12,9 @@ class OurImpactController extends Controller
 
     public function index()
     {
-        $data = OurImpact::first();
+        $data['ourImpact'] = OurImpact::first();
+        $data['images'] = explode(",", $data['ourImpact']->images);
+
       
         return view('our-impact', compact('data'));
     }

@@ -9,5 +9,4 @@ class Home extends Model
 {
     use HasFactory;
     public $table = 'home';
-
 }

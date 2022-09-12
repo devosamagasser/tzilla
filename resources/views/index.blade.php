@@ -2,23 +2,33 @@
 
 @section('content')
     <div id="carouselExampleControls" data-ride="carousel" class="carousel slide head-slider">
-
         <div class="carousel-inner">
 
-            @foreach ($data['banners'] as $key => $item)
-                <div class="carousel-item {{ $key == 0 ? 'active' : '' }}">
-                    <a href="{{ route('tzila-bahareya') }}">
-                        <div class="overlay-gradient">
-                            <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . $item->images) }}" alt="Slide">
-                        </div>
-                        <div class="slider-text">
-                            <p class="slide-title">{{ $item->title }}</p>
-                            <p class="slide-subtitle">{{ $item->body }}</p>
-                        </div>
-                    </a>
-                </div>
-            @endforeach
+            <div class="carousel-item active">
+                <a href="{{route('tzila-bahareya')}}">
+                    <div class="overlay-gradient">
+                        <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/slider1.jpg') }}" alt="Slide">
+                    </div>
 
+                </a>
+            </div>
+
+            <div class="carousel-item">
+                <a href="{{route('tzila-camp')}}">
+                    <div class="overlay-gradient">
+                        <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/camp-head.jpg') }}"
+                            alt="Slide">
+                    </div>
+
+                </a>
+            </div>
+
+            <div class="carousel-item">
+                <a href="{{route('tzila-lodge')}}">
+                    <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/lodge-head.jpg') }}" alt="Slide">
+
+                </a>
+            </div>
 
         </div>
         <a class="carousel-control-prev gold-arrow" href="#carouselExampleControls" role="button" data-slide="prev">
@@ -30,249 +40,151 @@
             <span class="sr-only">Next</span>
         </a>
     </div>
-    <main>
+
+    <div class="section-space-yaxis-50">
         <div class="container">
-            @foreach ($data['home'] as $key => $item)
-                @if ($item->position == 'right')
-                    <div class="section-space-top-100">
-                        <div class="row justify-content-center align-items-center my-3">
-                            <div class="col-md-6 mobile-side mobile-spacing">
-                                <p class="side-double-line-green side-title-darkBlue">{{ $item->title }}</span></p>
-                                <p class="medium-blue-text">{{ $item->body }}</p>
-                                <a href="{{ $item->url }}"><button class="side-green-btn my-3 animated-btn">Explore Now
-                                        <span class="animated-arrow">→</span></button></a>
-                            </div>
-                            <div class="col-md-6">
-                                <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
-                            </div>
-                            <div class="col-md-6 desktop-side">
-                                <p class="side-double-line-green side-title-darkBlue">{{ $item->title }}</p>
-                                <p class="medium-blue-text">{{ $item->body }}</p> <a href="{{ $item->url }}"><button
-                                        class="side-green-btn my-3 animated-btn">Explore Now <span
-                                            class="animated-arrow">→</span></button></a>
-                            </div>
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <img src="{{ asset('assets/images/pyramids-icon.svg') }}" class="pattern-icon mb-4" />
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 offset-md-3 text-center">
+                    <p class="dark-blue-text side-subtitle-darkBlue">Reconnect With Nature</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 offset-md-3 text-center">
+                    <p class="dark-blue-text page-info">Etiam facilisis ligula nec velit posuere egestas. Nunc
+                        dictum lectus sem, vel dignissim purus luctus quis. Vestibulum et ligula suscipit, hendrerit
+                        erat a, ultricies velit. Praesent convallis in lorem nec blandit. Phasellus a porta tellus.
+                        Suspendisse sagittis metus enim</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <img src="{{ asset('assets/images/pyramids-icon.svg') }}" class="reverse-pattern" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @foreach ($data['home'] as $key => $item)
+        @if ($key % 2 == 0)
+            <div class="container-fluid mr-0 pr-0">
+                <div class="section-space-top-100">
+                    <div class="row justify-content-center align-items-center my-3 mr-0">
+                        <div class="col-md-5 offset-md-1 mobile-spacing">
+                            <p class="side-double-line-blue side-title-darkBlue">Tzila <span
+                                    class="side-title-lightBlue">Bahariya</span></p>
+                            <p class="medium-blue-text">{{ $item->body }}.</p>
+                            <a href="{{route('tzila-bahareya')}}"><button class="side-blue-btn my-3 animated-btn">Explore Now
+                                    <span class="animated-arrow">&#8594;</span></button></a>
 
                         </div>
-                    </div>
-                @else
-                    <div class="section-space-top-100">
-                        <div class="row justify-content-center align-items-center my-3">
-                            <div class="col-md-6 mobile-spacing">
-                                <p
-                                    class="
-                                @if ($key == 0) side-double-line-blue
-
-                        @elseif($key == 1)
-                        side-double-line-green
-                       @else
-                       side-double-line-gold @endif
-
-                                
-                                side-title-darkBlue">
-                                    {{ $item->title }}
-                                </p>
-                                <p class="medium-blue-text">{{ $item->body }}</p>
-                                <a href="{{ $item->url }}"><button
-                                        class="@if ($key == 0) side-blue-btn
-                        @elseif($key == 1)
-
-                        side-green-btn
-                       @else
-                       side-gold-btn @endif my-3 animated-btn">Explore
-                                        Now
-                                        <span class="animated-arrow">&#8594;</span></button></a>
-                            </div>
-                            <div class="col-md-6">
-                                <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
-                            </div>
+                        <div class="col-md-5 offset-md-1 pr-md-0 mr-md-0">
+                            <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100" />
                         </div>
                     </div>
-                @endif
+                </div>
+            </div>
+        @else
+            <div class="section-space-top-100">
+                <div class="container-fluid ml-0 pl-0">
+
+                    <div class="row align-items-center my-3 ml-0">
+                        <div class="col-md-6 mobile-side mobile-spacing">
+                            <p class="side-double-line-green side-title-darkBlue">Tzila <span
+                                    class="side-title-green">Lodge</span>
+                            </p>
+                            <p class="medium-blue-text">{{ $item->body }}.</p>
+                            <a href="{{route('tzila-lodge')}}"><button class="side-green-btn my-3 animated-btn">Explore Now <span
+                                        class="animated-arrow">&#8594;</span></button></a>
+                        </div>
+                        <div class="col-md-5 offset-md-1 pl-md-0 ml-md-0">
+                            <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100" />
+                        </div>
+                        <div class="col-md-5 offset-md-1 desktop-side">
+                            <p class="side-double-line-green side-title-darkBlue">Tzila <span
+                                    class="side-title-green">Lodge</span>
+                            </p>
+                            <p class="medium-blue-text">{{ $item->body }}.</p>
+                            <a href="{{route('tzila-lodge')}}"><button class="side-green-btn my-3 animated-btn">Explore Now <span
+                                        class="animated-arrow">&#8594;</span></button></a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        @endif
+    @endforeach
+
+
+    <div class="section-space-top-100">
+
+        <div class="container">
+            <div class="row justify-content-between align-items-center">
+                <div class="col-md-12 text-center">
+                    <p class="side-subtitle-darkBlue">Our Gallery</p>
+                </div>
+            </div>
+            <div class="row mb-5">
+                <div class="col-md-12 text-center">
+                    <img src="{{ asset('assets/images/pyramids-icon.svg') }}" class="reverse-pattern" />
+                </div>
+            </div>
+
+        </div>
+        <div class="owl-carousel owl-theme gallery-carousel">
+            @foreach ($data['galleries'] as $image)
+                <div class="item">
+                    <img src="{{ 'storage/' . $image->image }}" />
+                </div>
             @endforeach
-
         </div>
 
-        <div class="section-space-top-100">
 
-            <div class="container">
-                <div class="row justify-content-between align-items-center my-5 mx-1">
-                    <p class="side-single-line-blue side-subtitle-darkBlue">Our Gallery</p>
-                    <a href="{{ route('gallery') }}" class="side-gold-link">See More</a>
+    </div>
+
+
+    <div class="section-space-yaxis-100">
+        <div class="container">
+            <div class="row mt-4">
+                <div class="col-md-12 text-center">
+                    <p class="side-subtitle-darkBlue">Offers</p>
                 </div>
-                <div class="row desktop-side">
-                    <div class="col-lg-4 col-md-12 mb-4 mb-lg-0">
-                        @foreach ($data['right_images'] as $image)
-                            <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
-                                class="w-100 shadow-1-strong mb-4 gallery-side1" alt="Home Gallery" />
-                        @endforeach
-
-                    </div>
-
-                    <div class="col-lg-5 mb-4 mb-lg-0">
-                        <img src="{{ asset('storage/' . $data['midd_image']) }}"
-                            class="w-100 shadow-1-strong gallery-mid-img" alt="Mountains in the Clouds" />
-                    </div>
-
-                    <div class="col-lg-3 mb-4 mb-lg-0">
-
-                        @foreach ($data['lower_images'] as $image)
-                            <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
-                                class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Home Gallery" />
-                        @endforeach
-
-                    </div>
-                </div>
-                <div class="row desktop-side">
-
-                    @foreach ($data['lower_images'] as $image)
-                        <div class="col-md-3">
-                            <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
-                                class="w-100 shadow-1-strong  m-0 gallery-side2" alt="Home Gallery" />
-                        </div>
-                    @endforeach
-                </div>
-                <div class="mobile-side">
-                    <div class="row">
-                        <div class="col-6">
-                            @foreach ($data['right_images'] as $image)
-                                <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
-                                    class="w-100 shadow-1-strong mb-4 gallery-side1" alt="Home Gallery" />
-                            @endforeach
-                        </div>
-
-                    </div>
-
-                    <div class="row">
-                        <div class="col-12 mb-4 mb-lg-0">
-                            <img src="{{ asset('storage/' . $data['midd_image']) }}"
-                                class="w-100 shadow-1-strong gallery-mid-img" alt="Home Gallery" />
-                        </div>
-                    </div>
-
-                    <div class="row">
-                        <div class="col-6 mb-4">
-                            @foreach ($data['lower_images'] as $image)
-                                <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
-                                    class="w-100 shadow-1-strong mb-4 gallery-side2" alt="Home Gallery" />
-                            @endforeach
-
-                        </div>
-                    </div>
-
-                </div>
-
             </div>
-
-        </div>
-
-        <div class="section-space-yaxis-100">
-            <div class="offers-section d-flex align-items-center">
-                <div class="container">
-                    <div class="row justify-content-between align-items-center my-5 mx-1">
-                        <p class="side-single-line-blue side-subtitle-darkBlue">Take A Look At Our Offers</p>
-                        <a href="{{ route('offers') }}" class="side-darkblue-link">See More</a>
-                    </div>
-                    <div class="row">
-                        <div class="owl-carousel owl-theme offers-carousel">
-                            @foreach ($data['offers'] as $offer)
-                                <div class="item">
-                                    <img src="{{ asset('storage/' . $offer->image) }}" class="owl-slide-img">
-                                    <div class="offer-caption">
-                                        <p class="offer-info">{{ $offer->title }}</p>
-                                        <a href="{{ $offer->url }}" class="caption-link">Book Now</a>
-                                    </div>
+            <div class="row mb-5">
+                <div class="col-md-12 text-center">
+                    <img src="{{ asset('assets/images/pyramids-icon.svg') }}" class="reverse-pattern" />
+                </div>
+            </div>
+            <div class="row mb-5">
+                <div class="col-md-6 offset-md-3 text-center">
+                    <p class="dark-blue-text page-info">Etiam facilisis ligula nec velit posuere egestas. Nunc
+                        dictum lectus sem, vel dignissim purus luctus quis. Vestibulum et ligula suscipit.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-10 offset-1">
+                    <div class="owl-carousel owl-theme offers-carousel">
+                        @foreach ($data['offers'] as $offer)
+                            <div class="item">
+                                <img src="{{ $offer->image }}" class="owl-slide-img">
+                                <div class="offer-caption">
+                                    <p class="offer-info dark-blue-text">{{ $offer->title }}</p>
+                                    <a href="{{ $offer->url }}" class="caption-link">Book Now &#x27F6;</a>
                                 </div>
-                            @endforeach
-
-                        </div>
+                            </div>
+                        @endforeach
                     </div>
                 </div>
             </div>
         </div>
+    </div>
 
-        <div class="contact-section d-flex align-items-center">
-            <div class="container">
-                @if (Session::has('success'))
-                    <div class="alert alert-success">
-                        {{ Session::get('success') }}
-                    </div>
-                @endif
-                <div class="row">
-                    <div class="col-md-12 text-center">
-                        <p class="mid-title side-single-line-mid-blue medium-dark-blue-text">Contact Form</p>
-                    </div>
-                </div>
-                <form action="{{ route('contact') }}" method="POST" class="contact-form my-3 mt-5">
-                    @csrf
-                    <div class="row mb-2">
-                        <div class="col">
-                            <label class="medium-dark-blue-text">First Name</label>
-                            <input type="text" class="form-control" required id="fname"
-                                placeholder="Enter Your First Name..." name="first_name">
-                        </div>
-                        <div class="col">
-                            <label class="medium-dark-blue-text">Last Name</label>
-                            <input type="text" class="form-control" required id="lname"
-                                placeholder="Enter Your Last Name..." name="last_name">
-                        </div>
-                    </div>
-                    <div class="row mb-2">
-                        <div class="col">
-                            <label class="medium-dark-blue-text">Email Address</label>
-                            <input type="email" class="form-control" required id="email"
-                                placeholder="Enter Your Email Address..." name="email">
-                        </div>
-                        <div class="col">
-                            <label class="medium-dark-blue-text">Mobile Number</label>
-                            <input type="text" class="form-control" required id="mobile"
-                                placeholder="Enter Your Mobile Number..." name="mobile">
-                        </div>
-                    </div>
-                    <div class="row mb-2">
-                        <div class="col">
-                            <label class="medium-dark-blue-text">Which Tzila?</label>
-                            <div class="contact-select">
-                                <select data-btn-class="btn-danger btn-block" name="type" required
-                                    class="form-control contact-selection-bar" id="destination"
-                                    placeholder="Enter Tzila Location">
-                                    <option disabled="true" selected="true">Enter Tzila Location</option>
-                                    <option>Tzila Bahariya</option>
-                                    <option>Tzila Camp</option>
-                                    <option>Tzila Lodge</option>
-                                </select>
-                            </div>
+    <div class="contact-section d-flex align-items-center">
 
-                        </div>
-                        <div class="col">
-                            <label class="medium-dark-blue-text">Subject</label>
-                            <div class="contact-select">
-                                <select data-btn-class="btn-danger btn-block" name="subject" required
-                                    class="form-control contact-selection-bar" id="destination"
-                                    placeholder="Enter Tzila Location">
-                                    <option disabled="true" selected="true">Enter Your Subject...</option>
-                                    <option>Reservation</option>
-                                    <option>Activities</option>
-                                    <option>Feedback</option>
-                                    <option>Complain</option>
-                                    <option>Special Requests & Events</option>
-                                </select>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="row mb-2">
-                        <div class="col">
-                            <label class="medium-dark-blue-text">What is your inquiry?</label>
-                            <textarea class="form-control" rows="5" id="comment" name="massage" required placeholder="Enter Your Paragraph..."></textarea>
-                        </div>
-                    </div>
-                    <div class="row mb-2 my-5">
-                        <div class="col text-center">
-                            <button class="mid-dark-blue-btn">Submit</button>
-                        </div>
-                    </div>
-                </form>
-            </div>
-        </div>
-
-    </main>
+        @include('layouts.contact')
+    </div>
 @endsection

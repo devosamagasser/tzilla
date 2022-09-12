@@ -1,4 +1,4 @@
-<nav class="navbar navbar-expand-sm navbar-dark fixed-top navi flex-column" id="navbar">
+{{-- <nav class="navbar navbar-expand-sm navbar-dark fixed-top navi flex-column" id="navbar">
     <div class="navline1 w-100" id="navbarline">
         @if (Session::has('success'))
             <div class="alert alert-success">
@@ -135,4 +135,4 @@
 
         </div>
     </div>
-</nav>
+</nav> --}}

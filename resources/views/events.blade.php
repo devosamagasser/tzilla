@@ -1,123 +1,101 @@
 @extends('layouts.app')
 
 @section('content')
-    <div id="carouselExampleControls" class="carousel slide head-slider2">
-        <div class="carousel-inner">
-            <div class="carousel-item active">
-                <div class="overlay-gradient">
-                    <img class="d-block w-100 sliderImg" src="{{asset('storage/'.$data->banner)}}" alt="Slide">
+<div id="carouselExampleControls" class="carousel slide head-slider2">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="overlay-gradient">
+          <img class="d-block w-100 sliderImg" src="assets/images/events-head.jpg" alt="Slide">
+        </div>
+        <!-- <div class="middle-slider-text">
+          <p class="slide-title text-center mb-0">Events</p>
+          <p class="slide-subtitle2 side-title-gold text-center">You imagine it, we create it</p>
+        </div> -->
+        <div class="slider-text">
+          <p class="slide-title">You Imagine It</p>
+          <p class="side-subtitle">We Create It</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+    <div class="section-space-yaxis-100">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <img src="assets/images/pyramids-icon.svg" class="pattern-icon mb-4" />
                 </div>
-                <div class="middle-slider-text">
-                    <p class="slide-title text-center mb-0">Events</p>
-                    <p class="slide-subtitle2 side-title-gold text-center">You imagine it, we create it</p>
+            </div>
+            <div class="row">
+                <div class="col-md-8 offset-md-2 text-center">
+                    <p class="dark-blue-text page-info">{{ $data['event']->title }}.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <img src="assets/images/pyramids-icon.svg" class="reverse-pattern" />
                 </div>
             </div>
         </div>
     </div>
 
-    <main>
+    <!-- <div class="section-space-top-100"> -->
 
-        <div class="container">
-            <div class="section-space-top-100">
-                <div class="row justify-content-center align-items-center my-3">
-                    <div class="col-md-12 text-center">
-                        <p class="dark-blue-text mid-title2 mb-0">Whether It Is</p>
-                        <p class="side-title-darkBlue">Wedding <span class="side-title-gold dot-shape">&bull;</span> Parties
-                            <span class="side-title-gold dot-shape">&bull;</span> Corporate</p>
-
-                    </div>
-                </div>
-
-                <div class="row my-3">
-                    <div class="col-md-10 offset-md-1 text-center">
-                        <p class="dark-blue-text mid-text">
-                            {{$data->title}}
-                    </div>
-
-                </div>
+    <div class="container">
+        <div class="row justify-content-between align-items-center">
+            <div class="col-md-12 text-center">
+                <p class="side-subtitle-darkBlue">Our Happy Customer</p>
             </div>
-
+        </div>
+        <div class="row mb-5">
+            <div class="col-md-12 text-center">
+                <img src="assets/images/pyramids-icon.svg" class="reverse-pattern" />
+            </div>
         </div>
 
+    </div>
+    <div class="owl-carousel owl-theme gallery-carousel">
+        @foreach ($data['images'] as $image)
+            <div class="item">
+                <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
+                    class="w-100 shadow-1-strong mb-4 gallery-side1" alt="Home Gallery" />
+            </div>
+        @endforeach
+    </div>
 
 
-        <div class="section-space-yaxis-100">
 
+    <div class="section-space-yaxis-100">
+        <div class="d-flex align-items-center">
             <div class="container">
-                <div class="row mb-4 desktop-side">
-                    <div class="col-md-4">
-                        <img src="{{asset('storage/'.$data->right_image)}}" class="w-100 shadow-1-strong m-0 gallery-side5"
-                            alt="Tzila Events" />
-                    </div>
-                    <div class="col-md-4">
-                        <img src="{{asset('storage/'.$data->midd_image)}}" class="w-100 shadow-1-strong m-0 gallery-side5"
-                            alt="Tzila Events" />
-                    </div>
-                    <div class="col-md-4">
-                        <img src="{{asset('storage/'.$data->left_image)}}" class="w-100 shadow-1-strong m-0 gallery-side5"
-                            alt="Tzila Events" />
+                <div class="row">
+                    <div class="col-md-12 text-center">
+                        <p class="side-subtitle-darkBlue">Upcoming Events</p>
                     </div>
                 </div>
-                <div class="row desktop-side">
-                    <div class="col-md-6 mb-4 mb-lg-0">
-                        <img src="{{asset('storage/'.$data->first_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side6" alt="Boat" />
-                    </div>
-                    <div class="col-md-6 mb-4 mb-lg-0">
-                        <img src="{{asset('storage/'.$data->second_image)}}" class="w-100 shadow-1-strong  mb-4 gallery-side6"
-                            alt="Wintry" />
+                <div class="row mb-5">
+                    <div class="col-md-6 offset-md-3 text-center">
+                        <p class="dark-blue-text page-info">Join us in all our upcoming events</p>
                     </div>
                 </div>
-                <div class="row desktop-side">
-                    <div class="col-md-12">
-                        <img src="{{asset('storage/'.$data->lower_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side1" alt="Waves" />
-                    </div>
-                </div>
-
-                <div class="mobile-side">
-                    <div class="row">
-                        <div class="col-6">
-                            <img src="{{asset('storage/'.$data->right_iamge)}}" class="w-100 shadow-1-strong mb-4 gallery-side2"
-                                alt="Boat on Calm Water" />
-                        </div>
-                        <div class="col-6">
-                            <img src="{{asset('storage/'.$data->midd_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side2"
-                                alt="Waves at Sea" />
-                        </div>
-                    </div>
-
-                    <div class="row">
-                        <div class="col-12 mb-4 mb-lg-0">
-                            <img src="{{asset('storage/'.$data->left_image)}}" class="w-100 shadow-1-strong gallery-mid-img"
-                                alt="Mountains in the Clouds" />
+                <div class="row">
+                    <div class="col-10 offset-1">
+                        <div class="owl-carousel owl-theme offers-carousel">
+                            @foreach ($data['upcoming_events'] as $item)
+                                <div class="item">
+                                    <img src="{{ asset('storage/' . $item->image) }}" class="owl-slide-img">
+                                    <div class="activities-caption text-center">
+                                        <p class="dark-blue-text page-info2 bold-font">{{ $item->title }}</p>
+                                        <p class="dark-blue-text">{{ $item->date }}</p>
+                                        <a href="activities-lodge.html"><button class="side-gold-btn">View
+                                                Activities</button></a>
+                                    </div>
+                                </div>
+                            @endforeach
                         </div>
                     </div>
-
-                    <div class="row">
-                        <div class="col-6">
-                            <img src="{{asset('storage/'.$data->first_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side2"
-                                alt="Waves at Sea" />
-
-                        </div>
-                        <div class="col-6">
-                            <img src="{{asset('storage/'.$data->second_image)}}" class="w-100 shadow-1-strong mb-4 gallery-side2"
-                                alt="Waves at Sea" />
-                        </div>
-                    </div>
-
-                    <div class="row">
-                        <div class="col-12 mb-4 mb-lg-0">
-                            <img src="{{asset('storage/'.$data->lower_image)}}" class="w-100 shadow-1-strong gallery-mid-img"
-                                alt="Mountains in the Clouds" />
-                        </div>
-                    </div>
-
-
                 </div>
             </div>
-
         </div>
-
-        <!-- </div> -->
-
-    </main>
+    </div>
 @endsection
