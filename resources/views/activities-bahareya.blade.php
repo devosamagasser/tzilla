@@ -5,11 +5,11 @@
     <div class="carousel-inner">
       <div class="carousel-item active">
         <div class="overlay-gradient">
-          <img class="d-block w-100 sliderImg" src="assets/images/saharina-head.jpg" alt="Slide">
+          <img class="d-block w-100 sliderImg" src="{{asset('assets/images/saharina-head.jpg')}}" alt="Slide">
         </div>
         <div class="middle-slider-text">
           <div class=" text-center m-auto mb-4">
-             <img src="assets/images/saharina-ball.png" alt="Saharina Logo" class="slide-logo mb-4"  />
+             <img src="{{asset('assets/images/saharina-ball.png')}}" alt="Saharina Logo" class="slide-logo mb-4"  />
           </div>
         </div>
       </div>
@@ -70,7 +70,7 @@
                     <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
                 </div>
                 <div class="col-md-5 offset-md-1 pr-md-0 mr-md-0">
-                    <img src="{{$data->bahariya_image}}" class="side-img w-100">
+                    <img src="{{asset('storage/'.$data->bahariya_image)}}" class="side-img w-100">
                 </div>
             </div>
         </div>
@@ -91,7 +91,7 @@
                     <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
                 </div>
                 <div class="col-md-5 offset-md-1 pl-md-0 ml-md-0">
-                    <img src="{{$data->djara_image}}" class="side-img w-100">
+                    <img src="{{asset('storage/'.$data->djara_image)}}" class="side-img w-100">
                 </div>
                 <div class="col-md-5 offset-md-1 desktop-side">
                     <p class="side-double-line-blue side-title-darkBlue">{{$data->djara_body}}</p>
@@ -125,7 +125,7 @@
                     <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
                 </div>
                 <div class="col-md-5 offset-md-1 pr-md-0 mr-md-0">
-                    <img src="{{$data->offroading_image}}" class="side-img w-100">
+                    <img src="{{asset('storage/'.$data->offroading_image)}}" class="side-img w-100">
                 </div>
             </div>
         </div>
