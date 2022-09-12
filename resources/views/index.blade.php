@@ -138,7 +138,7 @@
         <div class="owl-carousel owl-theme gallery-carousel">
             @foreach ($data['galleries'] as $image)
                 <div class="item">
-                    <img src="{{ 'storage/' . $image->image }}" />
+                    <img src="{{  asset('storage/' . $image->image)}}" />
                 </div>
             @endforeach
         </div>
