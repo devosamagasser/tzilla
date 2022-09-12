@@ -170,7 +170,7 @@
                     <div class="owl-carousel owl-theme offers-carousel">
                         @foreach ($data['offers'] as $offer)
                             <div class="item">
-                                <img src="{{ $offer->image }}" class="owl-slide-img">
+                                <img src="{{ asset('storage/'.$offer->image) }}" class="owl-slide-img">
                                 <div class="offer-caption">
                                     <p class="offer-info dark-blue-text">{{ $offer->title }}</p>
                                     <a href="{{ $offer->url }}" class="caption-link">Book Now &#x27F6;</a>
