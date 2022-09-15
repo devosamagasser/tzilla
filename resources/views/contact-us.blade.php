@@ -80,8 +80,8 @@
 
          <div class="row align-items-center">
           <div class="col text-center p-4">
-            <img src="assets/images/tele-icon.svg" class="pattern-icon mx-3" />
-            <img src="assets/images/envelope-icon.svg" class="pattern-icon mx-3" />
+            <img src="{{asset('assets/images/tele-icon.svg')}}" class="pattern-icon mx-3" />
+            <img src="{{asset('assets/images/envelope-icon.svg')}}" class="pattern-icon mx-3" />
           </div>
         </div>
 

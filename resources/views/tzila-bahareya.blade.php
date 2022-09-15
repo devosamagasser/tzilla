@@ -6,7 +6,7 @@
   <div class="carousel-inner">
     <div class="carousel-item active">
       <div class="overlay-gradient">
-        <img class="d-block w-100 sliderImg" src="assets/images/slide-head2.jpg" alt="Slide" />
+        <img class="d-block w-100 sliderImg" src="{{asset('assets/images/slide-head2.jpg')}}" alt="Slide" />
       </div>
       <div class="slider-text">
         <p class="slide-title">Tzila Bahariya</p>
@@ -19,7 +19,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-12 text-center">
-                    <img src="assets/images/pyramids-icon.svg" class="pattern-icon mb-4" />
+                    <img src="{{asset('assets/images/pyramids-icon.svg')}}" class="pattern-icon mb-4" />
                 </div>
             </div>
             <div class="row">
@@ -29,12 +29,12 @@
             </div>
             <div class="row">
                 <div class="col-md-8 offset-md-2 text-center">
-                    <p class="dark-blue-text page-info">{{ $data['TzilaBahareya']->body }}.</p>
+                    <p class="dark-blue-text page-info">{!! $data['TzilaBahareya']->body !!}.</p>
                 </div>
             </div>
             <div class="row">
                 <div class="col-md-12 text-center">
-                    <img src="assets/images/pyramids-icon.svg" class="reverse-pattern" />
+                    <img src="{{asset('assets/images/pyramids-icon.svg')}}" class="reverse-pattern" />
                 </div>
             </div>
         </div>
@@ -51,7 +51,7 @@
     <div class="container my-5">
         <div class="row">
             <div class="col-md-12 text-center">
-                <img src="assets/images/pyramids-collection2.svg" class="pattern-icon mt-5" />
+                <img src="{{asset('assets/images/pyramids-collection2.svg')}}" class="pattern-icon mt-5" />
             </div>
         </div>
     </div>

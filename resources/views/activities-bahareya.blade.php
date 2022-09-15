@@ -15,7 +15,7 @@
       </div>
       <!-- <div class="carousel-item active">
         <div class="overlay-gradient">
-          <img class="d-block w-100 sliderImg" src="assets/images/slide-head2.jpg" alt="Slide">
+          <img class="d-block w-100 sliderImg" src="{{asset('assets/images/slide-head2.jpg')}}" alt="Slide">
         </div>
         <div class="slider-text">
           <p class="slide-title">Tzila Bahariya</p>

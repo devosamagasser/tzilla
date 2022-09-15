@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use DateTime;
 use App\Models\Home;
+use App\Models\Offer;
 use App\Models\Contact;
 use App\Models\Gallery;
 use App\Models\HomeImage;
@@ -12,8 +13,9 @@ use App\Models\HomeBanner;
 use App\Models\RequestData;
 use Illuminate\Http\Request;
 use App\Http\Requests\BookRequest;
-use App\Models\Offer;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Redirect;
+use Illuminate\Support\Facades\Validator;
 
 
 class HomeController extends Controller
@@ -38,8 +40,23 @@ class HomeController extends Controller
         return back()->with('success', 'Thank you for contacting me!');
     }
 
-    public function booking(BookRequest $request)
+    public function booking(Request $request)
     {
+
+        $rules = array(
+            'from' => 'required|after:yesterday',
+            'to' => 'required|after:form',
+            'destination' => 'required',
+            'adults_number' => 'required',
+    );
+
+    $validator = Validator::make($request->all(), $rules);
+
+    if ($validator->fails())
+    {
+        //dd($validator);
+        return Redirect::to('/')->withInput()->withErrors($validator);
+    }
        // dd($request->all());
         //Tzila Lodge: 541
         //Baharia: 540

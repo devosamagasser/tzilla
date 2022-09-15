@@ -3,7 +3,7 @@
         <div class="row justify-content-between align-items-center">
             <div class="mobile-logo">
                 <a class="navbar-brand" href="{{ route('home') }}">
-                    <img src="assets/images/Hospitality.png" class="tzila-logo" />
+                    <img src="{{asset('assets/images/Hospitality.png" class="tzila-logo" />
                 </a>
             </div>
             <div>
@@ -114,6 +114,14 @@
                     <a class="nav-link mx-5 position-relative" href="#">
                         <button class="nav-btn d-md-block d-none book-btn">Book Now</button>
                         <div class="book-btn-expand">
+                            @if (count($errors) > 0)
+                            @foreach ($errors->all() as $error)
+                            <div class="alert alert-danger">
+                                {{$error}}
+                            </div>
+                            @endforeach
+                           
+                        @endif
                             <form action="{{ route('booking') }}" method="POST">
                                 @csrf
                                 <div class="input-group mb-4">
@@ -128,6 +136,9 @@
                                                 <option value="tzila_camp">Tzila Camp</option>
                                                 <option value="tzila_lodge">Tzila Lodge</option>
                                             </div>
+                                            @error('destination')
+                                                error
+                                            @enderror
                                         </select>
                                     </div>
                                 </div>
@@ -138,6 +149,7 @@
                                         <input class="form-control nav-selection-bar date-input input from"
                                             type="text" required placeholder="Check In - Out" name="from"
                                             required />
+                                           
                                     </div>
                                 </div>
                                 <div class="input-group mr-2 mb-4">
@@ -154,13 +166,13 @@
                                       <div class="mb-2">
                                         <i class="fas fa-male mr-2 guest-icon"></i>
                                         <span class="minus"><i class="fas fa-caret-left"></i></span>
-                                        <input type="text" value="1" name="adults_number"/>
+                                        <input type="text" value="1" name="adults_number" required/>
                                         <span class="plus"><i class="fas fa-caret-right"></i></span>
                                       </div>
                                       <div>
                                         <i class="fas fa-child mr-2 guest-icon"></i>
                                         <span class="minus"><i class="fas fa-caret-left"></i></span>
-                                        <input type="text" value="1" name="adults_number"/>
+                                        <input type="text" value="1" name="adults_number" required/>
                                         <span class="plus"><i class="fas fa-caret-right"></i></span>
                                       </div>
                                     </div>

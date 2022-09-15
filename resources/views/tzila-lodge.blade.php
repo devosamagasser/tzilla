@@ -4,7 +4,7 @@
 <div id="carouselExampleControls" class="carousel slide head-slider2">
     <div class="carousel-inner">
       <div class="carousel-item active">
-        <img class="d-block w-100 sliderImg" src="assets/images/lodge-head.jpg" alt="Slide" />
+        <img class="d-block w-100 sliderImg" src="{{asset('assets/images/lodge-head.jpg')}}" alt="Slide" />
         <div class="slider-text">
           <p class="slide-title">Tzila Lodge</p>
           <p class="slide-subtitle side-title-green w-75">The Heart Of Tunis Village, Fayoum</p>
@@ -16,7 +16,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-12 text-center">
-                    <img src="assets/images/pyramids-icon.svg" class="pattern-icon mb-4" />
+                    <img src="{{asset('assets/images/pyramids-icon.svg')}}" class="pattern-icon mb-4" />
                 </div>
             </div>
             <div class="row">
@@ -31,7 +31,7 @@
             </div>
             <div class="row">
                 <div class="col-md-12 text-center">
-                    <img src="assets/images/pyramids-icon.svg" class="reverse-pattern" />
+                    <img src="{{asset('assets/images/pyramids-icon.svg')}}" class="reverse-pattern" />
                 </div>
             </div>
         </div>
@@ -46,7 +46,7 @@
     <div class="container my-5">
         <div class="row">
             <div class="col-md-12 text-center">
-                <img src="assets/images/pyramids-collection2.svg" class="pattern-icon mt-5" />
+                <img src="{{asset('assets/images/pyramids-collection2.svg')}}" class="pattern-icon mt-5" />
             </div>
         </div>
     </div>
@@ -56,7 +56,7 @@
                 <div class="col-md-6 mobile-spacing">
                     <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
                             class="side-title-green">Rooms</span></p>
-                    <p class="medium-blue-text">{{ $data['TzilaLodge']->rooms_body }}</p>
+                    <p class="medium-blue-text">{!!$data['TzilaLodge']->rooms_body !!}</p>
                     <a href="{{ route('lodge-rooms') }}"><button class="side-green-btn my-3 animated-btn">View Details
                             <span class="animated-arrow">&#8594;</span></button></a>
                 </div>
@@ -71,7 +71,7 @@
                 <div class="col-md-6 mobile-side mobile-spacing">
                     <p class="side-double-line-green side-title-darkBlue">Lodge's <span class="side-title-green">Service
                             & Facility</span></p>
-                    <p class="medium-blue-text">{{ $data['TzilaLodge']->service_body }}</p>
+                    <p class="medium-blue-text">{!! $data['TzilaLodge']->service_body !!}</p>
 
                 </div>
                 <div class="col-md-6">
@@ -80,7 +80,7 @@
                 <div class="col-md-6 desktop-side">
                     <p class="side-double-line-green side-title-darkBlue">Lodge's <span class="side-title-green">Service
                             & Facility</span></p>
-                    <p class="medium-blue-text">{{ $data['TzilaLodge']->service_body }}</p>
+                    <p class="medium-blue-text">{!! $data['TzilaLodge']->service_body !!}</p>
 
                 </div>
 
@@ -92,7 +92,7 @@
                 <div class="col-md-6">
                     <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
                             class="side-title-green">Activities</span></p>
-                    <p class="medium-blue-text">{{ $data['TzilaLodge']->activities_body }}</p>
+                    <p class="medium-blue-text">{!! $data['TzilaLodge']->activities_body !!}</p>
                     <a href="{{ route('activities-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
                             Details <span class="animated-arrow">&#8594;</span></button></a>
                 </div>
@@ -117,7 +117,7 @@
                 <div class="col-md-6 desktop-side">
                     <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
                             class="side-title-green">Dining</span></p>
-                    <p class="medium-blue-text">{{ $data['TzilaLodge']->dining_body }}</p>
+                    <p class="medium-blue-text">{!! $data['TzilaLodge']->dining_body !!}</p>
                     <a href="{{ route('eat_drink-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
                             Details <span class="animated-arrow">&#8594;</span></button></a>
                 </div>

@@ -6,7 +6,7 @@
     <div class="carousel-inner">
       <div class="carousel-item active">
         <div class="overlay-gradient">
-          <img class="d-block w-100 sliderImg" src="assets/images/camp-head.jpg" alt="Slide">
+          <img class="d-block w-100 sliderImg" src="{{asset('assets/images/camp-head.jpg')}}" alt="Slide">
         </div>
         <div class="slider-text">
           <p class="slide-title">Tzila Camp</p>
@@ -19,7 +19,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-12 text-center">
-                    <img src="assets/images/pyramids-icon.svg" class="pattern-icon mb-4" />
+                    <img src="{{asset('assets/images/pyramids-icon.svg')}}" class="pattern-icon mb-4" />
                 </div>
             </div>
             <div class="row">
@@ -29,12 +29,12 @@
             </div>
             <div class="row">
                 <div class="col-md-8 offset-md-2 text-center">
-                    <p class="dark-blue-text page-info">{{ $data['TzilaCamp']->body }}</p>
+                    <p class="dark-blue-text page-info">{!! $data['TzilaCamp']->body !!}</p>
                 </div>
             </div>
             <div class="row">
                 <div class="col-md-12 text-center">
-                    <img src="assets/images/pyramids-icon.svg" class="reverse-pattern" />
+                    <img src="{{asset('assets/images/pyramids-icon.svg')}}" class="reverse-pattern" />
                 </div>
             </div>
         </div>
@@ -51,7 +51,7 @@
     <div class="container my-5">
         <div class="row">
             <div class="col-md-12 text-center">
-                <img src="assets/images/pyramids-collection2.svg" class="pattern-icon mt-5" />
+                <img src="{{asset('assets/images/pyramids-collection2.svg')}}" class="pattern-icon mt-5" />
             </div>
         </div>
     </div>
@@ -62,7 +62,7 @@
                 <div class="col-md-6 mobile-spacing">
                     <p class="side-double-line-gold side-title-darkBlue">Camp's <span class="side-title-gold">Tents</span>
                     </p>
-                    <p class="medium-blue-text">{{ $data['TzilaCamp']->tents_body }}</p>
+                    <p class="medium-blue-text">{!! $data['TzilaCamp']->tents_body !!}</p>
                     <a href="{{ route('camp-rooms') }}"><button class="side-gold-btn my-3 animated-btn">View Details
                             <span class="animated-arrow">&#8594;</span></button></a>
                 </div>
@@ -77,7 +77,7 @@
                 <div class="col-md-6 mobile-side mobile-spacing">
                     <p class="side-double-line-gold side-title-darkBlue">Camp's <span class="side-title-gold">Service &
                             Facility</span></p>
-                    <p class="medium-blue-text">{{ $data['TzilaCamp']->Service_body }}</p>
+                    <p class="medium-blue-text">{!! $data['TzilaCamp']->service_body !!}</p>
 
                 </div>
                 <div class="col-md-6">
@@ -86,7 +86,7 @@
                 <div class="col-md-6 desktop-side">
                     <p class="side-double-line-gold side-title-darkBlue">Camp's <span class="side-title-gold">Service &
                             Facility</span></p>
-                    <p class="medium-blue-text">{{ $data['TzilaCamp']->Service_body }}</p>
+                    <p class="medium-blue-text">{!! $data['TzilaCamp']->service_body !!}</p>
                 </div>
 
             </div>
@@ -97,7 +97,7 @@
                 <div class="col-md-6 mobile-spacing">
                     <p class="side-double-line-gold side-title-darkBlue">Camp's <span
                             class="side-title-gold">Activities</span></p>
-                    <p class="medium-blue-text">{{ $data['TzilaCamp']->activities_body }}</p>
+                    <p class="medium-blue-text">{!! $data['TzilaCamp']->activities_body !!}</p>
                     <a href="{{ route('activities-camp') }}"><button class="side-gold-btn my-3 animated-btn">View
                             Details <span class="animated-arrow">&#8594;</span></button></a>
                 </div>
@@ -113,7 +113,7 @@
                 <div class="col-md-6 mobile-side mobile-spacing">
                     <p class="side-double-line-gold side-title-darkBlue">Camp's <span class="side-title-gold">Dining</span>
                     </p>
-                    <p class="medium-blue-text">{{ $data['TzilaCamp']->dining_body }}</p>
+                    <p class="medium-blue-text">{!! $data['TzilaCamp']->dining_body !!}</p>
                     <a href="{{ route('eat_drink-camp') }}"><button class="side-gold-btn my-3 animated-btn">View
                             Details
                             <span class="animated-arrow">&#8594;</span></button></a>
@@ -124,7 +124,7 @@
                 <div class="col-md-6 desktop-side">
                     <p class="side-double-line-gold side-title-darkBlue">Camp's <span class="side-title-gold">Dining</span>
                     </p>
-                    <p class="medium-blue-text">{{ $data['TzilaCamp']->dining_body }}</p>
+                    <p class="medium-blue-text">{!! $data['TzilaCamp']->dining_body !!}</p>
                     <a href="{{ route('eat_drink-camp') }}"><button class="side-gold-btn my-3 animated-btn">View
                             Details
                             <span class="animated-arrow">&#8594;</span></button></a>

@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
 @section('content')
+
     <div id="carouselExampleControls" data-ride="carousel" class="carousel slide head-slider">
         <div class="carousel-inner">
 
@@ -68,27 +69,27 @@
             </div>
         </div>
     </div>
-
+{{-- 
     @foreach ($data['home'] as $key => $item)
-        @if ($key % 2 == 0)
+        @if ($key % 2 == 0) --}}
             <div class="container-fluid mr-0 pr-0">
                 <div class="section-space-top-100">
                     <div class="row justify-content-center align-items-center my-3 mr-0">
                         <div class="col-md-5 offset-md-1 mobile-spacing">
                             <p class="side-double-line-blue side-title-darkBlue">Tzila <span
                                     class="side-title-lightBlue">Bahariya</span></p>
-                            <p class="medium-blue-text">{{ $item->body }}.</p>
+                            <p class="medium-blue-text">{{ $data['home'][0]->body ?? "" }}.</p>
                             <a href="{{route('tzila-bahareya')}}"><button class="side-blue-btn my-3 animated-btn">Explore Now
                                     <span class="animated-arrow">&#8594;</span></button></a>
 
                         </div>
                         <div class="col-md-5 offset-md-1 pr-md-0 mr-md-0">
-                            <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100" />
+                            <img src="{{ asset('storage/' . $data['home'][0]?->image) }}" class="side-img w-100" />
                         </div>
                     </div>
                 </div>
             </div>
-        @else
+        {{-- @else --}}
             <div class="section-space-top-100">
                 <div class="container-fluid ml-0 pl-0">
 
@@ -97,18 +98,18 @@
                             <p class="side-double-line-green side-title-darkBlue">Tzila <span
                                     class="side-title-green">Lodge</span>
                             </p>
-                            <p class="medium-blue-text">{{ $item->body }}.</p>
+                            <p class="medium-blue-text">{{ $data['home'][1]?->body }}.</p>
                             <a href="{{route('tzila-lodge')}}"><button class="side-green-btn my-3 animated-btn">Explore Now <span
                                         class="animated-arrow">&#8594;</span></button></a>
                         </div>
                         <div class="col-md-5 offset-md-1 pl-md-0 ml-md-0">
-                            <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100" />
+                            <img src="{{ asset('storage/' . $data['home'][1]?->image) }}" class="side-img w-100" />
                         </div>
                         <div class="col-md-5 offset-md-1 desktop-side">
                             <p class="side-double-line-green side-title-darkBlue">Tzila <span
                                     class="side-title-green">Lodge</span>
                             </p>
-                            <p class="medium-blue-text">{{ $item->body }}.</p>
+                            <p class="medium-blue-text">{{ $data['home'][1]?->body }}.</p>
                             <a href="{{route('tzila-lodge')}}"><button class="side-green-btn my-3 animated-btn">Explore Now <span
                                         class="animated-arrow">&#8594;</span></button></a>
                         </div>
@@ -116,8 +117,24 @@
                     </div>
                 </div>
             </div>
-        @endif
-    @endforeach
+            <div class="container-fluid mr-0 pr-0">
+                <div class="section-space-top-100">
+                  <div class="row justify-content-center align-items-center my-3 mr-0">
+                    <div class="col-md-5 offset-md-1 mobile-spacing">
+                      <p class="side-double-line-gold side-title-darkBlue">Tzila <span class="side-title-gold">Camp</span></p>
+                      <p class="medium-blue-text">{{$data['home'][2]?->body}}.</p>
+                      <a href="{{route('tzila-camp')}}"><button class="side-gold-btn my-3 animated-btn">Explore Now <span class="animated-arrow">&#8594;</span></button></a>
+                    </div>
+                    <div class="col-md-5 offset-md-1 pr-md-0">
+                        <img src="{{ asset('storage/' . $data['home'][2]?->image) }}" class="side-img w-100" />
+                    </div>
+                  </div>
+                </div>
+            
+            
+              </div>
+        {{-- @endif
+    @endforeach --}}
 
 
     <div class="section-space-top-100">

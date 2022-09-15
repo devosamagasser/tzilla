@@ -29,6 +29,8 @@ Route::get('/tzila-camp',[App\Http\Controllers\TzilaCampController::class,'index
 Route::get('/tzila-lodge',[App\Http\Controllers\TzilaLodgeController::class,'index'])->name('tzila-lodge');
 Route::get('/saharina-activities',[App\Http\Controllers\SaharinaActivitiesController::class,'index'])->name('saharina-activities');
 Route::get('/activities-bahareya',[App\Http\Controllers\ActivitiesBahareyaController::class,'index'])->name('activities-bahareya');
+Route::get('/activities-camp',[App\Http\Controllers\ActivitiesBahareyaController::class,'camp'])->name('activities-camp');
+Route::get('/activities-lodge',[App\Http\Controllers\ActivitiesBahareyaController::class,'lodge'])->name('activities-lodge');
 Route::get('/lodge-rooms',[App\Http\Controllers\LodgeRoomsController::class,'index'])->name('lodge-rooms');
 Route::get('/bahareya-rooms',[App\Http\Controllers\BahareyaRoomsController::class,'index'])->name('bahareya-rooms');
 Route::get('/camp-rooms',[App\Http\Controllers\CampRoomsController::class,'index'])->name('camp-rooms');
@@ -42,13 +44,6 @@ Route::get('/eat_drink-bahareya', function () {
     return view('eat_drink-bahareya');
 })->name('eat_drink-bahareya');
 
-Route::get('/activities-lodge', function () {
-    return view('activities-lodge');
-})->name('activities-lodge');
-
-Route::get('/activities-camp', function () {
-    return view('activities-camp');
-})->name('activities-camp');
 
 Route::get('/eat_drink-camp', function () {
     return view('eat_drink-camp');

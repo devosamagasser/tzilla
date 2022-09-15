@@ -88,7 +88,7 @@
     <div class="navline2 w-100">
         <div class="container">
             <a class="navbar-brand" href="{{ route('home') }}">
-                <img src="assets/images/Hospitality.png" class="tzila-logo" />
+                <img src="{{asset('assets/images/Hospitality.png" class="tzila-logo" />
             </a>
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
                 <span class="navbar-toggler-icon" onclick="openNav()"></span>

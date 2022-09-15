@@ -5,7 +5,7 @@
     <div class="carousel-inner">
       <div class="carousel-item active">
         <div class="overlay-gradient">
-          <img class="d-block w-100 sliderImg" src="assets/images/impact-head.jpg" alt="Slide">
+          <img class="d-block w-100 sliderImg" src="{{asset('assets/images/impact-head.jpg')}}" alt="Slide">
         </div>
         <div class="slider-text">
           <p class="slide-title">Embracing</p>
@@ -63,7 +63,7 @@
                 </div>
                 <div class="row">
                     <div class="col-md-12 text-center">
-                        <img src="assets/images/pyramids-collection.svg" class="collection-pattern-icon" />
+                        <img src="{{asset('assets/images/pyramids-collection.svg')}}" class="collection-pattern-icon" />
                     </div>
                 </div>
             </div>

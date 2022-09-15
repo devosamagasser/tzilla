@@ -20,7 +20,7 @@
             <div class="carousel-item active">
                 <a href="tzila-bahareya.html">
                     <div class="overlay-gradient">
-                        <img class="d-block w-100 sliderImg" src="assets/images/slider1.jpg" alt="Slide">
+                        <img class="d-block w-100 sliderImg" src="{{asset('assets/images/slider1.jpg')}}" alt="Slide">
                     </div>
 
                 </a>
@@ -29,7 +29,7 @@
             <div class="carousel-item">
                 <a href="tzila-camp.html">
                     <div class="overlay-gradient">
-                        <img class="d-block w-100 sliderImg" src="assets/images/camp-head.jpg" alt="Slide">
+                        <img class="d-block w-100 sliderImg" src="{{asset('assets/images/camp-head.jpg')}}" alt="Slide">
                     </div>
 
                 </a>
@@ -37,7 +37,7 @@
 
             <div class="carousel-item">
                 <a href="tzila-lodge.html">
-                    <img class="d-block w-100 sliderImg" src="assets/images/lodge-head.jpg" alt="Slide">
+                    <img class="d-block w-100 sliderImg" src="{{asset('assets/images/lodge-head.jpg')}}" alt="Slide">
 
                 </a>
             </div>

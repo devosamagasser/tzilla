@@ -3,7 +3,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-center">
-                    <a href="index.html"><img src="assets/images/Hospitality.png" class="tzila-logo mb-3" /></a>
+                    <a href="index.html"><img src="{{asset('assets/images/Hospitality.png')}}" class="tzila-logo mb-3" /></a>
                 </div>
                 <div class="col-8 offset-2 text-center my-3">
                     <div class="d-flex justify-content-between">
@@ -21,17 +21,18 @@
             <div class="row">
                 <div class="col-12 text-center">
                     <p class="footer-title text-uppercase">Information</p>
-                    <p class="mb-3 text-uppercase"><a href="{{ route('who-we-are') }}">Our Story</a></p>
-                    <p class="mb-3 text-uppercase"><a href="{{ route('our-impact') }}">Our Impact</a></p>
-                    <p class="mb-3 text-uppercase"><a href="contact-us.html">Contact Us</a></p>
-                    <p class="mb-3 text-uppercase"><a href="{{ route('offers') }}">Offers</a></p>
-                    <p class="mb-3 text-uppercase"><a href="reservation-policy.html">Reservation Policy</a></p>
-                    <p class="mb-3 text-uppercase">Sitemap</p>
-                    <p class="mb-3 text-uppercase">
-                        <a href="tzila-bahareya.html" class="mx-2">Bahariya</a>
-                        <a href="tzila-lodge.html" class="mx-2">Lodge</a>
-                        <a href="tzila-camp.html" class="mx-2">Camp</a>
-                      </p>
+                        <p class="mb-3 text-uppercase"><a href="{{ route('who-we-are') }}">Our Story</a></p>
+                        <p class="mb-3 text-uppercase"><a href="{{ route('our-impact') }}">Our Impact</a></p>
+                        <p class="mb-3 text-uppercase"><a href="{{route('contact-us')}}">Contact Us</a></p>
+                        <p class="mb-3 text-uppercase"><a href="{{ route('offers') }}">Offers</a></p>
+                        <p class="mb-3 text-uppercase"><a href="{{route('reservation-policy')}}">Reservation Policy</a>
+                        </p>
+                        <p class="mb-3 text-uppercase">Sitemap</p>
+                        <p class="mb-3 text-uppercase">
+                            <a href="{{route('tzila-bahareya')}}" class="mx-2">Bahariya</a>
+                            <a href="{{route('tzila-lodge')}}" class="mx-2">Lodge</a>
+                            <a href="{{route('tzila-camp')}}" class="mx-2">Camp</a>
+                          </p>
                 </div>
             </div>
         </div>

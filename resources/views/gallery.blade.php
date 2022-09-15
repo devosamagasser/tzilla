@@ -5,7 +5,7 @@
         <div class="carousel-inner">
             <div class="carousel-item active">
                 <div class="overlay-gradient">
-                    <img class="d-block w-100 sliderImg" src="assets/images/gallery-head.jpg" alt="Slide">
+                    <img class="d-block w-100 sliderImg" src="{{asset('assets/images/gallery-head.jpg')}}" alt="Slide">
                 </div>
                 <div class="middle-slider-text">
                     <p class="slide-title text-center mb-0">Gallery</p>
@@ -20,29 +20,29 @@
             <div class="container">
                 {{-- <div class="row desktop-side">
                     <div class="col-lg-4 col-md-12 mb-4">
-                        <img src="assets/images/gallery-img1.jpg" class="w-100 shadow-1-strong mb-4 gallery-side7"
+                        <img src="{{asset('assets/images/gallery-img1.jpg')}}" class="w-100 shadow-1-strong mb-4 gallery-side7"
                             alt="Gallery Image" />
 
-                        <img src="assets/images/gallery-img2.jpg" class="w-100 shadow-1-strong  gallery-side7"
+                        <img src="{{asset('assets/images/gallery-img2.jpg')}}" class="w-100 shadow-1-strong  gallery-side7"
                             alt="Gallery Image" />
                     </div>
 
                     <div class="col-lg-4 mb-4">
-                        <img src="assets/images/gallery-img4.jpg" class="w-100 shadow-1-strong gallery-side5 mb-4"
+                        <img src="{{asset('assets/images/gallery-img4.jpg')}}" class="w-100 shadow-1-strong gallery-side5 mb-4"
                             alt="Gallery Image" />
-                        <img src="assets/images/gallery-img5.jpg" class="w-100 shadow-1-strong gallery-side6 mb-4"
+                        <img src="{{asset('assets/images/gallery-img5.jpg')}}" class="w-100 shadow-1-strong gallery-side6 mb-4"
                             alt="Gallery Image" />
-                        <img src="assets/images/gallery-img6.jpg" class="w-100 shadow-1-strong gallery-side5"
+                        <img src="{{asset('assets/images/gallery-img6.jpg')}}" class="w-100 shadow-1-strong gallery-side5"
                             alt="Gallery Image" />
 
                     </div>
 
                     <div class="col-lg-4 mb-4">
-                        <img src="assets/images/gallery-img8.jpg" class="w-100 shadow-1-strong gallery-side5 mb-4"
+                        <img src="{{asset('assets/images/gallery-img8.jpg')}}" class="w-100 shadow-1-strong gallery-side5 mb-4"
                             alt="Gallery Image" />
-                        <img src="assets/images/gallery-img9.jpg" class="w-100 shadow-1-strong gallery-side6 mb-4"
+                        <img src="{{asset('assets/images/gallery-img9.jpg')}}" class="w-100 shadow-1-strong gallery-side6 mb-4"
                             alt="Gallery Image" />
-                        <img src="assets/images/gallery-img10.jpg" class="w-100 shadow-1-strong gallery-side5"
+                        <img src="{{asset('assets/images/gallery-img10.jpg')}}" class="w-100 shadow-1-strong gallery-side5"
                             alt="Gallery Image" />
                     </div>
                 </div> --}}

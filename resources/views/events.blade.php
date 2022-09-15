@@ -5,7 +5,7 @@
     <div class="carousel-inner">
       <div class="carousel-item active">
         <div class="overlay-gradient">
-          <img class="d-block w-100 sliderImg" src="assets/images/events-head.jpg" alt="Slide">
+          <img class="d-block w-100 sliderImg" src="{{assets('images/events-head.jpg')}}" alt="Slide">
         </div>
         <!-- <div class="middle-slider-text">
           <p class="slide-title text-center mb-0">Events</p>
@@ -23,7 +23,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-12 text-center">
-                    <img src="assets/images/pyramids-icon.svg" class="pattern-icon mb-4" />
+                    <img src="{{assets('images/pyramids-icon.svg')}}" class="pattern-icon mb-4" />
                 </div>
             </div>
             <div class="row">
@@ -33,7 +33,7 @@
             </div>
             <div class="row">
                 <div class="col-md-12 text-center">
-                    <img src="assets/images/pyramids-icon.svg" class="reverse-pattern" />
+                    <img src="{{assets('images/pyramids-icon.svg')}}" class="reverse-pattern" />
                 </div>
             </div>
         </div>
@@ -49,7 +49,7 @@
         </div>
         <div class="row mb-5">
             <div class="col-md-12 text-center">
-                <img src="assets/images/pyramids-icon.svg" class="reverse-pattern" />
+                <img src="{{assets('images/pyramids-icon.svg')}}" class="reverse-pattern" />
             </div>
         </div>
 
@@ -86,7 +86,12 @@
                                     <img src="{{ asset('storage/' . $item->image) }}" class="owl-slide-img">
                                     <div class="activities-caption text-center">
                                         <p class="dark-blue-text page-info2 bold-font">{{ $item->title }}</p>
-                                        <p class="dark-blue-text">{{ $item->date }}</p>
+                                        @php
+                                                $from = \Carbon\Carbon::parse($item->from)->format('d M');
+                                                $to = \Carbon\Carbon::parse($item->to)->format('d M');
+
+                                        @endphp
+                                        <p class="dark-blue-text">{{ $from }} - {{$to}}</p>
                                         <a href="activities-lodge.html"><button class="side-gold-btn">View
                                                 Activities</button></a>
                                     </div>
