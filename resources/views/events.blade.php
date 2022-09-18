@@ -5,7 +5,7 @@
     <div class="carousel-inner">
       <div class="carousel-item active">
         <div class="overlay-gradient">
-          <img class="d-block w-100 sliderImg" src="{{assets('images/events-head.jpg')}}" alt="Slide">
+          <img class="d-block w-100 sliderImg" src="{{asset('assets/mages/events-head.jpg')}}" alt="Slide">
         </div>
         <!-- <div class="middle-slider-text">
           <p class="slide-title text-center mb-0">Events</p>

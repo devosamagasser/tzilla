@@ -59,13 +59,13 @@
                             <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $data['top'][0])) ?? ""}}" class="w-100  shadow-1-strong mb-4 gallery-side8"
                             alt="Boat" />
                             @endif
-                            @if (count($data['top']) == 2);
+                            @if (count($data['top']) == 2 or count($data['top'])  > 2)
                             
                             <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $data['top'][1]))?? "" }}" class="w-100 shadow-1-strong gallery-side8"
                             alt="Wintry" />
                             @endif
                         </div>
-                        @if (count($data['top']) == 3);
+                        @if (count($data['top']) == 3 or count($data['top'])  > 3)
                         <div class="col-md-6 col-6 mb-lg-0">
                             <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $data['top'][2])) ?? ""}}" class="w-100 h-100 shadow-1-strong gallery-side8"
                                 alt="Waves" />
@@ -106,12 +106,12 @@
                 </div>
                 @endif
                 <div class="col-md-6 col-6 mb-lg-0">
-                    @if (count($data['down']) == 2);
+                    @if (count($data['down']) == 2 or count($data['down'])  > 2)
 
                     <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $data['down'][1])) ?? ""}}" class="w-100  shadow-1-strong mb-4 gallery-side8"
                         alt="Boat" />
                         @endif               
-                        @if (count($data['down']) == 3);
+                        @if (count($data['down']) == 3 or count($data['down'])  > 3)
                         
                         <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $data['down'][2])) ?? ""}}" class="w-100 shadow-1-strong gallery-side8"
                         alt="Wintry" />

@@ -9,7 +9,7 @@
       </div>
       <div class="middle-slider-text">
         <div class=" text-center m-auto mb-4">
-          <img src="{{asset('assets/images/saharina-ball.png" alt="Saharina Logo" class="slide-logo mb-4"  />
+          <img src="{{asset('assets/images/saharina-ball.png')}}" alt="Saharina Logo" class="slide-logo mb-4"  />
         </div>
         
         <!-- <p class="text-center mt-2">We are pleased to announce our collaboration with Saharina Adventure Club, the go-to travel agency for accommodating all your adventurous and educational desires. Whether you’re one person, a group of friends and family, or a multinational corporation, Saharina will find the perfect itinerary tailored and customized specifically for your needs.</p> -->
@@ -21,7 +21,7 @@
         <div class="container">
             <div class="row my-3 mb-4">
                 <div class="col-md-12 text-center">
-                    <img src="{{asset('assets/images/saharina-text-logo.png" class="middle-logo" />
+                    <img src="{{asset('assets/images/saharina-text-logo.png')}}" class="middle-logo" />
                 </div>
             </div>
             <div class="row">

@@ -59,7 +59,8 @@
         <div class="">
             <div class="row justify-content-center align-items-center my-3 mr-0">
                 <div class="col-md-5 offset-md-1 mobile-spacing">
-                    <p class="side-double-line-blue side-title-darkBlue">{{$data->bahariya_body}}</p>
+                    <p class="side-double-line-blue side-title-darkBlue">{{$data->bahariya_tilte ?? ""}}</p>
+                    <p class="medium-blue-text">{{$data->bahariya_body}}</p>
                     <ul class="page-list2">
                         @foreach (explode("\n", $data->bahariya_extry);
                         as $item)
@@ -80,7 +81,8 @@
         <div class="section-space-top-100">
             <div class="row align-items-center my-3 ml-0">
                 <div class="col-md-6 mobile-side mobile-spacing">
-                    <p class="side-double-line-blue side-title-darkBlue">{{$data->djara_body}}</p>
+                    <p class="side-double-line-blue side-title-darkBlue">{{$data->djara_title ?? ""}}</p>
+                    <p class="medium-blue-text">{{$data->djara_body}}</p>
                     <ul class="page-list2">
                         @foreach (explode("\n", $data->djara_extry);
                         as $item)
@@ -94,7 +96,8 @@
                     <img src="{{asset('storage/'.$data->djara_image)}}" class="side-img w-100">
                 </div>
                 <div class="col-md-5 offset-md-1 desktop-side">
-                    <p class="side-double-line-blue side-title-darkBlue">{{$data->djara_body}}</p>
+                    <p class="side-double-line-blue side-title-darkBlue">{{$data->djara_title ?? ""}}</p>
+                    <p class="medium-blue-text">{{$data->djara_body}}</p>
                     <ul class="page-list2">
                        
                         @foreach (explode("\n", $data->djara_extry);
@@ -114,7 +117,8 @@
         <div class="section-space-yaxis-100">
             <div class="row justify-content-center align-items-center my-3 mr-0">
                 <div class="col-md-5 offset-md-1 mobile-spacing">
-                    <p class="side-double-line-blue side-title-darkBlue">{{$data->offroading_body}}</p>
+                    <p class="side-double-line-blue side-title-darkBlue">{{$data->offroading_title ?? ""}}</p>
+                    <p class="medium-blue-text">{{$data->offroading_body}}</p>
                     <ul class="page-list2">
                         @foreach (explode("\n", $data->offroading_extry);
                         as $item)

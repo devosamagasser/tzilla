@@ -62,7 +62,7 @@
                     <p class="side-double-line-blue side-title-darkBlue">Bahariya's <span
                             class="side-title-lightBlue">Rooms</span></p>
                     <p class="medium-blue-text">
-                        {{ $data['TzilaBahareya']->room_title }}
+                        {!! $data['TzilaBahareya']->room_title !!}
                     </p>
                     <a href="{{ route('bahareya-rooms') }}"><button class="side-blue-btn my-3 animated-btn">
                             View Details <span class="animated-arrow">&#8594;</span>
@@ -95,12 +95,14 @@
             </div>
         </div>
 
+      
+
         <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3">
                 <div class="col-md-6 mobile-spacing">
                     <p class="side-double-line-blue side-title-darkBlue">Bahariya's <span
                             class="side-title-lightBlue">Activities</span></p>
-                    <p class="medium-blue-text">{{ $data['TzilaBahareya']->activities_title }}</p>
+                    <p class="medium-blue-text">{!! $data['TzilaBahareya']->activities_title !!}</p>
                     <a href="{{ route('activities-bahareya') }}">
                         <button class="side-blue-btn my-3 animated-btn"> View Details <span
                                 class="animated-arrow">&#8594;</span></button>

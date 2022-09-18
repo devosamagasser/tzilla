@@ -19,10 +19,10 @@
         var $switch = $('.nav-switch img')
         $nav.toggleClass('scrolled', $(this).scrollTop() > $nav.height());
         if ($(document).scrollTop() > $nav.height()) {
-          $nav_img.attr("src", "{{asset('assets/assets/images/bahareya-scoll.svg')}}");
+          $nav_img.attr("src", "{{asset('assets/images/bahareya-scoll.svg')}}");
 
         } else {
-          $nav_img.attr("src", "{{asset('assets/assets/images/bahareya-fade.svg')}}");
+          $nav_img.attr("src", "{{asset('assets/images/bahareya-fade.svg')}}");
 
 
         }

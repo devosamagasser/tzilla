@@ -80,7 +80,7 @@
                         <div class="col-md-5 offset-md-1 mobile-spacing">
                             <p class="side-double-line-blue side-title-darkBlue">Tzila <span
                                     class="side-title-lightBlue">Bahariya</span></p>
-                            <p class="medium-blue-text">{{ $data['home'][0]->body ?? "" }}.</p>
+                            <p class="medium-blue-text">{!! $data['home'][0]->body ?? "" !!}.</p>
                             <a href="{{route('tzila-bahareya')}}"><button class="side-blue-btn my-3 animated-btn">Explore Now
                                     <span class="animated-arrow">&#8594;</span></button></a>
 
@@ -103,7 +103,7 @@
                             <p class="side-double-line-green side-title-darkBlue">Tzila <span
                                     class="side-title-green">Lodge</span>
                             </p>
-                            <p class="medium-blue-text">{{ $data['home'][1]?->body ?? "" }}.</p>
+                            <p class="medium-blue-text">{!! $data['home'][1]?->body ?? "" !!}.</p>
                             <a href="{{route('tzila-lodge')}}"><button class="side-green-btn my-3 animated-btn">Explore Now <span
                                         class="animated-arrow">&#8594;</span></button></a>
                         </div>
@@ -114,7 +114,7 @@
                             <p class="side-double-line-green side-title-darkBlue">Tzila <span
                                     class="side-title-green">Lodge</span>
                             </p>
-                            <p class="medium-blue-text">{{ $data['home'][1]?->body  }}.</p>
+                            <p class="medium-blue-text">{!! $data['home'][1]?->body  !!}.</p>
                             <a href="{{route('tzila-lodge')}}"><button class="side-green-btn my-3 animated-btn">Explore Now <span
                                         class="animated-arrow">&#8594;</span></button></a>
                         </div>
@@ -130,7 +130,7 @@
                     <div class="row justify-content-center align-items-center my-3 mr-0">
                         <div class="col-md-5 offset-md-1 mobile-spacing">
                             <p class="side-double-line-gold side-title-darkBlue">Tzila <span class="side-title-gold">Camp</span></p>
-                            <p class="medium-blue-text">{{$data['home'][2]?->body ?? ""}}.</p>
+                            <p class="medium-blue-text">{!! $data['home'][2]?->body ?? "" !!}.</p>
                             <a href="{{route('tzila-camp')}}"><button class="side-gold-btn my-3 animated-btn">Explore Now <span class="animated-arrow">&#8594;</span></button></a>
                         </div>
                         <div class="col-md-5 offset-md-1 pr-md-0">
@@ -199,7 +199,7 @@
                                 <img src="{{ asset('storage/'.$offer->image) }}" class="owl-slide-img">
                                 <div class="offer-caption">
                                     <p class="offer-info dark-blue-text">{{ $offer->title }}</p>
-                                    <a href="{{ $offer->url }}" class="caption-link">Book Now &#x27F6;</a>
+                                    <a href="{{ route('offers-inner',$offer->id) }}" class="caption-link">Book Now &#x27F6;</a>
                                 </div>
                             </div>
                         @endforeach
