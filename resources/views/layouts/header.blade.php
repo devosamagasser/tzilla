@@ -166,13 +166,13 @@
                                       <div class="mb-2">
                                         <i class="fas fa-male mr-2 guest-icon"></i>
                                         <span class="minus"><i class="fas fa-caret-left"></i></span>
-                                        <input type="text" value="1" name="adults_number" required/>
+                                        <input type="text" value="0" name="adults_number" required/>
                                         <span class="plus"><i class="fas fa-caret-right"></i></span>
                                       </div>
                                       <div>
                                         <i class="fas fa-child mr-2 guest-icon"></i>
                                         <span class="minus"><i class="fas fa-caret-left"></i></span>
-                                        <input type="text" value="1" name="adults_number" required/>
+                                        <input type="text" value="0" name="children" required/>
                                         <span class="plus"><i class="fas fa-caret-right"></i></span>
                                       </div>
                                     </div>

@@ -310,6 +310,7 @@ option{
     right: 0.5rem;
     top: 3rem;
     z-index: 1;
+	display: none;
 }
 .navi.scrolled .book-btn-expand, .text-navi .book-btn-expand{
 	top: 1rem;
@@ -348,6 +349,7 @@ option{
 	animation-duration: 0.3s;
 	animation-fill-mode: forwards;
 	transition: 0.3s ease;
+	display: block;
 }
 @keyframes rollDownMenu{
 	 100%{

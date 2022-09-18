@@ -47,7 +47,8 @@ class HomeController extends Controller
             'from' => 'required|after:yesterday',
             'to' => 'required|after:form',
             'destination' => 'required',
-            'adults_number' => 'required',
+            'adults_number' => 'required|gt:0',
+            'children' => 'required|gt:0',
     );
 
     $validator = Validator::make($request->all(), $rules);

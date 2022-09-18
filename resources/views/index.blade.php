@@ -72,6 +72,8 @@
 {{-- 
     @foreach ($data['home'] as $key => $item)
         @if ($key % 2 == 0) --}}
+        @if (count($data['home']) == 1)
+
             <div class="container-fluid mr-0 pr-0">
                 <div class="section-space-top-100">
                     <div class="row justify-content-center align-items-center my-3 mr-0">
@@ -84,12 +86,15 @@
 
                         </div>
                         <div class="col-md-5 offset-md-1 pr-md-0 mr-md-0">
-                            <img src="{{ asset('storage/' . $data['home'][0]?->image) }}" class="side-img w-100" />
+                            <img src="{{ asset('storage/' . $data['home'][0]?->image ?? "") }}" class="side-img w-100" />
                         </div>
                     </div>
                 </div>
             </div>
+            @endif
         {{-- @else --}}
+        @if (count($data['home']) == 2)
+
             <div class="section-space-top-100">
                 <div class="container-fluid ml-0 pl-0">
 
@@ -98,7 +103,7 @@
                             <p class="side-double-line-green side-title-darkBlue">Tzila <span
                                     class="side-title-green">Lodge</span>
                             </p>
-                            <p class="medium-blue-text">{{ $data['home'][1]?->body }}.</p>
+                            <p class="medium-blue-text">{{ $data['home'][1]?->body ?? "" }}.</p>
                             <a href="{{route('tzila-lodge')}}"><button class="side-green-btn my-3 animated-btn">Explore Now <span
                                         class="animated-arrow">&#8594;</span></button></a>
                         </div>
@@ -109,7 +114,7 @@
                             <p class="side-double-line-green side-title-darkBlue">Tzila <span
                                     class="side-title-green">Lodge</span>
                             </p>
-                            <p class="medium-blue-text">{{ $data['home'][1]?->body }}.</p>
+                            <p class="medium-blue-text">{{ $data['home'][1]?->body  }}.</p>
                             <a href="{{route('tzila-lodge')}}"><button class="side-green-btn my-3 animated-btn">Explore Now <span
                                         class="animated-arrow">&#8594;</span></button></a>
                         </div>
@@ -117,19 +122,23 @@
                     </div>
                 </div>
             </div>
+            @endif
+            @if (count($data['home']) == 3)
+                
             <div class="container-fluid mr-0 pr-0">
                 <div class="section-space-top-100">
-                  <div class="row justify-content-center align-items-center my-3 mr-0">
-                    <div class="col-md-5 offset-md-1 mobile-spacing">
-                      <p class="side-double-line-gold side-title-darkBlue">Tzila <span class="side-title-gold">Camp</span></p>
-                      <p class="medium-blue-text">{{$data['home'][2]?->body}}.</p>
-                      <a href="{{route('tzila-camp')}}"><button class="side-gold-btn my-3 animated-btn">Explore Now <span class="animated-arrow">&#8594;</span></button></a>
+                    <div class="row justify-content-center align-items-center my-3 mr-0">
+                        <div class="col-md-5 offset-md-1 mobile-spacing">
+                            <p class="side-double-line-gold side-title-darkBlue">Tzila <span class="side-title-gold">Camp</span></p>
+                            <p class="medium-blue-text">{{$data['home'][2]?->body ?? ""}}.</p>
+                            <a href="{{route('tzila-camp')}}"><button class="side-gold-btn my-3 animated-btn">Explore Now <span class="animated-arrow">&#8594;</span></button></a>
+                        </div>
+                        <div class="col-md-5 offset-md-1 pr-md-0">
+                            <img src="{{ asset('storage/' . $data['home'][2]?->image) }}" class="side-img w-100" />
+                        </div>
                     </div>
-                    <div class="col-md-5 offset-md-1 pr-md-0">
-                        <img src="{{ asset('storage/' . $data['home'][2]?->image) }}" class="side-img w-100" />
-                    </div>
-                  </div>
                 </div>
+                @endif
             
             
               </div>
