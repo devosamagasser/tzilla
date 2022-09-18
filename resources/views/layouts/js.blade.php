@@ -12,22 +12,26 @@
 <script src="{{ asset('assets/js/datePicker.js') }}"></script>
 
 <script>
-    $(function() {
-        $(document).scroll(function() {
-            var $nav = $(".fixed-top");
-            var $nav_img = $('.navbar-brand img');
-            $nav.toggleClass('scrolled', $(this).scrollTop() > $nav.height());
+       $(function () {
+      $(document).scroll(function () {
+        var $nav = $(".fixed-top");
+        var $nav_img = $('.navbar-brand img');
+        var $switch = $('.nav-switch img')
+        $nav.toggleClass('scrolled', $(this).scrollTop() > $nav.height());
+        if ($(document).scrollTop() > $nav.height()) {
+          $nav_img.attr("src", "{{asset('assets/assets/images/bahareya-scoll.svg')}}");
 
-            if ($(document).scrollTop() > $nav.height()) {
-                $nav_img.attr("src", "{{asset('assets/images/scrolled-logo.svg')}}");
-            } else {
-                $nav_img.attr("src", "{{asset('assets/images/hospitality-logo.svg')}}");
+        } else {
+          $nav_img.attr("src", "{{asset('assets/assets/images/bahareya-fade.svg')}}");
 
-            }
 
-        });
+        }
+      });
 
     });
+
+
+    
 </script>
 <script type="text/javascript">
     $(function(){
