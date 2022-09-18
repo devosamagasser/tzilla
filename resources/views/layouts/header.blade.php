@@ -122,7 +122,7 @@
                             @endforeach
                            
                         @endif
-                            <form action="{{ route('booking') }}" method="POST">
+                            <form action="{{ route('booking') }}" method="POST" id="booking_form">
                                 @csrf
                                 <div class="input-group mb-4">
                                     <div class="select location-select w-100">
@@ -179,7 +179,7 @@
                                   </div>
 
                             
-                                <button type="submit" class="side-blue-btn2">Submit</button>
+                                <button type="submit" class="side-blue-btn2" id="booking_submit">Submit</button>
                             </form>
                         </div>
                     </a>
@@ -228,7 +228,7 @@
 
 
                     </nav>
-                    <div class="overlay"></div>
+                    <div class="overlay" id="cboxOverlay"></div>
                     <!-- </a> -->
                 </li>
 
