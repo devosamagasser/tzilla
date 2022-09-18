@@ -8,22 +8,22 @@
 
         <div class="col-md-6">
             @if (Session::has('success'))
-            <div class="alert alert-success">
-                {{ Session::get('success') }}
-            </div>
-        @endif
+                <div class="alert alert-success">
+                    {{ Session::get('success') }}
+                </div>
+            @endif
             <form action="{{ route('contact') }}" method="POST" class="contact-form my-3 mt-5">
                 @csrf
                 <div class="row mb-2">
                     <div class="col">
                         <label class="medium-dark-blue-text">First Name</label>
-                        <input type="text" class="form-control" id="fname"
-                            placeholder="Enter Your First Name..." name="fname" name="first_name" required>
+                        <input type="text" class="form-control" id="fname" placeholder="Enter Your First Name..."
+                            name="fname" name="first_name" required>
                     </div>
                     <div class="col">
                         <label class="medium-dark-blue-text">Last Name</label>
-                        <input type="text" class="form-control" id="lname"
-                            placeholder="Enter Your Last Name..." name="lname" name="last_name" required>
+                        <input type="text" class="form-control" id="lname" placeholder="Enter Your Last Name..."
+                            name="lname" name="last_name" required>
                     </div>
                 </div>
                 <div class="row mb-2">
@@ -38,7 +38,7 @@
                             placeholder="Enter Your Mobile Number..." name="mobile" name="mobile" required>
                     </div>
                 </div>
-               
+
                 <div class="row mb-2 my-5">
                     <div class="col text-center">
                         <button class="mid-dark-blue-btn">Submit</button>

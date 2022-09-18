@@ -83,6 +83,10 @@ body{
 	width: 9rem;
 	height: 5rem;
 	margin-top: 0rem;
+	width: 14rem;
+}
+.navi2.scrolled .tzila-logo{
+	width: 20rem;
 }
 .navi .nav-item .nav-link.active{
 	color: #BC9E66;
@@ -1664,6 +1668,9 @@ Custom media queries
 
 
 @media only screen and (max-width: 768px) {
+	.navi2.scrolled .tzila-logo{
+	    width: 14rem;
+}
 	.head-slider .carousel-control-prev{
 		left: 40%;
 	}
