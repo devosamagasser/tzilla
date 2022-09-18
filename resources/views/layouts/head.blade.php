@@ -20,3 +20,9 @@
 
 
     <link rel="stylesheet" type="text/css" href="{{ asset('assets/css/style.css') }}">
+    <style>
+        label.error {
+            color: red;
+            /* background-color: #acf; */
+        }
+    </style>

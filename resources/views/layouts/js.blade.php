@@ -7,6 +7,7 @@
 <script type="text/javascript " src="https://cdn.jsdelivr.net/momentjs/latest/moment.min.js "></script>
 
 <script type="text/javascript " src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js "></script>
+<script src="http://ajax.aspnetcdn.com/ajax/jquery.validate/1.11.1/jquery.validate.min.js"></script>
 
 <script src="{{ asset('assets/js/datePicker.js') }}"></script>
 
@@ -28,6 +29,36 @@
 
     });
 </script>
+<script type="text/javascript">
+    $(function(){
+    
+      $('#booking_submit').click(function() {
+        $('#booking_form').submit(); 
+      });
+    
+      if ($("#booking_form").length > 0) { 
+        $("#booking_form").validate({ 
+            rules: {
+                destination: 'required',
+                from: 'required',
+                to: 'required',
+                adults_number: 'required'
+            },
+            messages: {
+                destination: 'Destination is required.',
+                from: 'From is required.',
+                to: 'To is required.',
+                adults_number: 'Adults Number is required.',
+            },
+            submitHandler: function(form) {
+                $('body').append('<div id="cboxOverlay"></div>');
+                $('#cboxOverlay').show();
+                form.submit();
+            }
+        });
+      }
+    });
+    </script>
 <script type="text/javascript">
     var prevScrollpos = window.pageYOffset;
     window.onscroll = function() {
