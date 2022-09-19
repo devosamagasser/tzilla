@@ -27,7 +27,8 @@ class BookRequest extends FormRequest
             'from' => 'required|after:yesterday',
             'to' => 'required|after:form',
             'destination' => 'required',
-            'adults_number' => 'required',
+            'adults_number' => 'required|gt:0',
+            'children' => 'required',
         ];
     }
 
@@ -38,8 +39,9 @@ class BookRequest extends FormRequest
     public function messages(): array
     {
         return [
-            'date.after' => 'Please pick up a future date.',
-            'departure.after' => 'Please pick up a future date.',
+            'from.after' => 'Please pick up a future date.',
+            'to.after' => 'Please pick up a future date.',
+            'adults_number.gt' => 'Adults number must be greater than zero.',
         ];
     }
 }

@@ -40,7 +40,7 @@ class HomeController extends Controller
         return back()->with('success', 'Thank you for contacting me!');
     }
 
-    public function booking(Request $request)
+    public function booking(BookRequest $request)
     {
 
         $rules = array(

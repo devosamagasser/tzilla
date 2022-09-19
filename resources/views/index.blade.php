@@ -70,7 +70,7 @@
     </div>
     {{-- @foreach ($data['home'] as $key => $item)
         @if ($key % 2 == 0) --}}
-    @if (count($data['home']) == 1)
+    @if (count($data['home']) == 1  or count($data['home']) > 1)
         <div class="container-fluid mr-0 pr-0">
             <div class="section-space-top-100">
                 <div class="row justify-content-center align-items-center my-3 mr-0">
