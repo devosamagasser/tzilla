@@ -8,4 +8,8 @@ use Illuminate\Database\Eloquent\Model;
 class RequestData extends Model
 {
     use HasFactory;
+
+ 
+    public $fillable = ['first_name','email','destination','subject','inquiry'];
+
 }
