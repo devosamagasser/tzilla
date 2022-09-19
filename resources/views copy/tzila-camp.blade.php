@@ -73,7 +73,7 @@
                         <p class="side-double-line-gold side-title-darkBlue">Camp's <span
                                 class="side-title-gold">Dining</span></p>
                         <p class="medium-blue-text">{{ $data->dining_body }}</p>
-                        <a href="{{ route('eat_drink-camp') }}"><button class="side-gold-btn my-3 animated-btn">View
+                        <a href="{{ route('eat-drink-camp') }}"><button class="side-gold-btn my-3 animated-btn">View
                                 Details
                                 <span class="animated-arrow">&#8594;</span></button></a>
                     </div>
@@ -84,7 +84,7 @@
                         <p class="side-double-line-gold side-title-darkBlue">Camp's <span
                                 class="side-title-gold">Dining</span></p>
                         <p class="medium-blue-text">{{ $data->dining_body }}</p>
-                        <a href="{{ route('eat_drink-camp') }}"><button class="side-gold-btn my-3 animated-btn">View
+                        <a href="{{ route('eat-drink-camp') }}"><button class="side-gold-btn my-3 animated-btn">View
                                 Details
                                 <span class="animated-arrow">&#8594;</span></button></a>
                     </div>

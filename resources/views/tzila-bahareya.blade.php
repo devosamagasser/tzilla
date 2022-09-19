@@ -121,7 +121,7 @@
                     <p class="side-double-line-blue side-title-darkBlue">Bahariya's <span
                             class="side-title-lightBlue">Dining</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaBahareya']->dining_title !!}</p>
-                    <a href="{{ route('eat_drink-bahareya') }}"><button class="side-blue-btn my-3 animated-btn">
+                    <a href="{{ route('eat-drink-bahareya') }}"><button class="side-blue-btn my-3 animated-btn">
                             View Details <span class="animated-arrow">&#8594;</span>
                         </button></a>
                 </div>
@@ -132,7 +132,7 @@
                     <p class="side-double-line-blue side-title-darkBlue">Bahariya's <span
                             class="side-title-lightBlue">Dining</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaBahareya']->dining_title !!}</p>
-                    <a href="{{ route('eat_drink-bahareya') }}"><button class="side-blue-btn my-3 animated-btn">
+                    <a href="{{ route('-drink-bahareya') }}"><button class="side-blue-btn my-3 animated-btn">
                             View Details <span class="animated-arrow">&#8594;</span>
                         </button></a>
                 </div>
