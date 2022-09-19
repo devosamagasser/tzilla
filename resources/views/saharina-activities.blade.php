@@ -44,7 +44,7 @@
             </div>
             <div class="row my-5">
                 <div class="col-md-12 text-center">
-                    <a href="send-request.html"><button class="bold-btn">Send a Request</button></a>
+                    <a href="{{route('send-request')}}"><button class="bold-btn">Send a Request</button></a>
                 </div>
             </div>
         </div>
