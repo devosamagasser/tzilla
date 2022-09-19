@@ -23,27 +23,52 @@
                             <div class="col-md-6 mobile-side mobile-spacing">
                                 <p class="side-double-line-gold side-title-darkBlue"><span
                                         class="side-title-gold">{{ $item->title }}</span></p>
-                                <p class="medium-blue-text mb-0">{{ $item->body }}.</p>
+                                <p class="medium-blue-text mb-0">{!! $item->body !!}.</p>
 
+                                @if ($item->single)
                                 <p class="medium-blue-text mb-0">Single Tent&#160;&#160;&#160;&#160;<span
-                                        class="text-part1 side-title-gold">900 LE</span><span
+                                        class="text-part1 side-title-gold">{{ $item->single }} LE</span><span
                                         class="text-part2 dark-blue-text">/night</span></p>
+                            @endif
+
+                            @if ($item->double)
                                 <p class="medium-blue-text mb-0">Double Tent&#160;&#160;&#160;&#160;<span
-                                        class="text-part1 side-title-gold">1200 LE</span><span
+                                        class="text-part1 side-title-gold">{{ $item->double }} LE</span><span
                                         class="text-part2 dark-blue-text">/night</span></p>
+                            @endif
+                            @if ($item->triple)
                                 <p class="medium-blue-text mb-0">Triple Tent&#160;&#160;&#160;&#160;<span
-                                        class="text-part1 side-title-gold">1500 LE</span><span
+                                        class="text-part1 side-title-gold">{{ $item->triple }} LE</span><span
                                         class="text-part2 dark-blue-text">/night</span></p>
+                            @endif
+                            @if ($item->quadruple)
                                 <p class="medium-blue-text mb-0">Quadruple Tent&#160;&#160;&#160;&#160;<span
-                                        class="text-part1 side-title-gold">1800 LE</span><span
+                                        class="text-part1 side-title-gold">{{ $item->quadruple }} LE</span><span
                                         class="text-part2 dark-blue-text">/night</span></p>
-                                <div class="d-flex justify-content-between w-50 my-3">
-                                    <p class="mb-0 dark-blue-text"><span class="pe-7s-box2 page-info2 align-middle"></span>
-                                        124 sqm</p>
-                                    <p class="mb-0 dark-blue-text"><span class="pe-7s-users page-info2 align-middle"></span>
-                                        2 adults</p>
-                                </div>
+                            @endif
+                            @if ($item->price)
+                                <p class="medium-blue-text mb-0">Price&#160;&#160;&#160;&#160;<span
+                                        class="text-part1 side-title-gold">{{ $item->price }} LE</span><span
+                                        class="text-part2 dark-blue-text">/night</span></p>
+                            @endif
+
+                                        <div class="d-flex justify-content-between w-50 my-3">
+                                            @if ($item->sqm)
+            
+                                                <p class="mb-0 dark-blue-text"><span class="pe-7s-box2 page-info2 align-middle"></span>
+                                                    {{$item->sqm}} sqm</p>
+                                            @endif
+            
+                                            @if ($item->adults)
+            
+                                                <p class="mb-0 dark-blue-text"><span class="pe-7s-users page-info2 align-middle"></span>
+                                                    {{$item->adults}} adults</p>
+                                            @endif
+            
+                                            </div>
                                 <p class="slide-title gold-text">Ameneties</p>
+                                @if ($item->price and $item->double)
+                                    
                                 <div>
                                     <img src="{{ asset('assets/icons/2.png') }}" class="inner-icon mr-3" />
                                     <img src="{{ asset('assets/icons/9.png') }}" class="inner-icon mr-3" />
@@ -51,17 +76,18 @@
                                     <img src="{{ asset('assets/icons/27.png') }}" class="inner-icon mr-3" />
                                     <img src="{{ asset('assets/icons/25.png') }}" class="inner-icon" />
                                 </div>
+                                @endif
                                 <button class="side-gold-btn my-3 animated-btn mt-5">Book <span
                                         class="animated-arrow">&#8594;</span></button>
                             </div>
                             <div class="col-md-6">
-                                <img src="{{ asset('assets/images/single-tent.jpg') }}" class="side-img w-100">
+                                <img src="{{ asset('storage/'.$item->image) }}" class="side-img w-100">
                             </div>
                             
                             <div class="col-md-6 desktop-side">
                                 <p class="side-double-line-gold side-title-darkBlue"><span
                                         class="side-title-gold">{{ $item->title }}</span></p>
-                                <p class="medium-blue-text mb-0">>{{ $item->body }}</p>
+                                <p class="medium-blue-text mb-0">>{!! $item->body !!}</p>
                                 @if ($item->single)
                                     <p class="medium-blue-text mb-0">Single Tent&#160;&#160;&#160;&#160;<span
                                             class="text-part1 side-title-gold">{{ $item->single }} LE</span><span
@@ -88,7 +114,22 @@
                                             class="text-part1 side-title-gold">{{ $item->price }} LE</span><span
                                             class="text-part2 dark-blue-text">/night</span></p>
                                 @endif
+                                <div class="d-flex justify-content-between w-50 my-3">
+                                @if ($item->sqm)
+
+                                    <p class="mb-0 dark-blue-text"><span class="pe-7s-box2 page-info2 align-middle"></span>
+                                        {{$item->sqm}} sqm</p>
+                                @endif
+
+                                @if ($item->adults)
+
+                                    <p class="mb-0 dark-blue-text"><span class="pe-7s-users page-info2 align-middle"></span>
+                                        {{$item->adults}} adults</p>
+                                @endif
+
+                                </div>
                                 <p class="slide-title gold-text">Ameneties</p>
+                                @if ($item->price and $item->double)
                                 <div>
                                     <img src="{{ asset('assets/icons/2.png') }}" class="inner-icon mr-3" />
                                     <img src="{{ asset('assets/icons/9.png') }}" class="inner-icon mr-3" />
@@ -96,6 +137,7 @@
                                     <img src="{{ asset('assets/icons/27.png') }}" class="inner-icon mr-3" />
                                     <img src="{{ asset('assets/icons/25.png') }}" class="inner-icon" />
                                 </div>
+                                @endif
                                 <button class="side-gold-btn my-3 animated-btn mt-5">Book <span
                                         class="animated-arrow">&#8594;</span></button>
                             </div>
@@ -111,7 +153,7 @@
                                 <p class="side-double-line-gold side-title-darkBlue"><span
                                         class="side-title-gold">{{ $item->title }}</span>
                                 </p>
-                                <p class="medium-blue-text">{{ $item->body }}.</p>
+                                <p class="medium-blue-text">{!! $item->body !!}.</p>
                                 <div class="d-flex justify-content-between w-50 my-3">
                                     @if ($item->single)
                                         <p class="medium-blue-text mb-0">Single Tent&#160;&#160;&#160;&#160;<span
@@ -140,16 +182,27 @@
                                                 class="text-part2 dark-blue-text">/night</span></p>
                                     @endif
                                 </div>
-                                <p class="slide-title gold-text">Ameneties</p>
-                                <div>
-                                    <img src="{{ asset('assets/icons/28.png') }}" class="inner-icon" />
-                                </div>
+                                <div class="d-flex justify-content-between w-50 my-3">
+                                    @if ($item->sqm)
+    
+                                        <p class="mb-0 dark-blue-text"><span class="pe-7s-box2 page-info2 align-middle"></span>
+                                            {{$item->sqm}} sqm</p>
+                                    @endif
+    
+                                    @if ($item->adults)
+    
+                                        <p class="mb-0 dark-blue-text"><span class="pe-7s-users page-info2 align-middle"></span>
+                                            {{$item->adults}} adults</p>
+                                    @endif
+    
+                                    </div>
+                               
                                 <button class="side-gold-btn my-3 animated-btn mt-5">Book <span
                                         class="animated-arrow">&#8594;</span></button>
                             </div>
 
                             <div class="col-md-6">
-                                <img src="{{ asset('assets/images/double-tent.jpg') }}" class="side-img w-100">
+                                <img src="{{  asset('storage/'.$item->image) }}" class="side-img w-100">
                             </div>
 
                         </div>

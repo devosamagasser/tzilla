@@ -59,7 +59,7 @@
                                             <img src="{{ asset('storage/' . $item->image) }}" class="grid-img"
                                                 alt="Saharina Activity" />
                                             <div class="offer-caption d-flex flex-column">
-                                                <p>{{ $item->body }}.</p>
+                                                <p>{!! $item->body !!}.</p>
                                                 @if ($item->week_day != null and $item->week_end != null)
                                                 <p class="mb-0 mt-auto"><span class="font-weight-bold">Week Day-</span>
                                                     {{ $item->week_day }}
@@ -69,7 +69,7 @@
                                                     {{ $item->week_end }}
                                                     L.E/ PP</p>
                                             @else
-                                                <p class="mt-auto">{{ $item->note }}</p>
+                                                <p class="mt-auto">{!! $item->note !!}</p>
                                             @endif
                                             </div>
                                         </figure>
@@ -96,7 +96,7 @@
                                             <img src="{{ asset('storage/' . $item->image) }}" class="grid-img"
                                                 alt="Saharina Activity" />
                                             <div class="offer-caption d-flex flex-column">
-                                                <p>{{ $item->body }}.</p>
+                                                <p>{!! $item->body !!}.</p>
                                                 @if ($item->week_day != null and $item->week_end != null)
                                                     <p class="mb-0 mt-auto"><span class="font-weight-bold">Week Day-</span>
                                                         {{ $item->week_day }}
@@ -106,7 +106,7 @@
                                                         {{ $item->week_end }}
                                                         L.E/ PP</p>
                                                 @else
-                                                    <p class="mt-auto">{{ $item->note }}</p>
+                                                    <p class="mt-auto">{!! $item->note !!}</p>
                                                 @endif
                                             </div>
                                         </figure>
@@ -135,7 +135,7 @@
                                                 alt="Saharina Activity" />
 
                                             <div class="offer-caption d-flex flex-column">
-                                                <p>{{ $item->body }}.</p>
+                                                <p>{!! $item->body !!}.</p>
                                                 @if ($item->week_day != null and $item->week_end != null)
                                                     <p class="mb-0 mt-auto"><span class="font-weight-bold">Week Day-</span>
                                                         {{ $item->week_day }}
@@ -145,7 +145,7 @@
                                                         {{ $item->week_end }}
                                                         L.E/ PP</p>
                                                 @else
-                                                    <p class="mt-auto">{{ $item->note }}</p>
+                                                    <p class="mt-auto">{!! $item->note !!}</p>
                                                 @endif
                                             </div>
                                         </figure>
