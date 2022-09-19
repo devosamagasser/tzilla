@@ -48,8 +48,7 @@
                                     <img src="{{ asset('assets/icons/28.png') }}" class="inner-icon mr-3" />
                                     <img src="{{ asset('assets/icons/8.png') }}" class="inner-icon" />
                                 </div>
-                                <button class="side-green-btn my-3 animated-btn mt-5">Book <span
-                                        class="animated-arrow">&#8594;</span></button>
+                                <
                             </div>
 
                             <div class="col-md-6">
@@ -86,8 +85,7 @@
                                     <img src="{{ asset('assets/icons/3.png') }}" class="inner-icon mr-3" />
                                     <img src="{{ asset('assets/icons/8.png') }}" class="inner-icon" />
                                 </div>
-                                <button class="side-green-btn my-3 animated-btn mt-5">Book <span
-                                        class="animated-arrow">&#8594;</span></button>
+                                <
                             </div>
                             <div class="col-md-6">
                                 <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
@@ -118,8 +116,7 @@
                                     <img src="{{ asset('assets/icons/3.png') }}" class="inner-icon mr-3" />
                                     <img src="{{ asset('assets/icons/8.png') }}" class="inner-icon" />
                                 </div>
-                                <button class="side-green-btn my-3 animated-btn mt-5">Book <span
-                                        class="animated-arrow">&#8594;</span></button>
+                                <
                             </div>
 
                         </div>

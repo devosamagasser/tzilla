@@ -77,8 +77,7 @@
                                     <img src="{{ asset('assets/icons/25.png') }}" class="inner-icon" />
                                 </div>
                                 @endif
-                                <button class="side-gold-btn my-3 animated-btn mt-5">Book <span
-                                        class="animated-arrow">&#8594;</span></button>
+                                
                             </div>
                             <div class="col-md-6">
                                 <img src="{{ asset('storage/'.$item->image) }}" class="side-img w-100">
@@ -138,8 +137,7 @@
                                     <img src="{{ asset('assets/icons/25.png') }}" class="inner-icon" />
                                 </div>
                                 @endif
-                                <button class="side-gold-btn my-3 animated-btn mt-5">Book <span
-                                        class="animated-arrow">&#8594;</span></button>
+                                
                             </div>
                          
                         </div>
@@ -197,8 +195,7 @@
     
                                     </div>
                                
-                                <button class="side-gold-btn my-3 animated-btn mt-5">Book <span
-                                        class="animated-arrow">&#8594;</span></button>
+                                
                             </div>
 
                             <div class="col-md-6">

@@ -40,8 +40,7 @@
                                     <img src="{{ asset('assets/icons/5.png') }}" class="inner-icon mr-3" />
                                     <img src="{{ asset('assets/icons/8.png') }}" class="inner-icon" />
                                 </div>
-                                <button class="side-blue-btn my-3 animated-btn mt-5">Book <span
-                                        class="animated-arrow">&#8594;</span></button>
+                                
                             </div>
                             <div class="col-md-6">
                                 <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
@@ -73,8 +72,7 @@
                                 <p class="light-blue-text note-text mb-0">*Extra beds are available upon request for an
                                     extra fee
                                 </p>
-                                <button class="side-blue-btn my-3 animated-btn mt-5">Book <span
-                                        class="animated-arrow">&#8594;</span></button>
+                                
                             </div>
 
                         </div>
@@ -107,8 +105,7 @@
                                     <img src="{{ asset('assets/icons/5.png') }}" class="inner-icon mr-3" />
                                     <img src="{{ asset('assets/icons/28.png') }}" class="inner-icon" />
                                 </div>
-                                <button class="side-blue-btn my-3 animated-btn mt-5">Book <span
-                                        class="animated-arrow">&#8594;</span></button>
+                                
                             </div>
                             <div class="col-md-6">
                                 <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
