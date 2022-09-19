@@ -25,7 +25,7 @@
                             <div class="col-md-6 mobile-side mobile-spacing">
                                 <p class="side-double-line-blue side-title-darkBlue"><span
                                         class="side-title-lightBlue">{{ $item->title }}</span></p>
-                                <p class="medium-blue-text">{{ $item->body }}.</p>
+                                <p class="medium-blue-text">{!! $item->body !!}.</p>
                                 <p class="medium-blue-text mb-0">WeeK Day&#160;&#160;&#160;&#160;<span
                                         class="text-part1 side-title-lightBlue">{{ $item->week_day }} LE</span><span
                                         class="text-part2 dark-blue-text">/night</span></p>
@@ -49,7 +49,7 @@
                             <div class="col-md-6 desktop-side">
                                 <p class="side-double-line-blue side-title-darkBlue"><span
                                         class="side-title-lightBlue">{{ $item->title }}</span></p>
-                                <p class="medium-blue-text">{{ $item->body }}.</p>
+                                <p class="medium-blue-text">{!! $item->body !!}.</p>
                                 <p class="medium-blue-text mb-0">WeeK Day&#160;&#160;&#160;&#160;<span
                                         class="text-part1 side-title-lightBlue">{{ $item->week_day }} LE</span><span
                                         class="text-part2 dark-blue-text">/night</span></p>
@@ -57,6 +57,12 @@
                                         class="text-part1 side-title-lightBlue">{{ $item->week_end }} LE</span><span
                                         class="text-part2 dark-blue-text">/night</span></p>
                                 <p class="slide-title light-blue-text">Ameneties</p>
+                                <div class="d-flex justify-content-between w-50 my-3">
+                                    <p class="mb-0 dark-blue-text"><span class="pe-7s-box2 page-info2 align-middle"></span>
+                                        {{ $item->sqm }} sqm</p>
+                                    <p class="mb-0 dark-blue-text"><span class="pe-7s-users page-info2 align-middle"></span>
+                                        {{ $item->adults }} adults</p>
+                                </div>
                                 <div class="mb-4">
                                     <img src="{{ asset('assets/icons/2.png') }}" class="inner-icon mr-3" />
                                     <img src="{{ asset('assets/icons/9.png') }}" class="inner-icon mr-3" />
@@ -80,22 +86,19 @@
                                 <p class="side-double-line-blue side-title-darkBlue"><span
                                         class="side-title-lightBlue">{{ $item->title }}</span></p>
                                 <p class="medium-blue-text">{!! $item->body !!}.</p>
-                                <ul class="medium-blue-text">
-                                    <li>Dantella</li>
-                                    <li>King Farouk</li>
-                                    <li>Kandeel</li>
-                                    <li>Lotus</li>
-                                    <li>Daraweesh</li>
-                                    <li>Cleopatra</li>
-                                    <li>Nawm El Awafi</li>
-                                    <li>Seif</li>
-                                </ul>
+
                                 <p class="medium-blue-text mb-0">WeeK Day&#160;&#160;&#160;&#160;<span
                                         class="text-part1 side-title-lightBlue">{{ $item->week_day }} LE</span><span
                                         class="text-part2 dark-blue-text">/night</span></p>
                                 <p class="medium-blue-text mb-0">Week End&#160;&#160;&#160;&#160;<span
                                         class="text-part1 side-title-lightBlue">{{ $item->week_end }} LE</span><span
                                         class="text-part2 dark-blue-text">/night</span></p>
+                                <div class="d-flex justify-content-between w-50 my-3">
+                                    <p class="mb-0 dark-blue-text"><span class="pe-7s-box2 page-info2 align-middle"></span>
+                                        {{ $item->sqm }} sqm</p>
+                                    <p class="mb-0 dark-blue-text"><span class="pe-7s-users page-info2 align-middle"></span>
+                                        {{ $item->adults }} adults</p>
+                                </div>
                                 <p class="slide-title light-blue-text">Ameneties</p>
                                 <div>
                                     <img src="{{ asset('assets/icons/2.png') }}" class="inner-icon mr-3" />
