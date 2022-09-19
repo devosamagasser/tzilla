@@ -1,4 +1,4 @@
-@extends('layouts.app')
+@extends('layouts.bahareya-app')
 
 @section('content')
 

@@ -11,28 +11,7 @@
 
 <script src="{{ asset('assets/js/datePicker.js') }}"></script>
 
-<script>
-       $(function () {
-      $(document).scroll(function () {
-        var $nav = $(".fixed-top");
-        var $nav_img = $('.navbar-brand img');
-        var $switch = $('.nav-switch img')
-        $nav.toggleClass('scrolled', $(this).scrollTop() > $nav.height());
-        if ($(document).scrollTop() > $nav.height()) {
-          $nav_img.attr("src", "{{asset('assets/images/bahareya-scoll.svg')}}");
 
-        } else {
-          $nav_img.attr("src", "{{asset('assets/images/bahareya-fade.svg')}}");
-
-
-        }
-      });
-
-    });
-
-
-    
-</script>
 <script type="text/javascript">
     $(function(){
     

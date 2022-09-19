@@ -1,4 +1,4 @@
-@extends('layouts.app')
+@extends('layouts.lodge-app')
 
 @section('content')
     <div id="carouselExampleControls" class="carousel slide head-slider2">
