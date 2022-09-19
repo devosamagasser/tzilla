@@ -9,7 +9,7 @@ class RequestData extends Model
 {
     use HasFactory;
 
- 
+    public $table = 'request_datas';
     public $fillable = ['first_name','email','destination','subject','inquiry'];
 
 }
