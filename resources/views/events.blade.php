@@ -23,7 +23,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-12 text-center">
-                    <img src="{{asset('images/pyramids-icon.svg')}}" class="pattern-icon mb-4" />
+                    <img src="{{asset('assets/images/pyramids-icon.svg')}}" class="pattern-icon mb-4" />
                 </div>
             </div>
             <div class="row">
@@ -33,7 +33,7 @@
             </div>
             <div class="row">
                 <div class="col-md-12 text-center">
-                    <img src="{{asset('images/pyramids-icon.svg')}}" class="reverse-pattern" />
+                    <img src="{{asset('assets/images/pyramids-icon.svg')}}" class="reverse-pattern" />
                 </div>
             </div>
         </div>
@@ -49,7 +49,7 @@
         </div>
         <div class="row mb-5">
             <div class="col-md-12 text-center">
-                <img src="{{asset('images/pyramids-icon.svg')}}" class="reverse-pattern" />
+                <img src="{{asset('assets/images/pyramids-icon.svg')}}" class="reverse-pattern" />
             </div>
         </div>
 
