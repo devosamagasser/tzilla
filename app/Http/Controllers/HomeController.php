@@ -118,7 +118,13 @@ class HomeController extends Controller
     }
         public function send(Request $request)
     {
-        RequestData::create($request->all());
+        RequestData::create([
+            'first_name' => $request->first_name,
+            'email' => $request->email,
+            'destination' => $request->destination,
+            'subject' => $request->subject,
+            'inquiry' => $request->inquiry,
+        ]);
 
         return back()->with('success', 'Thank you for contacting me!');
     }
