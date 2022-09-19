@@ -3,7 +3,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-center">
-                    <a href="index.html"><img src="{{asset('assets/images/Hospitality.png')}}" class="tzila-logo mb-3" /></a>
+                    <a href="{{route('home')}}"><img src="{{asset('assets/images/Hospitality.png')}}" class="tzila-logo mb-3" /></a>
                 </div>
                 <div class="col-8 offset-2 text-center my-3">
                     <div class="d-flex justify-content-between">
@@ -42,7 +42,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-3">
-                    <a href="index.html">
+                    <a href="{{route('home')}}">
                         <img src="{{asset('assets/images/Hospitality.png')}}" class="w-100" />
                     </a>
                 </div>

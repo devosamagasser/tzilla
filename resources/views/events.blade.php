@@ -92,7 +92,7 @@
 
                                         @endphp
                                         <p class="dark-blue-text">{{ $from }} - {{$to}}</p>
-                                        <a href="activities-lodge.html"><button class="side-gold-btn">View
+                                        <a href="{{route('activities-lodge')}}"><button class="side-gold-btn">View
                                                 Activities</button></a>
                                     </div>
                                 </div>
