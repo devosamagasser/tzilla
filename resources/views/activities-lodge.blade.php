@@ -21,6 +21,7 @@
                     <div class="col-md-6 mobile-spacing">
                         <p class="side-double-line-green side-title-darkBlue">{{$item->title}}</p>
                         <p class="medium-blue-text">{!!$item->body!!}</p>
+                        <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
 
                     </div>
                     <div class="col-md-6">
@@ -44,7 +45,7 @@
                         <p class="medium-blue-text">{!!$item->body!!}</p>
                        
                     </div>
-
+                    <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
                 </div>
             </div>
             @endif

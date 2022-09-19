@@ -68,7 +68,7 @@
                     <img src="{{ asset('storage/' . $data->bahareya) }}" class="owl-slide-img">
                     <div class="activities-caption text-center">
                         <p class="dark-blue-text page-info2 bold-font">Bahareya Oasis</p>
-                        <a href="activities-bahareya.html"><button class="side-blue-btn">View Activities</button></a>
+                        <a href="{{route('activities-bahareya')}}"><button class="side-blue-btn">View Activities</button></a>
                     </div>
                 </div>
             </div>
@@ -77,16 +77,16 @@
                     <img src="{{ asset('storage/' . $data->fayoum) }}" class="owl-slide-img">
                     <div class="activities-caption text-center">
                         <p class="dark-blue-text page-info2 bold-font">Fayoum</p>
-                        <a href="activities-lodge.html"><button class="side-gold-btn">View Activities</button></a>
+                        <a href="{{route('activities-lodge')}}"><button class="side-gold-btn">View Activities</button></a>
                     </div>
-                </div>
+                                </div>
             </div>
             <div class="col-md-4">
                 <div class="item">
                     <img src="{{ asset('storage/' . $data->destinations) }}" class="owl-slide-img">
                     <div class="activities-caption text-center">
                         <p class="dark-blue-text page-info2 bold-font">Other Destinations</p>
-                        <a href="activities-camp.html"><button class="side-dark-blue-btn">View Activities</button></a>
+                        <a href="{{route('activities-camp')}}"><button class="side-dark-blue-btn">View Activities</button></a>
                     </div>
                 </div>
             </div>

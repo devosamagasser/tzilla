@@ -59,7 +59,7 @@
         <div class="">
             <div class="row justify-content-center align-items-center my-3 mr-0">
                 <div class="col-md-5 offset-md-1 mobile-spacing">
-                    <p class="side-double-line-blue side-title-darkBlue">{{$data->bahariya_tilte ?? ""}}</p>
+                    <p class="side-double-line-blue side-title-darkBlue">{{$data->bahariya_title ?? ""}}</p>
                     <p class="medium-blue-text">{{$data->bahariya_body}}</p>
                     <ul class="page-list2">
                         @foreach (explode("\n", $data->bahariya_extry);

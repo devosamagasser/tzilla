@@ -108,7 +108,7 @@
                     <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
                             class="side-title-green">Dining</span></p>
                     <p class="medium-blue-text">{{ $data['TzilaLodge']->dining_body }}</p>
-                    <a href="{{ route('eat_drink-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
+                    <a href="{{ route('eat-drink-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
                             Details <span class="animated-arrow">&#8594;</span></button></a>
                 </div>
                 <div class="col-md-6">
@@ -118,7 +118,7 @@
                     <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
                             class="side-title-green">Dining</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaLodge']->dining_body !!}</p>
-                    <a href="{{ route('eat_drink-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
+                    <a href="{{ route('eat-drink-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
                             Details <span class="animated-arrow">&#8594;</span></button></a>
                 </div>
 

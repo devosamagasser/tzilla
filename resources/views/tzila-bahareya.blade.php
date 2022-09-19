@@ -79,7 +79,7 @@
                 <div class="col-md-6 mobile-side mobile-spacing">
                     <p class="side-double-line-blue side-title-darkBlue">Bahariya's <span
                             class="side-title-lightBlue">Service & Facility</span></p>
-                    <p class="medium-blue-text"> {{ $data['TzilaBahareya']->service_title }}</p>
+                    <p class="medium-blue-text"> {!! $data['TzilaBahareya']->service_title !!}</p>
 
                 </div>
                 <div class="col-md-6">
@@ -88,7 +88,7 @@
                 <div class="col-md-6 desktop-side">
                     <p class="side-double-line-blue side-title-darkBlue">Bahariya's <span
                             class="side-title-lightBlue">Service & Facility</span></p>
-                    <p class="medium-blue-text"> {{ $data['TzilaBahareya']->service_title }}</p>
+                    <p class="medium-blue-text"> {!! $data['TzilaBahareya']->service_title !!}</p>
 
                 </div>
 
@@ -120,7 +120,7 @@
                 <div class="col-md-6 mobile-side mobile-spacing">
                     <p class="side-double-line-blue side-title-darkBlue">Bahariya's <span
                             class="side-title-lightBlue">Dining</span></p>
-                    <p class="medium-blue-text">{{ $data['TzilaBahareya']->dining_title }}</p>
+                    <p class="medium-blue-text">{!! $data['TzilaBahareya']->dining_title !!}</p>
                     <a href="{{ route('eat_drink-bahareya') }}"><button class="side-blue-btn my-3 animated-btn">
                             View Details <span class="animated-arrow">&#8594;</span>
                         </button></a>
@@ -131,7 +131,7 @@
                 <div class="col-md-6 desktop-side">
                     <p class="side-double-line-blue side-title-darkBlue">Bahariya's <span
                             class="side-title-lightBlue">Dining</span></p>
-                    <p class="medium-blue-text">{{ $data['TzilaBahareya']->dining_title }}</p>
+                    <p class="medium-blue-text">{!! $data['TzilaBahareya']->dining_title !!}</p>
                     <a href="{{ route('eat_drink-bahareya') }}"><button class="side-blue-btn my-3 animated-btn">
                             View Details <span class="animated-arrow">&#8594;</span>
                         </button></a>

@@ -37,9 +37,9 @@ Route::get('/camp-rooms',[App\Http\Controllers\CampRoomsController::class,'index
 Route::get('/send-request',[App\Http\Controllers\HomeController::class,'sendRequest'])->name('send.request');
 Route::get('/send',[App\Http\Controllers\HomeController::class,'send'])->name('send');
 Route::get('/contact-us',[App\Http\Controllers\HomeController::class,'contactUs'])->name('contact-us');
-Route::get('/eat-drink-bahareya',[App\Http\Controllers\EatController::class,'bahareya'])->name('eat_drink-bahareya');
-Route::get('/eat-drink-camp',[App\Http\Controllers\EatController::class,'camp'])->name('eat_drink-camp');
-Route::get('/eat-drink-lodge',[App\Http\Controllers\EatController::class,'lodge'])->name('eat_drink-bahareya');
+Route::get('/eat-drink-bahareya',[App\Http\Controllers\EatController::class,'bahareya'])->name('eat-drink-bahareya');
+Route::get('/eat-drink-camp',[App\Http\Controllers\EatController::class,'camp'])->name('eat-drink-camp');
+Route::get('/eat-drink-lodge',[App\Http\Controllers\EatController::class,'lodge'])->name('eat-drink-lodge');
 
 
 

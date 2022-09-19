@@ -26,7 +26,7 @@ class HomeController extends Controller
         $data['banners'] = HomeBanner::get();
         $data['home'] = Home::get();
         $data['galleries'] = Gallery::get();
-        $data['offers'] = Offer::get();
+        $data['offers'] = Offer::take(6)->get();
 
        // dd($data);
         // str_ireplace

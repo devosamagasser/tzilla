@@ -25,6 +25,8 @@
                                 <p class="medium-blue-text">
                                     {!! $item->body !!}
                                 </p>
+                                <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
+
                             </div>
                             <div class="col-md-6">
                                 <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
@@ -37,7 +39,8 @@
                             <div class="col-md-6 mobile-side mobile-spacing">
                                 <p class="side-double-line-gold side-title-darkBlue">{{$item->title}}</p>
                                 <p class="medium-blue-text">{!!$item->body!!}</p>
-                             
+                                <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
+
                             </div>
                             <div class="col-md-6">
                                 <img src="{{ asset('storage/'.$item->image) }}" class="side-img w-100">
@@ -45,7 +48,8 @@
                             <div class="col-md-6 desktop-side">
                               <p class="side-double-line-gold side-title-darkBlue">{{$item->title}}</p>
                               <p class="medium-blue-text">{!!$item->body!!}</p>
-                               
+                              <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
+
                             </div>
 
                         </div>
