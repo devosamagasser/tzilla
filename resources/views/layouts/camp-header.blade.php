@@ -1,6 +1,5 @@
 
-<nav class="navbar navbar-expand-sm navbar-dark fixed-top navi flex-column navi2" id="navbar">
-
+<nav class="navbar navbar-expand-sm navbar-dark fixed-top navi flex-column navi2 scrolled" id="navbar">
     <div class="navline2 w-100">
         <div class="container align-items-start">
             <a class="navbar-brand" href="{{ route('home') }}">
