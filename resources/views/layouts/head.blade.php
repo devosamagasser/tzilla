@@ -25,4 +25,8 @@
             color: red;
             /* background-color: #acf; */
         }
+        /* .errorTxt{
+  border: 1px solid red;
+  min-height: 20px;
+} */
     </style>

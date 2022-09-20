@@ -25,13 +25,32 @@
                 destination: 'required',
                 from: 'required',
                 to: 'required',
-                adults_number: 'required'
+                adults_number: {
+                    required:true,
+                    min:1
+                }
             },
             messages: {
                 destination: 'Destination is required.',
                 from: 'From is required.',
                 to: 'To is required.',
-                adults_number: 'Adults Number is required.',
+                adults_number: {
+                    required:'Adults Number is required.',
+                    min:'Adults number must be greater than 0'
+                },
+            },
+            errorPlacement: function(error, element) {
+                // if (element.type == 'checkbox') {
+                //     // error.appendTo(element.parent());
+                //     error.appendTo(element.parent().next("label"));
+                // }
+                if (element.attr("name") == "adults_number" ) {
+                    error.appendTo(element.parent().parent());
+                    // error.appendTo(element.parent().next("label"));
+                }
+                else {
+                    error.insertAfter(element);
+                }
             },
             submitHandler: function(form) {
                 $('body').append('<div id="cboxOverlay"></div>');

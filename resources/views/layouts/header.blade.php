@@ -45,7 +45,7 @@
                                         {{-- <input type="text" placeholder="Check In - Out" onfocus="(this.type='date')"
                                         class="form-control nav-selection-bar date-input" data-date-format="dd-mm-yyyy"> --}}
                                         <input class="form-control nav-selection-bar date-input input from"
-                                            type="text" required placeholder="Check In - Out" name="from"
+                                            type="text" required placeholder="Check In - Out" name="from" id="from"
                                             required />
                                            
                                     </div>
@@ -76,7 +76,7 @@
                                     </div>
                                   </div>
 
-                            
+                                  <div class="errorTxt"></div>
                                 <button type="submit" class="side-blue-btn2" id="booking_submit">Submit</button>
                             </form>
                         </div>
