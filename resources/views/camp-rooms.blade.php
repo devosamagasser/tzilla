@@ -189,14 +189,13 @@
                                                 class="pe-7s-users page-info2 align-middle"></span>
                                             {{ $item->adults }} adults</p>
                                     @endif
-                                    <div>
+                                   
                                 <p class="slide-title gold-text">Ameneties</p>
 
                                         @foreach (json_decode($item->ameneties,true) as $amenety)
                                         <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
                                         @endforeach    
                                          
-                                    </div>
                                 </div>
 
 
