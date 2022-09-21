@@ -41,12 +41,10 @@
                                 </div>
                                 <p class="slide-title green-text">Ameneties</p>
                                 <div>
-                                    <img src="{{ asset('assets/icons/2.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/9.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/5.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/3.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/28.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/8.png') }}" class="inner-icon" />
+                                    @foreach (json_decode($item->ameneties,true) as $amenety)
+                                    <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
+                                    @endforeach    
+                                       
                                 </div>
                                 <
                             </div>
@@ -79,11 +77,10 @@
                                 </div>
                                 <p class="slide-title green-text">Ameneties</p>
                                 <div>
-                                    <img src="{{ asset('assets/icons/2.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/9.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/5.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/3.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/8.png') }}" class="inner-icon" />
+                                    @foreach (json_decode($item->ameneties,true) as $amenety)
+                                    <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
+                                    @endforeach    
+                                    
                                 </div>
                                 <
                             </div>
@@ -110,11 +107,10 @@
 
                                 <p class="slide-title green-text">Ameneties</p>
                                 <div>
-                                    <img src="{{ asset('assets/icons/2.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/9.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/5.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/3.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/8.png') }}" class="inner-icon" />
+                                    @foreach (json_decode($item->ameneties,true) as $amenety)
+                                    <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
+                                    @endforeach    
+                                      
                                 </div>
                                 <
                             </div>

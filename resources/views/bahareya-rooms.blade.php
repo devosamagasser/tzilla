@@ -34,11 +34,10 @@
                                         class="text-part2 dark-blue-text">/night</span></p>
                                 <p class="slide-title light-blue-text">Ameneties</p>
                                 <div>
-                                    <img src="{{ asset('assets/icons/2.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/9.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/3.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/5.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/8.png') }}" class="inner-icon" />
+                                    @foreach (json_decode($item->ameneties,true) as $amenety)
+                                    <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
+                                    @endforeach    
+                                  
                                 </div>
                                 
                             </div>
@@ -63,11 +62,9 @@
                                         {{ $item->adults }} adults</p>
                                 </div>
                                 <div class="mb-4">
-                                    <img src="{{ asset('assets/icons/2.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/9.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/3.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/5.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/8.png') }}" class="inner-icon" />
+                                    @foreach (json_decode($item->ameneties,true) as $amenety)
+                                    <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
+                                    @endforeach    
                                 </div>
                                 <p class="light-blue-text note-text mb-0">*Extra beds are available upon request for an
                                     extra fee
@@ -99,11 +96,9 @@
                                 </div>
                                 <p class="slide-title light-blue-text">Ameneties</p>
                                 <div>
-                                    <img src="{{ asset('assets/icons/2.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/9.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/3.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/5.png') }}" class="inner-icon mr-3" />
-                                    <img src="{{ asset('assets/icons/28.png') }}" class="inner-icon" />
+                                    @foreach (json_decode($item->ameneties,true) as $amenety)
+                                    <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
+                                    @endforeach    
                                 </div>
                                 
                             </div>

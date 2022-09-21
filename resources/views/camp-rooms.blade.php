@@ -69,11 +69,10 @@
                                 <p class="slide-title gold-text">Ameneties</p>
                                 @if ($item->price and $item->double)
                                     <div>
-                                        <img src="{{ asset('assets/icons/2.png') }}" class="inner-icon mr-3" />
-                                        <img src="{{ asset('assets/icons/9.png') }}" class="inner-icon mr-3" />
-                                        <img src="{{ asset('assets/icons/26.png') }}" class="inner-icon mr-3" />
-                                        <img src="{{ asset('assets/icons/27.png') }}" class="inner-icon mr-3" />
-                                        <img src="{{ asset('assets/icons/25.png') }}" class="inner-icon" />
+                                        @foreach (json_decode($item->ameneties,true) as $amenety)
+                                        <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
+                                        @endforeach    
+                                       
                                     </div>
                                 @endif
 
@@ -129,11 +128,10 @@
                                 <p class="slide-title gold-text">Ameneties</p>
                                 @if ($item->price and $item->double)
                                     <div>
-                                        <img src="{{ asset('assets/icons/2.png') }}" class="inner-icon mr-3" />
-                                        <img src="{{ asset('assets/icons/9.png') }}" class="inner-icon mr-3" />
-                                        <img src="{{ asset('assets/icons/26.png') }}" class="inner-icon mr-3" />
-                                        <img src="{{ asset('assets/icons/27.png') }}" class="inner-icon mr-3" />
-                                        <img src="{{ asset('assets/icons/25.png') }}" class="inner-icon" />
+                                        @foreach (json_decode($item->ameneties,true) as $amenety)
+                                        <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
+                                        @endforeach    
+                                         
                                     </div>
                                 @endif
 
