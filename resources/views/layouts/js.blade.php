@@ -11,28 +11,7 @@
 
 <script src="{{ asset('assets/js/datePicker.js') }}"></script>
 
-<script>
-       $(function () {
-      $(document).scroll(function () {
-        var $nav = $(".fixed-top");
-        var $nav_img = $('.navbar-brand img');
-        var $switch = $('.nav-switch img')
-        $nav.toggleClass('scrolled', $(this).scrollTop() > $nav.height());
-        if ($(document).scrollTop() > $nav.height()) {
-          $nav_img.attr("src", "{{asset('assets/images/bahareya-scoll.svg')}}");
 
-        } else {
-          $nav_img.attr("src", "{{asset('assets/images/bahareya-fade.svg')}}");
-
-
-        }
-      });
-
-    });
-
-
-    
-</script>
 <script type="text/javascript">
     $(function(){
     
@@ -46,13 +25,32 @@
                 destination: 'required',
                 from: 'required',
                 to: 'required',
-                adults_number: 'required'
+                adults_number: {
+                    required:true,
+                    min:1
+                }
             },
             messages: {
                 destination: 'Destination is required.',
                 from: 'From is required.',
                 to: 'To is required.',
-                adults_number: 'Adults Number is required.',
+                adults_number: {
+                    required:'Adults Number is required.',
+                    min:'Adults number must be greater than 0'
+                },
+            },
+            errorPlacement: function(error, element) {
+                // if (element.type == 'checkbox') {
+                //     // error.appendTo(element.parent());
+                //     error.appendTo(element.parent().next("label"));
+                // }
+                if (element.attr("name") == "adults_number" ) {
+                    error.appendTo(element.parent().parent());
+                    // error.appendTo(element.parent().next("label"));
+                }
+                else {
+                    error.insertAfter(element);
+                }
             },
             submitHandler: function(form) {
                 $('body').append('<div id="cboxOverlay"></div>');

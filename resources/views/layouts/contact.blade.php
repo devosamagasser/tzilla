@@ -1,4 +1,5 @@
-<div class="container">
+<div class="contact-section d-flex align-items-center" style="background-image: url({{asset('/assets/images/Layer2.svg')}});">
+    <div class="container">
     <div class="row align-items-center">
         <div class="col-md-6 text-center p-4">
             <p class="mid-title medium-dark-blue-text">Stay Connected</p>
@@ -47,4 +48,5 @@
             </form>
         </div>
     </div>
+</div>
 </div>

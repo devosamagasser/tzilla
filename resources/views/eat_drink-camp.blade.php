@@ -1,4 +1,4 @@
-@extends('layouts.app')
+@extends('layouts.camp-app')
 
 @section('content')
 

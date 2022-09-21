@@ -3,6 +3,7 @@ $(function() {
             parentEl: $(".selector"),
             drops: "auto",
             autoApply: true,
+            minDate: new Date()
         },
         function(start, end, label) {}
     );
