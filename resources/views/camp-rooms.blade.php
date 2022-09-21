@@ -190,6 +190,8 @@
                                             {{ $item->adults }} adults</p>
                                     @endif
                                     <div>
+                                <p class="slide-title gold-text">Ameneties</p>
+
                                         @foreach (json_decode($item->ameneties,true) as $amenety)
                                         <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
                                         @endforeach    
