@@ -56,10 +56,10 @@
 
         </div>
 
-        <div class="view-dining-menu">
+        {{--<div class="view-dining-menu">
             <img src="{{ asset('assets/images/view-img3.png') }}" class="view-section">
             <img src="{{ asset('assets/images/Eat-Drink-Lodge.jpg') }}" class="view-section2">
-        </div>
+        </div>--}}
 
 
     </main>

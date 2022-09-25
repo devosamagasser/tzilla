@@ -369,10 +369,15 @@ option{
 	font-size: 0.9rem;
 	text-align: center;
 }
+.guest-type{
+	color: #FFFFFF;
+	font-size: 0.9rem;
+}
 .page-counter .minus, .page-counter .plus{
 	border: 1px solid #FFFFFF;
 	border-radius: 50px;
-	padding: 0 0.55rem;
+    padding: 0.1rem 0.55rem;
+    line-height: 1;
 }
 .page-counter .minus:focus, .page-counter .minus:hover, .page-counter .plus:focus, .page-counter .plus:hover{
 	background-color: #FFFFFF;
@@ -962,6 +967,14 @@ a, a:hover{
 .bahariya-offers .offer-caption, .lodge-offers .offer-caption, .camp-offers .offer-caption{
 	height: 15rem;
 } 
+.bahariya-offers .slide-title, .lodge-offers .slide-title, .camp-offers .slide-title{
+	height: 5rem;
+	overflow: scroll;
+}
+.bahariya-offers .slide-title::-webkit-scrollbar, .lodge-offers .slide-title::-webkit-scrollbar,
+.camp-offers .slide-title::-webkit-scrollbar{
+	display: none;
+}
 .contact-form label{
 	font-family: 'bold';
 	font-size: 0.8rem;

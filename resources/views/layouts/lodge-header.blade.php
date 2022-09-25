@@ -1,8 +1,8 @@
 
-<nav class="navbar navbar-expand-sm navbar-dark fixed-top navi flex-column navi2 scrolled" id="navbar">
+<nav class="navbar navbar-expand-sm navbar-dark fixed-top navi flex-column navi2 " id="navbar">
 
     <div class="navline2 w-100">
-        <div class="container align-items-start">
+        <div class="container-fluid align-items-start">
             <a class="navbar-brand" href="{{ route('home') }}">
                 <img src="{{asset('assets/images/lodge-fade.svg')}}" class="tzila-logo" />
             </a>
@@ -20,65 +20,89 @@
                             @endforeach
                            
                         @endif
-                            <form action="{{ route('booking') }}" method="POST" id="booking_form">
-                                @csrf
-                                <div class="input-group mb-4">
-                                    <div class="select location-select w-100">
-                                        <select data-btn-class="btn-danger btn-block" size="1" name="destination"
-                                            required class="selectpicker form-control nav-selection-bar pr-3"
-                                            id="destination" placeholder="Choose Your Destination" data-width="fit">
-                                            <div class="optionList">
-                                                <option disabled="true" selected="true">Choose Your Destination
-                                                </option>
-                                                <option value="tzila_bahariya">Tzila Bahariya</option>
-                                                <option value="tzila_camp">Tzila Camp</option>
-                                                <option value="tzila_lodge">Tzila Lodge</option>
-                                            </div>
-                                            @error('destination')
-                                                error
-                                            @enderror
-                                        </select>
-                                    </div>
+                        <form action="{{ route('booking') }}" method="POST" id="booking_form">
+                            @csrf
+                            <div class="input-group mb-4">
+                                <div class="select location-select w-100">
+                                    <select data-btn-class="btn-danger btn-block" size="1" name="destination"
+                                        required class="selectpicker form-control nav-selection-bar pr-3"
+                                        id="destination" placeholder="Choose Your Destination" data-width="fit">
+                                        <div class="optionList">
+                                            <option disabled="true" selected="true">Choose Your Destination
+                                            </option>
+                                            <option value="tzila_bahariya">Tzila Bahariya</option>
+                                            <option value="tzila_camp">Tzila Camp</option>
+                                            <option value="tzila_lodge">Tzila Lodge</option>
+                                        </div>
+                                        @error('destination')
+                                            error
+                                        @enderror
+                                    </select>
                                 </div>
-                                <div class="input-group mr-2 mb-4">
-                                    <div class="select calendar-select w-100">
-                                        {{-- <input type="text" placeholder="Check In - Out" onfocus="(this.type='date')"
-                                        class="form-control nav-selection-bar date-input" data-date-format="dd-mm-yyyy"> --}}
-                                        <input class="form-control nav-selection-bar date-input input from"
-                                            type="text" required placeholder="Check In - Out" name="from"
-                                            required />
-                                           
-                                    </div>
+                            </div>
+                            <div class="input-group mr-2 mb-4">
+                                <div class="select calendar-select w-100">
+                                    {{-- <input type="text" placeholder="Check In - Out" onfocus="(this.type='date')"
+                                    class="form-control nav-selection-bar date-input" data-date-format="dd-mm-yyyy"> --}}
+                                    <input class="form-control nav-selection-bar date-input input from"
+                                        type="text" required placeholder="Check In - Out" name="from" id="from"
+                                        required />
+                                       
                                 </div>
-                                <div class="input-group mr-2 mb-4">
+                            </div>
+                            <div class="input-group mr-2 mb-4">
 
-                                    <div class="select calendar-select w-100">
+                                <div class="select calendar-select w-100">
 
-                                        <input class="form-control nav-selection-bar date-input input to" type="text"
-                                            required placeholder="Check In - Out" name="to" required />
-                                    </div>
+                                    <input class="form-control nav-selection-bar date-input input to" type="text"
+                                        required placeholder="Check In - Out" name="to" required />
                                 </div>
-                                <div class="number page-counter d-flex justify-content-between align-items-center mb-5">
-                                    <label><i class="fas fa-bed"></i> Guests</label>
+                            </div>
+                            {{--<div class="number page-counter d-flex justify-content-between align-items-center mb-5">
+                                <label><i class="fas fa-bed"></i> Guests</label>
+                                <div>
+                                  <div class="mb-2">
+                                    <i class="fas fa-male mr-2 guest-icon"></i>
+                                    <span class="minus"><i class="fas fa-caret-left"></i></span>
+                                    <input type="text" value="0" name="adults_number" required/>
+                                    <span class="plus"><i class="fas fa-caret-right"></i></span>
+                                  </div>
+                                  <div>
+                                    <i class="fas fa-child mr-2 guest-icon"></i>
+                                    <span class="minus"><i class="fas fa-caret-left"></i></span>
+                                    <input type="text" value="0" name="children" required/>
+                                    <span class="plus"><i class="fas fa-caret-right"></i></span>
+                                  </div>
+                                </div>
+                              </div>--}}
+                              <div>
+                              <div class="number page-counter d-flex justify-content-between align-items-center mb-2">
+                                <label><i class="fas fa-bed"></i> Guests</label>
+                                <div>
+                                  <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <i class="fas fa-male guest-icon"></i>
+                                     <span class="mr-2 guest-type">Adult</span>
                                     <div>
-                                      <div class="mb-2">
-                                        <i class="fas fa-male mr-2 guest-icon"></i>
-                                        <span class="minus"><i class="fas fa-caret-left"></i></span>
-                                        <input type="text" value="0" name="adults_number" required/>
-                                        <span class="plus"><i class="fas fa-caret-right"></i></span>
-                                      </div>
-                                      <div>
-                                        <i class="fas fa-child mr-2 guest-icon"></i>
-                                        <span class="minus"><i class="fas fa-caret-left"></i></span>
-                                        <input type="text" value="0" name="children" required/>
-                                        <span class="plus"><i class="fas fa-caret-right"></i></span>
-                                      </div>
+                                      <span class="minus"><i class="fas fa-caret-left"></i></span>
+                                      <input type="text" value="0" name="adults_number" required/>
+                                      <span class="plus"><i class="fas fa-caret-right"></i></span>
                                     </div>
                                   </div>
-
-                            
-                                <button type="submit" class="side-blue-btn2" id="booking_submit">Submit</button>
-                            </form>
+                                  <div class="d-flex justify-content-between align-items-center">
+                                    <i class="fas fa-child guest-icon"></i>
+                                    <span class="mr-2 guest-type">Kid</span>
+                                    <div>
+                                      <span class="minus"><i class="fas fa-caret-left"></i></span>
+                                      <input type="text" value="0" name="children" required/>
+                                      <span class="plus"><i class="fas fa-caret-right"></i></span>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              </div>
+                              <div class="errorTxt"></div>
+                            <button type="submit" class="side-blue-btn2 mt-5" id="booking_submit">Submit</button>
+                        </form>
                         </div>
                     </a>
                 </li>

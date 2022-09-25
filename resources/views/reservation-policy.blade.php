@@ -1,4 +1,4 @@
-@extends('layouts.app')
+@extends('layouts.policy-app')
 
 @section('content')
     <main>

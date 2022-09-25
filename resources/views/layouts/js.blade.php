@@ -45,7 +45,7 @@
                 //     error.appendTo(element.parent().next("label"));
                 // }
                 if (element.attr("name") == "adults_number" ) {
-                    error.appendTo(element.parent().parent());
+                    error.appendTo(element.parent().parent().parent().parent().parent());
                     // error.appendTo(element.parent().next("label"));
                 }
                 else {
@@ -154,7 +154,7 @@
         $('.minus').click(function() {
             var $input = $(this).parent().find('input');
             var count = parseInt($input.val()) - 1;
-            count = count < 1 ? 1 : count;
+            count = count < 1 ? 0 : count;
             $input.val(count);
             $input.change();
             return false;
