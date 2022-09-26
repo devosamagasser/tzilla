@@ -63,7 +63,7 @@
                 <div class="item">
                     <img src="{{ asset('storage/' . $data->bahareya) }}" class="owl-slide-img">
                     <div class="activities-caption text-center">
-                        <p class="dark-blue-text page-info2 bold-font">Bahareya Oasis</p>
+                        <p class="dark-blue-text page-info2 bold-font">Bahariya Oasis</p>
                         <a href="{{route('activities-bahareya')}}"><button class="side-blue-btn">View Activities</button></a>
                     </div>
                 </div>
