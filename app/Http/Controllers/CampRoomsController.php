@@ -12,7 +12,7 @@ class CampRoomsController extends Controller
 
     public function index()
     {
-        $data = CampRoom::get();
+        $data['CampRoom'] = CampRoom::get();
         $data['subTitle'] = PageSubTitle::first();
 
        // dd($data);

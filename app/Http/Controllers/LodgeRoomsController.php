@@ -10,7 +10,7 @@ class LodgeRoomsController extends Controller
 
     public function index()
     {
-        $data = LodgeRoom::get();
+        $data['LodgeRoom'] = LodgeRoom::get();
         $data['subTitle'] = PageSubTitle::first();
 
        // dd($data);

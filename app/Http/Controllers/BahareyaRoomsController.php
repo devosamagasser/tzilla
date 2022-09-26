@@ -24,7 +24,7 @@ class BahareyaRoomsController extends Controller
     // }
     public function index()
     {
-        $data = BahareyaRoom::get();
+        $data['BahareyaRoom'] = BahareyaRoom::get();
         $data['subTitle'] = PageSubTitle::first();
 
        // dd($data);

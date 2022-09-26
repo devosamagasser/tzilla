@@ -18,7 +18,7 @@
     <main>
         <div class="container">
 
-            @foreach ($data as $key => $item)
+            @foreach ($data['BahareyaRoom'] as $key => $item)
                 @if ($key % 2 == 0)
                     <div class="section-space-top-100">
                         <div class="row justify-content-center align-items-center my-3">
