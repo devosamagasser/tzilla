@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Eat;
 use App\Models\OurImpact;
+use App\Models\PageSubTitle;
 
 class EatController extends Controller
 {
@@ -14,6 +15,7 @@ class EatController extends Controller
         if(!$data['data']) abort(404);
         $data['images'] = explode(",", $data['data']->images);
        // dd($data);
+       $data['subTitle'] = PageSubTitle::first();
 
         return view('eat_drink-bahareya', compact('data'));
     }
@@ -24,6 +26,7 @@ class EatController extends Controller
         if(!$data['data']) abort(404);
 
         $data['images'] = explode(",", $data['data']->images);
+        $data['subTitle'] = PageSubTitle::first();
 
         return view('eat_drink-camp', compact('data'));
     }
@@ -34,6 +37,7 @@ class EatController extends Controller
         if(!$data['data']) abort(404);
 
         $data['images'] = explode(",", $data['data']->images);
+        $data['subTitle'] = PageSubTitle::first();
 
         return view('eat_drink-lodge', compact('data'));
     }

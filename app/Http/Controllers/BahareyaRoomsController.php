@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\LodgeRoom;
 use App\Models\BahareyaRoom;
+use App\Models\PageSubTitle;
 
 class BahareyaRoomsController extends Controller
 {
@@ -24,6 +25,8 @@ class BahareyaRoomsController extends Controller
     public function index()
     {
         $data = BahareyaRoom::get();
+        $data['subTitle'] = PageSubTitle::first();
+
        // dd($data);
         return view('bahareya-rooms', compact('data'));
     }
