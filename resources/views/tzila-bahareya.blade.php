@@ -9,7 +9,7 @@
                 </div>
                 <div class="slider-text">
                     <p class="slide-title">Tzila Bahariya</p>
-                    <p class="slide-subtitle">A resort like no other</p>
+                    <p class="slide-subtitle">{!!$data['TzilaBahareya']->subtitle!!}</p>
                 </div>
             </div>
         </div>
@@ -58,7 +58,7 @@
         <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3">
                 <div class="col-md-6 mobile-spacing">
-                    <p class="side-double-line-blue side-title-darkBlue">Bahariya's <span
+                    <p class="side-double-line-blue side-title-darkBlue"><span
                             class="side-title-lightBlue">Rooms</span></p>
                     <p class="medium-blue-text">
                         {!! $data['TzilaBahareya']->room_title !!}

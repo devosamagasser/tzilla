@@ -80,14 +80,13 @@ body{
 }
 .navi.scrolled .tzila-logo{
 	transition: 0.3s ease;
-	width: 9rem;
+	width: 14rem;
 	height: 5rem;
 	margin-top: 0rem;
-	width: 14rem;
 }
 .navi2.scrolled .tzila-logo{
 	width: 20rem;
-}
+} 
 .navi .nav-item .nav-link.active{
 	color: #BC9E66;
 }
@@ -310,11 +309,11 @@ option{
     width: 22rem;
     height: 0;
     opacity: 0;
+    display: none;
     position: absolute;
     right: 0.5rem;
     top: 3rem;
     z-index: 1;
-	display: none;
 }
 .navi.scrolled .book-btn-expand, .text-navi .book-btn-expand{
 	top: 1rem;
@@ -399,7 +398,7 @@ option{
 }
 .navi.scrolled .navline2{
 	background-color: #F1F2F2;
-	padding: 1rem 0rem;
+	padding: 0rem;
 	transition: 0.3s ease-in-out;
 	box-shadow: 0px 0px 8px 0px lightgrey;
 }
@@ -895,7 +894,7 @@ a, a:hover{
 	margin: auto;
 }
 .contact-section{
-	
+	background-image: url(../images/layer2.svg);
 	/*min-height: 100vh;*/
 	background-size: cover;
 	background-position: center;
@@ -912,11 +911,16 @@ a, a:hover{
 	padding: 1rem;
 	width: 100%;
 	color: #14284D;
+	text-align: center;
 }
 .activities-caption{
 	background-color: #ffffff;
 	padding: 1.5rem;
-
+	height: 12rem;
+    overflow: scroll;
+}
+.activities-caption::-webkit-scrollbar{
+	display: none;
 }
 .caption-link, .caption-link:hover{
 	color: #b79346;
@@ -928,6 +932,7 @@ a, a:hover{
 	width: 80%;
 	white-space: nowrap;
 	overflow: hidden;
+	margin: auto;
 }
 .offers-carousel .item{
 	position: relative;
@@ -1152,9 +1157,10 @@ a, a:hover{
 }
 .animated-btn{
 	width: 12rem;
-	 transition: all 0.2s linear 0s;
-	 position: relative;
-	 display: inline-block;
+ 	transition: all 0.2s linear 0s;
+ 	position: relative;
+ 	display: inline-block;
+ 	text-transform: uppercase;
 }
 .animated-btn:hover > .animated-arrow{
 	display: inline-block;
@@ -1627,6 +1633,15 @@ a, a:hover{
 	border-radius: 6px;
 	width: 100%;
 }
+.event-overimg-text{
+	position: absolute;
+	top: 1rem;
+	font-family: 'graced';
+	font-size: 1.5rem;
+    text-align: center;
+    margin: auto;
+    width: 100%;
+}
 /*
 ####################################################
 M E D I A  Q U E R I E S
@@ -1681,9 +1696,6 @@ Custom media queries
 
 
 @media only screen and (max-width: 768px) {
-	.navi2.scrolled .tzila-logo{
-	    width: 14rem;
-}
 	.head-slider .carousel-control-prev{
 		left: 40%;
 	}
@@ -1714,6 +1726,9 @@ Custom media queries
 	    width: 10rem;
 	    height: 10rem;
 	    margin-top: 1rem;
+	}
+	.navi2.scrolled .tzila-logo{
+	    width: 14rem;
 	}
 	.navi .navline2 .menu{
 		right: 0;
