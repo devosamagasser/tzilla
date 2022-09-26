@@ -76,7 +76,7 @@
         <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3">
                 <div class="col-md-6 mobile-side mobile-spacing">
-                    <p class="side-double-line-blue side-title-darkBlue">Bahariya's <span
+                    <p class="side-double-line-blue side-title-darkBlue"><span
                             class="side-title-lightBlue">Service & Facility</span></p>
                     <p class="medium-blue-text"> {!! $data['TzilaBahareya']->service_title !!}</p>
 
@@ -85,7 +85,7 @@
                     <img src="{{ asset('storage/' . $data['TzilaBahareya']->service_image) }}" class="side-img w-100">
                 </div>
                 <div class="col-md-6 desktop-side">
-                    <p class="side-double-line-blue side-title-darkBlue">Bahariya's <span
+                    <p class="side-double-line-blue side-title-darkBlue"><span
                             class="side-title-lightBlue">Service & Facility</span></p>
                     <p class="medium-blue-text"> {!! $data['TzilaBahareya']->service_title !!}</p>
 
@@ -99,7 +99,7 @@
         <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3">
                 <div class="col-md-6 mobile-spacing">
-                    <p class="side-double-line-blue side-title-darkBlue">Bahariya's <span
+                    <p class="side-double-line-blue side-title-darkBlue"><span
                             class="side-title-lightBlue">Activities</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaBahareya']->activities_title !!}</p>
                     <a href="{{ route('activities-bahareya') }}">
@@ -117,7 +117,7 @@
         <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3">
                 <div class="col-md-6 mobile-side mobile-spacing">
-                    <p class="side-double-line-blue side-title-darkBlue">Bahariya's <span
+                    <p class="side-double-line-blue side-title-darkBlue"><span
                             class="side-title-lightBlue">Dining</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaBahareya']->dining_title !!}</p>
                     <a href="{{ route('eat-drink-bahareya') }}"><button class="side-blue-btn my-3 animated-btn">
@@ -128,7 +128,7 @@
                     <img src="{{ asset('storage/' . $data['TzilaBahareya']->dining_image) }}" class="side-img w-100" />
                 </div>
                 <div class="col-md-6 desktop-side">
-                    <p class="side-double-line-blue side-title-darkBlue">Bahariya's <span
+                    <p class="side-double-line-blue side-title-darkBlue"><span
                             class="side-title-lightBlue">Dining</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaBahareya']->dining_title !!}</p>
                     <a href="{{ route('eat-drink-bahareya') }}"><button class="side-blue-btn my-3 animated-btn">

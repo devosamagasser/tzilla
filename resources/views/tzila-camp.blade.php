@@ -60,7 +60,7 @@
         <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3">
                 <div class="col-md-6 mobile-spacing">
-                    <p class="side-double-line-gold side-title-darkBlue">Camp's <span class="side-title-gold">Tents</span>
+                    <p class="side-double-line-gold side-title-darkBlue"><span class="side-title-gold">Tents</span>
                     </p>
                     <p class="medium-blue-text">{!! $data['TzilaCamp']->tents_body !!}</p>
                     <a href="{{ route('camp-rooms') }}"><button class="side-gold-btn my-3 animated-btn">View Details
@@ -75,7 +75,7 @@
         <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3">
                 <div class="col-md-6 mobile-side mobile-spacing">
-                    <p class="side-double-line-gold side-title-darkBlue">Camp's <span class="side-title-gold">Service &
+                    <p class="side-double-line-gold side-title-darkBlue"><span class="side-title-gold">Service &
                             Facility</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaCamp']->service_body !!}</p>
 
@@ -84,7 +84,7 @@
                     <img src="{{ asset('storage/' . $data['TzilaCamp']->service_image) }}" class="side-img w-100">
                 </div>
                 <div class="col-md-6 desktop-side">
-                    <p class="side-double-line-gold side-title-darkBlue">Camp's <span class="side-title-gold">Service &
+                    <p class="side-double-line-gold side-title-darkBlue"><span class="side-title-gold">Service &
                             Facility</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaCamp']->service_body !!}</p>
                 </div>
@@ -95,7 +95,7 @@
         <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3">
                 <div class="col-md-6 mobile-spacing">
-                    <p class="side-double-line-gold side-title-darkBlue">Camp's <span
+                    <p class="side-double-line-gold side-title-darkBlue"><span
                             class="side-title-gold">Activities</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaCamp']->activities_body !!}</p>
                     <a href="{{ route('activities-camp') }}"><button class="side-gold-btn my-3 animated-btn">View
@@ -111,7 +111,7 @@
         <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3">
                 <div class="col-md-6 mobile-side mobile-spacing">
-                    <p class="side-double-line-gold side-title-darkBlue">Camp's <span class="side-title-gold">Dining</span>
+                    <p class="side-double-line-gold side-title-darkBlue"><span class="side-title-gold">Dining</span>
                     </p>
                     <p class="medium-blue-text">{!! $data['TzilaCamp']->dining_body !!}</p>
                     <a href="{{ route('eat-drink-camp') }}"><button class="side-gold-btn my-3 animated-btn">View
@@ -122,7 +122,7 @@
                     <img src="{{ asset('storage/' . $data['TzilaCamp']->dining_image) }}" class="side-img w-100">
                 </div>
                 <div class="col-md-6 desktop-side">
-                    <p class="side-double-line-gold side-title-darkBlue">Camp's <span class="side-title-gold">Dining</span>
+                    <p class="side-double-line-gold side-title-darkBlue"><span class="side-title-gold">Dining</span>
                     </p>
                     <p class="medium-blue-text">{!! $data['TzilaCamp']->dining_body !!}</p>
                     <a href="{{ route('eat-drink-camp') }}"><button class="side-gold-btn my-3 animated-btn">View

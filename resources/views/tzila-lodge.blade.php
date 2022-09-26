@@ -54,7 +54,7 @@
         <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3">
                 <div class="col-md-6 mobile-spacing">
-                    <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
+                    <p class="side-double-line-green side-title-darkBlue"><span
                             class="side-title-green">Rooms</span></p>
                     <p class="medium-blue-text">{!!$data['TzilaLodge']->rooms_body !!}</p>
                     <a href="{{ route('lodge-rooms') }}"><button class="side-green-btn my-3 animated-btn">View Details
@@ -90,7 +90,7 @@
         <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3">
                 <div class="col-md-6">
-                    <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
+                    <p class="side-double-line-green side-title-darkBlue"><span
                             class="side-title-green">Activities</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaLodge']->activities_body !!}</p>
                     <a href="{{ route('activities-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
@@ -105,7 +105,7 @@
         <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3">
                 <div class="col-md-6 mobile-side mobile-spacing">
-                    <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
+                    <p class="side-double-line-green side-title-darkBlue"><span
                             class="side-title-green">Dining</span></p>
                     <p class="medium-blue-text">{{ $data['TzilaLodge']->dining_body }}</p>
                     <a href="{{ route('eat-drink-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
@@ -115,7 +115,7 @@
                     <img src="{{ asset('storage/' . $data['TzilaLodge']->dining_image) }}" class="side-img w-100">
                 </div>
                 <div class="col-md-6 desktop-side">
-                    <p class="side-double-line-green side-title-darkBlue">The Lodge's <span
+                    <p class="side-double-line-green side-title-darkBlue"><span
                             class="side-title-green">Dining</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaLodge']->dining_body !!}</p>
                     <a href="{{ route('eat-drink-lodge') }}"><button class="side-green-btn my-3 animated-btn">View
