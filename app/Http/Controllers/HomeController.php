@@ -27,7 +27,7 @@ class HomeController extends Controller
         $data['banners'] = HomeBanner::get();
         $data['home'] = Home::get();
         $data['galleries'] = Gallery::get();
-        $data['offers'] = Offer::take(6)->get();
+        $data['offers'] = Offer::take(6)->orderBy('id','DESC')->get();
         $data['subTitle'] = PageSubTitle::first();
 
        // dd($data);

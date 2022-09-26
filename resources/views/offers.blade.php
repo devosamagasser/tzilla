@@ -29,8 +29,7 @@
                 </div>
                 <div class="row">
                     <div class="col-md-10 offset-md-1 text-center">
-                        <p class="dark-blue-text page-info">Maecenas interdum lorem eleifend orci aliquam mollis. Aliquam
-                            non rhoncus magna. Suspendisse aliquet tincidunt enim, ut commodo elit feugiat et.</p>
+                        <p class="dark-blue-text page-info">{!!$data['subTitle']->offers ?? "" !!}</p>
                     </div>
                 </div>
                 <div class="row">
