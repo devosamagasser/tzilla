@@ -54,7 +54,7 @@
             </div>
             <div class="row">
                 <div class="col-md-6 offset-md-3 text-center">
-                    <p class="dark-blue-text page-info">{!!$data['subTitle']->tip_home ?? "" !!}</p>
+                    <p class="dark-blue-text page-info">{!!$data['subTitle']->top_home ?? "" !!}</p>
                 </div>
             </div>
             <div class="row">

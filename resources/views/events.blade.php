@@ -44,7 +44,7 @@
     <div class="container">
         <div class="row justify-content-between align-items-center">
             <div class="col-md-12 text-center">
-                <p class="side-subtitle-darkBlue">Our Happy Customer</p>
+                <p class="side-subtitle-darkBlue">Our Happy Customers</p>
             </div>
         </div>
         <div class="row mb-5">
