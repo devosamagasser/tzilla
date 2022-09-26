@@ -1,25 +1,24 @@
 @extends('layouts.bahareya-app')
 
 @section('content')
-
-<div id="carouselExampleControls" class="carousel slide head-slider2">
-  <div class="carousel-inner">
-    <div class="carousel-item active">
-      <div class="overlay-gradient">
-        <img class="d-block w-100 sliderImg" src="{{asset('assets/images/slide-head2.jpg')}}" alt="Slide" />
-      </div>
-      <div class="slider-text">
-        <p class="slide-title">Tzila Bahariya</p>
-        <p class="slide-subtitle">A resort like no other</p>
-      </div>
+    <div id="carouselExampleControls" class="carousel slide head-slider2">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="overlay-gradient">
+                    <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/slide-head2.jpg') }}" alt="Slide" />
+                </div>
+                <div class="slider-text">
+                    <p class="slide-title">Tzila Bahariya</p>
+                    <p class="slide-subtitle">A resort like no other</p>
+                </div>
+            </div>
+        </div>
     </div>
-  </div>
-</div>
     <div class="section-space-yaxis-100">
         <div class="container">
             <div class="row">
                 <div class="col-md-12 text-center">
-                    <img src="{{asset('assets/images/pyramids-icon.svg')}}" class="pattern-icon mb-4" />
+                    <img src="{{ asset('assets/images/pyramids-icon.svg') }}" class="pattern-icon mb-4" />
                 </div>
             </div>
             <div class="row">
@@ -34,7 +33,7 @@
             </div>
             <div class="row">
                 <div class="col-md-12 text-center">
-                    <img src="{{asset('assets/images/pyramids-icon.svg')}}" class="reverse-pattern" />
+                    <img src="{{ asset('assets/images/pyramids-icon.svg') }}" class="reverse-pattern" />
                 </div>
             </div>
         </div>
@@ -51,7 +50,7 @@
     <div class="container my-5">
         <div class="row">
             <div class="col-md-12 text-center">
-                <img src="{{asset('assets/images/pyramids-collection2.svg')}}" class="pattern-icon mt-5" />
+                <img src="{{ asset('assets/images/pyramids-collection2.svg') }}" class="pattern-icon mt-5" />
             </div>
         </div>
     </div>
@@ -95,7 +94,7 @@
             </div>
         </div>
 
-      
+
 
         <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3">

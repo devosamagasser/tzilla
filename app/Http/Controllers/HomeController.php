@@ -13,6 +13,7 @@ use App\Models\HomeBanner;
 use App\Models\RequestData;
 use Illuminate\Http\Request;
 use App\Http\Requests\BookRequest;
+use App\Models\PageSubTitle;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Redirect;
 use Illuminate\Support\Facades\Validator;
@@ -27,6 +28,7 @@ class HomeController extends Controller
         $data['home'] = Home::get();
         $data['galleries'] = Gallery::get();
         $data['offers'] = Offer::take(6)->get();
+        $data['subTitle'] = PageSubTitle::first();
 
        // dd($data);
         // str_ireplace

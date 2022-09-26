@@ -55,10 +55,7 @@
             </div>
             <div class="row">
                 <div class="col-md-6 offset-md-3 text-center">
-                    <p class="dark-blue-text page-info">Etiam facilisis ligula nec velit posuere egestas. Nunc
-                        dictum lectus sem, vel dignissim purus luctus quis. Vestibulum et ligula suscipit, hendrerit
-                        erat a, ultricies velit. Praesent convallis in lorem nec blandit. Phasellus a porta tellus.
-                        Suspendisse sagittis metus enim</p>
+                    <p class="dark-blue-text page-info">{!!$data['subTitle']->tip_home ?? "" !!}</p>
                 </div>
             </div>
             <div class="row">
@@ -184,8 +181,7 @@
             </div>
             <div class="row mb-5">
                 <div class="col-md-6 offset-md-3 text-center">
-                    <p class="dark-blue-text page-info">Etiam facilisis ligula nec velit posuere egestas. Nunc
-                        dictum lectus sem, vel dignissim purus luctus quis. Vestibulum et ligula suscipit.</p>
+                    <p class="dark-blue-text page-info">{!!$data['subTitle']->lower_home ?? "" !!}</p>
                 </div>
             </div>
             <div class="row">
@@ -196,6 +192,7 @@
                                 <img src="{{ asset('storage/' . $offer->image) }}" class="owl-slide-img">
                                 <div class="offer-caption">
                                     <p class="offer-info dark-blue-text">{{ $offer->title }}</p>
+                                    <p class="offer-info dark-blue-text">{{ $offer->type }}</p>
                                     <a href="{{ route('offers-inner', $offer->id) }}" class="caption-link">Book Now
                                         &#x27F6;</a>
                                 </div>

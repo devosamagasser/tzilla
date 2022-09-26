@@ -28,7 +28,7 @@
             </div>
             <div class="row">
                 <div class="col-md-8 offset-md-2 text-center">
-                    <p class="dark-blue-text page-info">{{ $data['event']->title }}.</p>
+                    <p class="dark-blue-text page-info">{!! $data['event']->title !!}.</p>
                 </div>
             </div>
             <div class="row">
