@@ -26,10 +26,7 @@
             </div>
             <div class="row">
                 <div class="col-md-8 offset-md-2 text-center">
-                    <p class="dark-blue-text page-info">We are pleased to announce our collaboration with Saharina Adventure
-                        Club, the go-to travel agency for accommodating all your adventurous and educational desires.
-                        Whether you're one person, a group of friends and family, or a multinational corporation. Saharina
-                        will find the perfect itinerary tailed and customized specifically for your needs</p>
+                    <p class="dark-blue-text page-info">{!!$data->subtitle!!}</p>
                 </div>
             </div>
 
@@ -55,8 +52,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-8 offset-md-2">
-                    <p class="dark-blue-text page-info">Explore all the activities that you can enjoy through all of Tzila
-                        locations</p>
+                    <p class="dark-blue-text page-info">{!!$data->lower_subtitle!!}</p>
                 </div>
             </div>
         </div>
