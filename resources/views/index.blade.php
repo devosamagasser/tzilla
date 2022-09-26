@@ -39,7 +39,6 @@
             <span class="slider-arrow" aria-hidden="true">&#x27F6;</span>
             <span class="sr-only">Next</span>
         </a>
-    </div>
 
     <div class="section-space-yaxis-50">
         <div class="container">
