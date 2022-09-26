@@ -9,7 +9,7 @@
                 </div>
                 <div class="slider-text">
                     <p class="slide-title">Tzila Lodge</p>
-                    <p class="slide-subtitle side-title-green">A rustic escape, in the heart of Fayoum</p>
+                    <p class="slide-subtitle side-title-green">{!!$data['subTitle']->lodge_room ?? "" !!}</p>
                 </div>
             </div>
         </div>

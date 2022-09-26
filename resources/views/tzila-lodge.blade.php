@@ -7,7 +7,7 @@
         <img class="d-block w-100 sliderImg" src="{{asset('assets/images/lodge-head.jpg')}}" alt="Slide" />
         <div class="slider-text">
           <p class="slide-title">Tzila Lodge</p>
-          <p class="slide-subtitle side-title-green w-75">The Heart Of Tunis Village, Fayoum</p>
+          <p class="slide-subtitle side-title-green w-75">{!!$data['TzilaLodge']->subtitle!!}</p>
         </div>
       </div>
     </div>
@@ -69,7 +69,7 @@
         <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3">
                 <div class="col-md-6 mobile-side mobile-spacing">
-                    <p class="side-double-line-green side-title-darkBlue">Lodge's <span class="side-title-green">Service
+                    <p class="side-double-line-green side-title-darkBlue"><span class="side-title-green">Service
                             & Facility</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaLodge']->service_body !!}</p>
 
@@ -78,7 +78,7 @@
                     <img src="{{ asset('storage/' . $data['TzilaLodge']->service_image) }}" class="side-img w-100">
                 </div>
                 <div class="col-md-6 desktop-side">
-                    <p class="side-double-line-green side-title-darkBlue">Lodge's <span class="side-title-green">Service
+                    <p class="side-double-line-green side-title-darkBlue"><span class="side-title-green">Service
                             & Facility</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaLodge']->service_body !!}</p>
 

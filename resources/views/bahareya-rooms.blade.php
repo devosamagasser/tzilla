@@ -10,7 +10,7 @@
                 </div>
                 <div class="slider-text">
                     <p class="slide-title">Tzila Bahariya</p>
-                    <p class="slide-subtitle">A resort like no other</p>
+                    <p class="slide-subtitle">{!!$data['subTitle']->bahariya_room ?? "" !!}</p>
                 </div>
             </div>
         </div>

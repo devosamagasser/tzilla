@@ -10,7 +10,7 @@
         </div>
         <div class="slider-text">
           <p class="slide-title">Tzila Camp</p>
-          <p class="slide-subtitle side-title-gold w-75">Embracing Nature</p>
+          <p class="slide-subtitle side-title-gold w-75">{!!$data['TzilaCamp']->subtitle!!}</p>
         </div>
       </div>
     </div>
