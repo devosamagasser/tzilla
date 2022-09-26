@@ -203,8 +203,6 @@
             </div>
         </div>
     </div>
-    {{-- <div class="contact-section d-flex align-items-center">
 
         @include('layouts.contact')
-    </div> --}}
 @endsection

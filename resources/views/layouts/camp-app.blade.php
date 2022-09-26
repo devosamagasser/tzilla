@@ -54,7 +54,7 @@
     </div> --}}
     <main>
         @yield('content')
-        @include('layouts.contact')
+        {{-- @include('layouts.contact') --}}
 
     </main>
 

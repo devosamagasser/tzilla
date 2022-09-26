@@ -2,7 +2,7 @@
 <nav class="navbar navbar-expand-sm navbar-dark fixed-top navi flex-column" id="navbar">
 
     <div class="navline2 w-100">
-        <div class="container align-items-start">
+        <div class="container-fluid align-items-start">
             <a class="navbar-brand" href="{{ route('home') }}">
                 <img src="{{asset('assets/images/hospitality-logo.svg')}}" class="tzila-logo" />
             </a>
@@ -58,7 +58,7 @@
                                             required placeholder="Check In - Out" name="to" required />
                                     </div>
                                 </div>
-                                <div class="number page-counter d-flex justify-content-between align-items-center mb-5">
+                                {{--<div class="number page-counter d-flex justify-content-between align-items-center mb-5">
                                     <label><i class="fas fa-bed"></i> Guests</label>
                                     <div>
                                       <div class="mb-2">
@@ -74,10 +74,34 @@
                                         <span class="plus"><i class="fas fa-caret-right"></i></span>
                                       </div>
                                     </div>
+                                  </div>--}}
+                                  <div>
+                                  <div class="number page-counter d-flex justify-content-between align-items-center mb-2">
+                                    <label><i class="fas fa-bed"></i> Guests</label>
+                                    <div>
+                                      <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <i class="fas fa-male guest-icon"></i>
+                                         <span class="mr-2 guest-type">Adult</span>
+                                        <div>
+                                          <span class="minus"><i class="fas fa-caret-left"></i></span>
+                                          <input type="text" value="0" name="adults_number" required/>
+                                          <span class="plus"><i class="fas fa-caret-right"></i></span>
+                                        </div>
+                                      </div>
+                                      <div class="d-flex justify-content-between align-items-center">
+                                        <i class="fas fa-child guest-icon"></i>
+                                        <span class="mr-2 guest-type">Kid</span>
+                                        <div>
+                                          <span class="minus"><i class="fas fa-caret-left"></i></span>
+                                          <input type="text" value="0" name="children" required/>
+                                          <span class="plus"><i class="fas fa-caret-right"></i></span>
+                                        </div>
+                                      </div>
+                                    </div>
                                   </div>
-
+                                  </div>
                                   <div class="errorTxt"></div>
-                                <button type="submit" class="side-blue-btn2" id="booking_submit">Submit</button>
+                                <button type="submit" class="side-blue-btn2 mt-5" id="booking_submit">Submit</button>
                             </form>
                         </div>
                     </a>

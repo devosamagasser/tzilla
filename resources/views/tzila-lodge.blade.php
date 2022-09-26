@@ -127,4 +127,5 @@
 
 
     </div>
+    @include('layouts.contact')
 @endsection

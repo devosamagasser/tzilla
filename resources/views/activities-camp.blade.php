@@ -1,19 +1,21 @@
 @extends('layouts.camp-app')
 
 @section('content')
-    <div id="carouselExampleControls" class="carousel slide head-slider2">
-        <div class="carousel-inner">
-            <div class="carousel-item active">
-                <div class="overlay-gradient">
-                    <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/camp-head.jpg') }}" alt="Slide">
-                </div>
-                <div class="slider-text">
-                    <p class="slide-title">Tzila Camp</p>
-                    <p class="slide-subtitle side-title-gold w-75">Embracing Nature</p>
-                </div>
-            </div>
+<div id="carouselExampleControls" class="carousel slide head-slider2">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="overlay-gradient">
+          <img class="d-block w-100 sliderImg" src="{{asset('assets/images/saharina-head.jpg')}}" alt="Slide">
         </div>
+        <div class="middle-slider-text">
+          <div class=" text-center m-auto mb-4">
+             <img src="{{asset('assets/images/saharina-ball.png')}}" alt="Saharina Logo" class="slide-logo mb-4"  />
+          </div>
+        </div>
+      </div>
     </div>
+  </div>
+    
     <main>
         <div class="container">
             @foreach ($data as $key => $item)
