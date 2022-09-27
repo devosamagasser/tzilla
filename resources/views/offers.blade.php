@@ -58,7 +58,7 @@
                                             <img src="{{ asset('storage/' . $item->image) }}" class="grid-img"
                                                 alt="Saharina Activity" />
                                             <div class="offer-caption d-flex flex-column">
-                                                <p>{!! $item->body !!}.</p>
+                                                <p class="light-blue-text">{!! $item->body !!}.</p>
                                                 @if ($item->week_day != null and $item->week_end != null)
                                                 <p class="mb-0 mt-auto"><span class="font-weight-bold">Week Day-</span>
                                                     {{ $item->week_day }}
@@ -95,7 +95,7 @@
                                             <img src="{{ asset('storage/' . $item->image) }}" class="grid-img"
                                                 alt="Saharina Activity" />
                                             <div class="offer-caption d-flex flex-column">
-                                                <p>{!! $item->body !!}.</p>
+                                                <p class="green-text">{!! $item->body !!}.</p>
                                                 @if ($item->week_day != null and $item->week_end != null)
                                                     <p class="mb-0 mt-auto"><span class="font-weight-bold">Week Day-</span>
                                                         {{ $item->week_day }}
@@ -134,7 +134,7 @@
                                                 alt="Saharina Activity" />
 
                                             <div class="offer-caption d-flex flex-column">
-                                                <p>{!! $item->body !!}.</p>
+                                                <p class="gold-text">{!! $item->body !!}.</p>
                                                 @if ($item->week_day != null and $item->week_end != null)
                                                     <p class="mb-0 mt-auto"><span class="font-weight-bold">Week Day-</span>
                                                         {{ $item->week_day }}

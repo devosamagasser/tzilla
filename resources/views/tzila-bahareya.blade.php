@@ -64,7 +64,7 @@
                         {!! $data['TzilaBahareya']->room_title !!}
                     </p>
                     <a href="{{ route('bahareya-rooms') }}"><button class="side-blue-btn my-3 animated-btn">
-                            View Details <span class="animated-arrow">&#8594;</span>
+                        Explore<span class="animated-arrow">&#8594;</span>
                         </button></a>
                 </div>
                 <div class="col-md-6">
@@ -103,7 +103,7 @@
                             class="side-title-lightBlue">Activities</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaBahareya']->activities_title !!}</p>
                     <a href="{{ route('activities-bahareya') }}">
-                        <button class="side-blue-btn my-3 animated-btn"> View Details <span
+                        <button class="side-blue-btn my-3 animated-btn"> Explore <span
                                 class="animated-arrow">&#8594;</span></button>
                     </a>
                 </div>
@@ -121,7 +121,7 @@
                             class="side-title-lightBlue">Dining</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaBahareya']->dining_title !!}</p>
                     <a href="{{ route('eat-drink-bahareya') }}"><button class="side-blue-btn my-3 animated-btn">
-                            View Details <span class="animated-arrow">&#8594;</span>
+                        Explore <span class="animated-arrow">&#8594;</span>
                         </button></a>
                 </div>
                 <div class="col-md-6">
@@ -132,7 +132,7 @@
                             class="side-title-lightBlue">Dining</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaBahareya']->dining_title !!}</p>
                     <a href="{{ route('eat-drink-bahareya') }}"><button class="side-blue-btn my-3 animated-btn">
-                            View Details <span class="animated-arrow">&#8594;</span>
+                        Explore<span class="animated-arrow">&#8594;</span>
                         </button></a>
                 </div>
             </div>

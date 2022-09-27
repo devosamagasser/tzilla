@@ -39,7 +39,7 @@
             <span class="slider-arrow" aria-hidden="true">&#x27F6;</span>
             <span class="sr-only">Next</span>
         </a>
-
+    </div>
     <div class="section-space-yaxis-50">
         <div class="container">
             <div class="row">
@@ -74,7 +74,7 @@
                         <p class="side-double-line-blue side-title-darkBlue">Tzila <span
                                 class="side-title-lightBlue">Bahariya</span></p>
                         <p class="medium-blue-text">{!! $data['home'][0]->body ?? '' !!}.</p>
-                        <a href="{{ route('tzila-bahareya') }}"><button class="side-blue-btn my-3 animated-btn">Explore Now
+                        <a href="{{ route('tzila-bahareya') }}"><button class="side-blue-btn my-3 animated-btn">Explore
                                 <span class="animated-arrow">&#8594;</span></button></a>
 
                     </div>
@@ -96,7 +96,7 @@
                                 class="side-title-green">Lodge</span>
                         </p>
                         <p class="medium-blue-text">{!! $data['home'][1]?->body ?? '' !!}.</p>
-                        <a href="{{ route('tzila-lodge') }}"><button class="side-green-btn my-3 animated-btn">Explore Now
+                        <a href="{{ route('tzila-lodge') }}"><button class="side-green-btn my-3 animated-btn">Explore 
                                 <span class="animated-arrow">&#8594;</span></button></a>
                     </div>
                     <div class="col-md-5 offset-md-1 pl-md-0 ml-md-0">
@@ -107,7 +107,7 @@
                                 class="side-title-green">Lodge</span>
                         </p>
                         <p class="medium-blue-text">{!! $data['home'][1]?->body !!}.</p>
-                        <a href="{{ route('tzila-lodge') }}"><button class="side-green-btn my-3 animated-btn">Explore Now
+                        <a href="{{ route('tzila-lodge') }}"><button class="side-green-btn my-3 animated-btn">Explore
                                 <span class="animated-arrow">&#8594;</span></button></a>
                     </div>
 
@@ -123,7 +123,7 @@
                         <p class="side-double-line-gold side-title-darkBlue">Tzila <span class="side-title-gold">Camp</span>
                         </p>
                         <p class="medium-blue-text">{!! $data['home'][2]?->body ?? '' !!}.</p>
-                        <a href="{{ route('tzila-camp') }}"><button class="side-gold-btn my-3 animated-btn">Explore Now
+                        <a href="{{ route('tzila-camp') }}"><button class="side-gold-btn my-3 animated-btn">Explore
                                 <span class="animated-arrow">&#8594;</span></button></a>
                     </div>
                     <div class="col-md-5 offset-md-1 pr-md-0">
@@ -191,7 +191,13 @@
                                 <img src="{{ asset('storage/' . $offer->image) }}" class="owl-slide-img">
                                 <div class="offer-caption">
                                     <p class="offer-info dark-blue-text">{{ $offer->title }}</p>
-                                    <p class="offer-info dark-blue-text">{{ $offer->type }}</p>
+                                    @if($offer->type=="Camp")
+                                    <p class="offer-info gold-text">{{ $offer->type }}</p>
+                                    @elseif($offer->type=="Lodge")
+                                    <p class="offer-info green-text">{{ $offer->type }}</p>
+                                    @else
+                                    <p class="offer-info light-blue-text">{{ $offer->type }}</p>
+                                    @endif
                                     <a href="{{ route('offers-inner', $offer->id) }}" class="caption-link">Book Now
                                         &#x27F6;</a>
                                 </div>

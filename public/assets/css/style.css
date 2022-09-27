@@ -733,6 +733,7 @@ a, a:hover{
 	padding: 0.7rem 2rem;
 	font-size: 0.9rem;
 	position: relative;
+	text-transform: uppercase;
 }
 .side-blue-btn2{
 	color: #fff;
@@ -750,6 +751,7 @@ a, a:hover{
 	border-radius: 0;
 	padding: 0.7rem 2rem;
 	font-size: 0.9rem;
+	text-transform: uppercase;
 }
 .side-gold-btn{
 	color: #fff;
@@ -758,6 +760,7 @@ a, a:hover{
 	border-radius: 0;
 	padding: 0.7rem 2rem;
 	font-size: 0.9rem;
+	text-transform: uppercase;
 }
 .side-dark-blue-btn{
 	color: #fff;

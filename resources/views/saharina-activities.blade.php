@@ -61,28 +61,37 @@
         <div class="row">
             <div class="col-md-4">
                 <div class="item">
-                    <img src="{{ asset('storage/' . $data->bahareya) }}" class="owl-slide-img">
+                    <div class="position-relative">
+                        <img src="{{ asset('storage/' . $data->bahareya) }}" class="owl-slide-img"/>
+                        <p class="event-overimg-text light-blue-text">Tzila Bahariya</p>
+                      </div>
                     <div class="activities-caption text-center">
                         <p class="dark-blue-text page-info2 bold-font">Bahariya Oasis</p>
-                        <a href="{{route('activities-bahareya')}}"><button class="side-blue-btn">View Activities</button></a>
+                        <a href="{{route('activities-bahareya')}}"><button class="side-blue-btn">More Details</button></a>
                     </div>
                 </div>
             </div>
             <div class="col-md-4">
                 <div class="item">
-                    <img src="{{ asset('storage/' . $data->fayoum) }}" class="owl-slide-img">
+                    <div class="position-relative">
+                        <img src="{{ asset('storage/' . $data->fayoum) }}" class="owl-slide-img"/>
+                        <p class="event-overimg-text green-text">Tzila Lodge</p>
+                      </div>
                     <div class="activities-caption text-center">
                         <p class="dark-blue-text page-info2 bold-font">Fayoum</p>
-                        <a href="{{route('activities-lodge')}}"><button class="side-gold-btn">View Activities</button></a>
+                        <a href="{{route('activities-lodge')}}"><button class="side-green-btn">More Details</button></a>
                     </div>
                                 </div>
             </div>
             <div class="col-md-4">
                 <div class="item">
-                    <img src="{{ asset('storage/' . $data->destinations) }}" class="owl-slide-img">
+                    <div class="position-relative">
+                        <img src="{{ asset('storage/' . $data->destinations) }}" class="owl-slide-img"/>
+                        <p class="event-overimg-text gold-text">Tzila Camp</p>
+                      </div>
                     <div class="activities-caption text-center">
                         <p class="dark-blue-text page-info2 bold-font">Other Destinations</p>
-                        <a href="{{route('activities-camp')}}"><button class="side-dark-blue-btn">View Activities</button></a>
+                        <a href="{{route('activities-camp')}}"><button class="side-gold-btn">More Details</button></a>
                     </div>
                 </div>
             </div>

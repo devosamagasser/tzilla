@@ -92,8 +92,8 @@
 
                                         @endphp
                                         <p class="dark-blue-text">{{ $from }} - {{$to}}</p>
-                                        <a href="{{route('activities-lodge')}}"><button class="side-gold-btn">View
-                                                Activities</button></a>
+                                        <a href="{{route('activities-lodge')}}"><button class="side-gold-btn">More
+                                                Details</button></a>
                                     </div>
                                 </div>
                             @endforeach

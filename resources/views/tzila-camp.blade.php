@@ -63,7 +63,7 @@
                     <p class="side-double-line-gold side-title-darkBlue"><span class="side-title-gold">Tents</span>
                     </p>
                     <p class="medium-blue-text">{!! $data['TzilaCamp']->tents_body !!}</p>
-                    <a href="{{ route('camp-rooms') }}"><button class="side-gold-btn my-3 animated-btn">View Details
+                    <a href="{{ route('camp-rooms') }}"><button class="side-gold-btn my-3 animated-btn">Explore
                             <span class="animated-arrow">&#8594;</span></button></a>
                 </div>
                 <div class="col-md-6">
@@ -98,8 +98,7 @@
                     <p class="side-double-line-gold side-title-darkBlue"><span
                             class="side-title-gold">Activities</span></p>
                     <p class="medium-blue-text">{!! $data['TzilaCamp']->activities_body !!}</p>
-                    <a href="{{ route('activities-camp') }}"><button class="side-gold-btn my-3 animated-btn">View
-                            Details <span class="animated-arrow">&#8594;</span></button></a>
+                    <a href="{{ route('activities-camp') }}"><button class="side-gold-btn my-3 animated-btn">Explore <span class="animated-arrow">&#8594;</span></button></a>
                 </div>
                 <div class="col-md-6">
                     <img src="{{ asset('storage/' . $data['TzilaCamp']->activities_image) }}" class="side-img w-100">
@@ -114,8 +113,7 @@
                     <p class="side-double-line-gold side-title-darkBlue"><span class="side-title-gold">Dining</span>
                     </p>
                     <p class="medium-blue-text">{!! $data['TzilaCamp']->dining_body !!}</p>
-                    <a href="{{ route('eat-drink-camp') }}"><button class="side-gold-btn my-3 animated-btn">View
-                            Details
+                    <a href="{{ route('eat-drink-camp') }}"><button class="side-gold-btn my-3 animated-btn">Explore
                             <span class="animated-arrow">&#8594;</span></button></a>
                 </div>
                 <div class="col-md-6">
@@ -125,8 +123,7 @@
                     <p class="side-double-line-gold side-title-darkBlue"><span class="side-title-gold">Dining</span>
                     </p>
                     <p class="medium-blue-text">{!! $data['TzilaCamp']->dining_body !!}</p>
-                    <a href="{{ route('eat-drink-camp') }}"><button class="side-gold-btn my-3 animated-btn">View
-                            Details
+                    <a href="{{ route('eat-drink-camp') }}"><button class="side-gold-btn my-3 animated-btn">Explore
                             <span class="animated-arrow">&#8594;</span></button></a>
                 </div>
 

@@ -17,48 +17,52 @@
   </div>
     
     <main>
-        <div class="container">
+        
             @foreach ($data as $key => $item)
                 @if ($key % 2 == 0)
-                    <div class="section-space-top-100">
-                        <div class="row justify-content-center align-items-center my-3">
-                            <div class="col-md-6 mobile-spacing">
-                                <p class="side-double-line-gold side-title-darkBlue">{{ $item->title }}</span></p>
-                                <p class="medium-blue-text">
-                                    {!! $item->body !!}
-                                </p>
-                                <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
+                    <div class="container-fluid mr-0 pr-0">
+                        <div class="section-space-top-100">
+                            <div class="row justify-content-center align-items-center my-3 mr-0">
+                                <div class="col-md-5 offset-md-1 mobile-spacing">
+                                    <p class="side-double-line-gold side-title-darkBlue">{{ $item->title }}</span></p>
+                                    <p class="medium-blue-text">
+                                        {!! $item->body !!}
+                                    </p>
+                                    <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
 
-                            </div>
-                            <div class="col-md-6">
-                                <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
+                                </div>
+                                <div class="col-md-5 offset-md-1 pr-md-0 mr-md-0">
+                                    <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
+                                </div>
                             </div>
                         </div>
                     </div>
                 @else
-                    <div class="section-space-top-100">
-                        <div class="row justify-content-center align-items-center my-3">
-                            <div class="col-md-6 mobile-side mobile-spacing">
+                    <div class="container-fluid ml-0 pl-0">
+                        <div class="section-space-top-100">
+                            <div class="row justify-content-center align-items-center my-3 ml-0">
+                                <div class="col-md-6 mobile-side mobile-spacing">
+                                    <p class="side-double-line-gold side-title-darkBlue">{{$item->title}}</p>
+                                    <p class="medium-blue-text">{!!$item->body!!}</p>
+                                    <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
+
+                                </div>
+                                <div class="col-md-5 offset-md-1 pl-md-0 ml-md-0">
+                                    <img src="{{ asset('storage/'.$item->image) }}" class="side-img w-100">
+                                </div>
+                                <div class="col-md-5 offset-md-1 desktop-side">
                                 <p class="side-double-line-gold side-title-darkBlue">{{$item->title}}</p>
                                 <p class="medium-blue-text">{!!$item->body!!}</p>
                                 <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
 
-                            </div>
-                            <div class="col-md-6">
-                                <img src="{{ asset('storage/'.$item->image) }}" class="side-img w-100">
-                            </div>
-                            <div class="col-md-6 desktop-side">
-                              <p class="side-double-line-gold side-title-darkBlue">{{$item->title}}</p>
-                              <p class="medium-blue-text">{!!$item->body!!}</p>
-                              <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
+                                </div>
 
                             </div>
-
                         </div>
                     </div>
                 @endif
             @endforeach
 
-        </div>
+        
     </main>
 @endsection
