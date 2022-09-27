@@ -1,4 +1,4 @@
-@extends('layouts.bahareya-app')
+@extends('layouts.camp-app')
 
 @section('content')
 <div id="carouselExampleControls" class="carousel slide head-slider2">
