@@ -8,7 +8,7 @@
                     <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/lodge-room-head.jpg') }}" alt="Slide">
                 </div>
                 <div class="slider-text">
-                    <p class="slide-title">Tzila Lodge</p>
+                    <p class="slide-title">{!!$data['subTitle']->lodge_room_title ?? "" !!}</p>
                     <p class="slide-subtitle side-title-green">{!!$data['subTitle']->lodge_room ?? "" !!}</p>
                 </div>
             </div>

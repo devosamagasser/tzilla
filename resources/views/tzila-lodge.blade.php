@@ -6,8 +6,8 @@
       <div class="carousel-item active">
         <img class="d-block w-100 sliderImg" src="{{asset('assets/images/lodge-head.jpg')}}" alt="Slide" />
         <div class="slider-text">
-          <p class="slide-title">Tzila Lodge</p>
-          <p class="slide-subtitle side-title-green w-75">{!!$data['TzilaLodge']->subtitle!!}</p>
+          <p class="slide-title">{!!$data['TzilaLodge']->title ?? "" !!}</p>
+          <p class="slide-subtitle side-title-green w-75">{!!$data['TzilaLodge']->subtitle ?? "" !!}</p>
         </div>
       </div>
     </div>

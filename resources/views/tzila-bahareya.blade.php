@@ -8,8 +8,8 @@
                     <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/slide-head2.jpg') }}" alt="Slide" />
                 </div>
                 <div class="slider-text">
-                    <p class="slide-title">Tzila Bahariya</p>
-                    <p class="slide-subtitle">{!!$data['TzilaBahareya']->subtitle!!}</p>
+                    <p class="slide-title">{!!$data['TzilaBahareya']->title ?? "" !!}</p>
+                    <p class="slide-subtitle">{!!$data['TzilaBahareya']->subtitle ?? "" !!}</p>
                 </div>
             </div>
         </div>
@@ -35,7 +35,7 @@
                 <div class="col-md-12 text-center">
                     <img src="{{ asset('assets/images/pyramids-icon.svg') }}" class="reverse-pattern" />
                 </div>
-            </div>
+            </div> 
         </div>
     </div>
 

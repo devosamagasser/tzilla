@@ -9,7 +9,7 @@
                         alt="Slide">
                 </div>
                 <div class="slider-text">
-                    <p class="slide-title">Tzila Bahariya</p>
+                    <p class="slide-title">{!!$data['subTitle']->bahariya_eat_title ?? "" !!}</p>
                     <p class="slide-subtitle">{!!$data['subTitle']->bahariya_eat ?? "" !!}</p>
                 </div>
             </div>
