@@ -3,7 +3,7 @@
 @section('content')
     <div id="carouselExampleControls" class="carousel slide head-slider2">
         <div class="carousel-inner">
-            @foreach ($images as $image)
+            @foreach ($data['images'] as $image)
                 <div class="carousel-item {{$key == 0 ? 'active' : ''}}">
                     <div class="overlay-gradient">
                         <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
