@@ -26,7 +26,7 @@
             </div>
             <div class="row">
                 <div class="col-md-8 offset-md-2 text-center">
-                    <p class="dark-blue-text page-info">{!! $data['subTitle']->subtitle !!}</p>
+                    <p class="dark-blue-text page-info">{!! $data['subTitle']->bahariya_body !!}</p>
                 </div>
             </div>
 
