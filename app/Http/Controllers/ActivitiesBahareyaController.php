@@ -5,18 +5,16 @@ namespace App\Http\Controllers;
 use App\Models\ActivitiesCamp;
 use App\Models\ActivitiesLodge;
 use App\Models\ActivitiesBahareya;
-
+use App\Models\PageSubTitle;
 
 class ActivitiesBahareyaController extends Controller
 {
 
     public function index()
     {
-        $data = ActivitiesBahareya::first();
+        $data['ActivitiesBahareya'] = ActivitiesBahareya::get();
+        $data['subTitle'] = PageSubTitle::first();
 
-      //  $array = explode("\n", $data->bahariya_extry);
-
-       // dd($array);
         return view('activities-bahareya', compact('data'));
     }
 
