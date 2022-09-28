@@ -26,16 +26,16 @@
             </div>
             <div class="row">
                 <div class="col-md-8 offset-md-2 text-center">
-                    <p class="dark-blue-text page-info">{!!$data->subtitle!!}</p>
+                    <p class="dark-blue-text page-info">{!!$data->['subTitle']->subtitle!!}</p>
                 </div>
             </div>
 
             <div class="row mt-5">
                 <div class="col-md-4 offset-md-4">
                     <div class="d-flex justify-content-between">
-                        <a href="{{ $data->facebook }}" class="bold-social"><i class="fab fa-facebook-f"></i></a>
-                        <a href="{{ $data->instagram }}" class="bold-social"><i class="fab fa-instagram"></i></a>
-                        <a href="{{ $data->youtube }}" class="bold-social"><i class="fab fa-youtube"></i></a>
+                        <a href="{{ $data->['subTitle']->facebook }}" class="bold-social"><i class="fab fa-facebook-f"></i></a>
+                        <a href="{{ $data->['subTitle']->instagram }}" class="bold-social"><i class="fab fa-instagram"></i></a>
+                        <a href="{{ $data->['subTitle']->youtube }}" class="bold-social"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
             </div>
@@ -47,12 +47,12 @@
         </div>
     </div>
 
-    <img src="{{ asset('storage/' . $data->cover) }}" class="middle-image" />
+    <img src="{{ asset('storage/' . $data->['SaharinaActivity']->cover) }}" class="middle-image" />
     <div class="section-space-yaxis-100">
         <div class="container">
             <div class="row">
                 <div class="col-md-8 offset-md-2">
-                    <p class="dark-blue-text page-info">{!!$data->lower_subtitle!!}</p>
+                    <p class="dark-blue-text page-info">{!!$data->['SaharinaActivity']->lower_subtitle!!}</p>
                 </div>
             </div>
         </div>
@@ -62,7 +62,7 @@
             <div class="col-md-4">
                 <div class="item">
                     <div class="position-relative">
-                        <img src="{{ asset('storage/' . $data->bahareya) }}" class="owl-slide-img"/>
+                        <img src="{{ asset('storage/' . $data->['SaharinaActivity']->bahareya) }}" class="owl-slide-img"/>
                         <p class="event-overimg-text light-blue-text">Tzila Bahariya</p>
                       </div>
                     <div class="activities-caption text-center">
@@ -74,7 +74,7 @@
             <div class="col-md-4">
                 <div class="item">
                     <div class="position-relative">
-                        <img src="{{ asset('storage/' . $data->fayoum) }}" class="owl-slide-img"/>
+                        <img src="{{ asset('storage/' . $data->['SaharinaActivity']->fayoum) }}" class="owl-slide-img"/>
                         <p class="event-overimg-text green-text">Tzila Lodge</p>
                       </div>
                     <div class="activities-caption text-center">
@@ -86,7 +86,7 @@
             <div class="col-md-4">
                 <div class="item">
                     <div class="position-relative">
-                        <img src="{{ asset('storage/' . $data->destinations) }}" class="owl-slide-img"/>
+                        <img src="{{ asset('storage/' . $data->['SaharinaActivity']->destinations) }}" class="owl-slide-img"/>
                         <p class="event-overimg-text gold-text">Tzila Camp</p>
                       </div>
                     <div class="activities-caption text-center">
@@ -106,7 +106,7 @@
             </div>
             <div class="row">
                 <div class="col-md-6 offset-md-3">
-                    <img src="{{asset('storage/'.$data->worked)}}" class="w-100" />
+                    <img src="{{asset('storage/'.$data->['SaharinaActivity']->worked)}}" class="w-100" />
                 </div>
             </div>
         </div>
