@@ -61,10 +61,11 @@
             
       
     <div class="container-fluid mr-0 pr-0">
-        <div class="">
+        <div class="section-space-top-100">
             <div class="row justify-content-center align-items-center my-3 mr-0">
                 <div class="col-md-5 offset-md-1 mobile-spacing">
-                    <p class="side-double-line-blue side-title-darkBlue">{!!$data->title ?? ""!!}</p>
+                    <p class="side-double-line-blue side-title-darkBlue"><span
+                        class="side-title-lightBlue">{!!$data->title ?? ""!!}</span></p>
                     <p class="medium-blue-text">{!! $data->body !!}</p>
                     <ul class="page-list2">
                         @foreach (explode("\n", $data->extry);
@@ -86,7 +87,8 @@
         <div class="section-space-top-100">
             <div class="row align-items-center my-3 ml-0">
                 <div class="col-md-6 mobile-side mobile-spacing">
-                    <p class="side-double-line-blue side-title-darkBlue">{!!$data->title ?? ""!!}</p>
+                    <p class="side-double-line-blue side-title-darkBlue"><span
+                        class="side-title-lightBlue">{!!$data->title ?? ""!!}</span></p>
                     <p class="medium-blue-text">{!!$data->body!!}</p>
                     <ul class="page-list2">
                         @foreach (explode("\n", $data->extry);
@@ -101,7 +103,8 @@
                     <img src="{{asset('storage/'.$data->image)}}" class="side-img w-100">
                 </div>
                 <div class="col-md-5 offset-md-1 desktop-side">
-                    <p class="side-double-line-blue side-title-darkBlue">{!!$data->title ?? ""!!}</p>
+                    <p class="side-double-line-blue side-title-darkBlue"><span
+                        class="side-title-lightBlue">{!!$data->title ?? ""!!}</span></p>
                     <p class="medium-blue-text">{!!$data->body!!}</p>
                     <ul class="page-list2">
                        

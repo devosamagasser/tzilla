@@ -19,10 +19,15 @@
             @foreach ($data as $key => $item)
             @if ($key % 2 == 0)
             <div class="container-fluid mr-0 pr-0">
+                @if(count($data)==$key+1)
+                <div class="section-space-yaxis-100">
+                @else
                 <div class="section-space-top-100">
+                @endif
                     <div class="row justify-content-center align-items-center my-3 mr-0">
                         <div class="col-md-5 offset-md-1 mobile-spacing">
-                            <p class="side-double-line-green side-title-darkBlue">{{$item->title}}</p>
+                            <p class="side-double-line-green side-title-darkBlue"><span
+                                class="side-title-green">{{ $item->title }}</span></p>
                             <p class="medium-blue-text">{!!$item->body!!}</p>
                             <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
 
@@ -42,7 +47,8 @@
                 @endif
                     <div class="row align-items-center my-3 ml-0">
                         <div class="col-md-6 mobile-side mobile-spacing">
-                            <p class="side-double-line-green side-title-darkBlue">{{$item->title}}</p>
+                            <p class="side-double-line-green side-title-darkBlue"><span
+                                class="side-title-green">{{ $item->title }}</span></p>
                             <p class="medium-blue-text">{!!$item->body!!}</p>
                         
                         </div>
@@ -50,7 +56,8 @@
                             <img src="{{asset('storage/'.$item->image)}}" class="side-img w-100">
                         </div>
                         <div class="col-md-5 offset-md-1 desktop-side">
-                            <p class="side-double-line-green side-title-darkBlue">{{$item->title}}</p>
+                            <p class="side-double-line-green side-title-darkBlue"><span
+                                class="side-title-green">{{ $item->title }}</span></p>
                             <p class="medium-blue-text">{!!$item->body!!}</p>
                         
                             <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
