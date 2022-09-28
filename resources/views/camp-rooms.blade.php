@@ -85,14 +85,14 @@
 
                                 </div>
                                 <p class="slide-title gold-text mt-5 mb-0">Ameneties</p>
-                                @if ($item->price and $item->double)
+                                {{-- @if ($item->price and $item->double) --}}
                                     <div>
                                         @foreach (json_decode($item->ameneties, true) as $amenety)
                                             <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
                                         @endforeach
 
                                     </div>
-                                @endif
+                                {{-- @endif --}}
 
                             </div>
                             <div class="col-md-6">
@@ -108,8 +108,8 @@
                                         Week Days <span class="text-part1 side-title-gold">{{ $item->single }}
                                             LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->single_end }} LE</span><span
-                                            class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->single_end }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
 
@@ -118,8 +118,8 @@
                                         Week Days <span class="text-part1 side-title-gold">{{ $item->double }}
                                             LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->double_end }} LE</span><span
-                                            class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->double_end }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
                                 @if ($item->triple)
@@ -127,8 +127,8 @@
                                         Week Days <span class="text-part1 side-title-gold">{{ $item->triple }}
                                             LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->triple_end }} LE</span><span
-                                            class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->triple_end }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
                                 @if ($item->quadruple)
@@ -136,8 +136,8 @@
                                         Week Days <span class="text-part1 side-title-gold">{{ $item->quadruple }}
                                             LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }} LE</span><span
-                                            class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
                                 @if ($item->price)
@@ -160,14 +160,14 @@
 
                                 </div>
                                 <p class="slide-title gold-text mt-5 mb-0">Ameneties</p>
-                                @if ($item->price and $item->double)
+                                {{-- @if ($item->price and $item->double) --}}
                                     <div>
                                         @foreach (json_decode($item->ameneties, true) as $amenety)
                                             <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
                                         @endforeach
 
                                     </div>
-                                @endif
+                                {{-- @endif --}}
 
                             </div>
 
@@ -193,8 +193,8 @@
                                         Week Days <span class="text-part1 side-title-gold">{{ $item->single }}
                                             LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->single_end }} LE</span><span
-                                            class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->single_end }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
 
@@ -203,8 +203,8 @@
                                         Week Days <span class="text-part1 side-title-gold">{{ $item->double }}
                                             LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->double_end }} LE</span><span
-                                            class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->double_end }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
                                 @if ($item->triple)
@@ -212,8 +212,8 @@
                                         Week Days <span class="text-part1 side-title-gold">{{ $item->triple }}
                                             LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->triple_end }} LE</span><span
-                                            class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->triple_end }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
                                 @if ($item->quadruple)
@@ -221,8 +221,8 @@
                                         Week Days <span class="text-part1 side-title-gold">{{ $item->quadruple }}
                                             LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }} LE</span><span
-                                            class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
                                 @if ($item->price)
@@ -246,14 +246,14 @@
 
                             </div>
                             <p class="slide-title gold-text mt-5 mb-0">Ameneties</p>
-                            @if ($item->price and $item->double)
+                            {{-- @if ($item->price and $item->double) --}}
                                 <div>
                                     @foreach (json_decode($item->ameneties, true) as $amenety)
                                         <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
                                     @endforeach
 
                                 </div>
-                            @endif
+                            {{-- @endif --}}
 
                         </div>
 
