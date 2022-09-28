@@ -19,10 +19,15 @@
 
             @foreach ($data['LodgeRoom'] as $key => $item)
                 @if ($key % 2 == 0)
+                    @if(count($data['LodgeRoom'])==$key+1)
+                    <div class="section-space-yaxis-100">
+                    @else
                     <div class="section-space-top-100">
+                    @endif
                         <div class="row justify-content-center align-items-center my-3">
                             <div class="col-md-6 mobile-side mobile-spacing">
-                                <p class="side-double-line-green side-title-darkBlue">{{ $item->title }}</p>
+                                <p class="side-double-line-green side-title-darkBlue"><span
+                                    class="side-title-green">{{ $item->title }}</span></p>
                                 <p class="medium-blue-text">
                                     {{ $item->body }}
                                 </p>
@@ -51,7 +56,8 @@
                                 <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
                             </div>
                             <div class="col-md-6 desktop-side">
-                                <p class="side-double-line-green side-title-darkBlue">{{ $item->title }}</p>
+                                <p class="side-double-line-green side-title-darkBlue"><span
+                                    class="side-title-green">{{ $item->title }}</span></p>
                                 <p class="medium-blue-text">
                                     {{ $item->body }}
                                 </p>

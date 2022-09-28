@@ -20,7 +20,11 @@
 
             @foreach ($data['BahareyaRoom'] as $key => $item)
                 @if ($key % 2 == 0)
+                @if(count($data['BahareyaRoom'])==$key+1)
+                <div class="section-space-yaxis-100">
+                    @else
                     <div class="section-space-top-100">
+                    @endif
                         <div class="row justify-content-center align-items-center my-3">
                             <div class="col-md-6 mobile-side mobile-spacing">
                                 <p class="side-double-line-blue side-title-darkBlue"><span
