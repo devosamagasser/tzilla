@@ -8,8 +8,8 @@
                     <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/camp-room-head.jpg') }}" alt="Slide">
                 </div>
                 <div class="slider-text">
-                    <p class="slide-title">{!!$data['subTitle']->camp_room_title ?? "" !!}</p>
-                    <p class="slide-subtitle side-title-gold">{!!$data['subTitle']->camp_room ?? "" !!}</p>
+                    <p class="slide-title">{!! $data['subTitle']->camp_room_title ?? '' !!}</p>
+                    <p class="slide-subtitle side-title-gold">{!! $data['subTitle']->camp_room ?? '' !!}</p>
                 </div>
             </div>
         </div>
@@ -69,10 +69,10 @@
                                 <p class="slide-title gold-text">Ameneties</p>
                                 @if ($item->price and $item->double)
                                     <div>
-                                        @foreach (json_decode($item->ameneties,true) as $amenety)
-                                        <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
-                                        @endforeach    
-                                       
+                                        @foreach (json_decode($item->ameneties, true) as $amenety)
+                                            <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
+                                        @endforeach
+
                                     </div>
                                 @endif
 
@@ -128,10 +128,10 @@
                                 <p class="slide-title gold-text">Ameneties</p>
                                 @if ($item->price and $item->double)
                                     <div>
-                                        @foreach (json_decode($item->ameneties,true) as $amenety)
-                                        <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
-                                        @endforeach    
-                                         
+                                        @foreach (json_decode($item->ameneties, true) as $amenety)
+                                            <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
+                                        @endforeach
+
                                     </div>
                                 @endif
 
