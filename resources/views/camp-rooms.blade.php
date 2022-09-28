@@ -3,18 +3,47 @@
 @section('content')
     <div id="carouselExampleControls" class="carousel slide head-slider2">
         <div class="carousel-inner">
+            
             <div class="carousel-item active">
                 <div class="overlay-gradient">
-                    <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/camp-room-head.jpg') }}" alt="Slide">
-                </div>
-                <div class="slider-text">
-                    <p class="slide-title">{!! $data['subTitle']->camp_room_title ?? '' !!}</p>
-                    <p class="slide-subtitle side-title-gold">{!! $data['subTitle']->camp_room ?? '' !!}</p>
+                    <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/bahareya-room-head.jpg') }}"
+                        alt="Slide">
                 </div>
             </div>
-        </div>
-    </div>
+            <div class="carousel-item">
+                <a href="tzila-camp.html">
+                    <div class="overlay-gradient">
+                        <img class="d-block w-100 sliderImg" src="assets/images/camp-head.jpg" alt="Slide">
+                    </div>
+                </a>
+            </div>
 
+            <div class="carousel-item">
+                <a href="tzila-lodge.html">
+                    <img class="d-block w-100 sliderImg" src="assets/images/lodge-head.jpg" alt="Slide">
+                </a>
+            </div>
+
+            <div class="slider-text">
+                <p class="slide-title">{!! $data['subTitle']->lodge_room_title ?? '' !!}</p>
+                <p class="slide-subtitle side-title-green">{!! $data['subTitle']->lodge_room ?? '' !!}</p>
+            </div>
+
+            <div class="slider-text">
+                <p class="slide-title">{!! $data['subTitle']->camp_room_title ?? '' !!}</p>
+                <p class="slide-subtitle">{!! $data['subTitle']->camp_room ?? '' !!}</p>
+            </div>
+        </div>
+        <a class="carousel-control-prev gold-arrow" href="#carouselExampleControls" role="button" data-slide="prev">
+            <span class="slider-arrow" aria-hidden="true">&#x27F5;</span>
+            <span class="sr-only">Previous</span>
+        </a>
+        <a class="carousel-control-next gold-arrow" href="#carouselExampleControls" role="button" data-slide="next">
+            <span class="slider-arrow" aria-hidden="true">&#x27F6;</span>
+            <span class="sr-only">Next</span>
+        </a>
+    </div>
+    </div>
 
     <main>
         <div class="container">
@@ -86,12 +115,12 @@
                                 </div>
                                 <p class="slide-title gold-text mt-5 mb-0">Ameneties</p>
                                 {{-- @if ($item->price and $item->double) --}}
-                                    <div>
-                                        @foreach (json_decode($item->ameneties, true) as $amenety)
-                                            <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
-                                        @endforeach
+                                <div>
+                                    @foreach (json_decode($item->ameneties, true) as $amenety)
+                                        <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
+                                    @endforeach
 
-                                    </div>
+                                </div>
                                 {{-- @endif --}}
 
                             </div>
@@ -161,12 +190,12 @@
                                 </div>
                                 <p class="slide-title gold-text mt-5 mb-0">Ameneties</p>
                                 {{-- @if ($item->price and $item->double) --}}
-                                    <div>
-                                        @foreach (json_decode($item->ameneties, true) as $amenety)
-                                            <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
-                                        @endforeach
+                                <div>
+                                    @foreach (json_decode($item->ameneties, true) as $amenety)
+                                        <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
+                                    @endforeach
 
-                                    </div>
+                                </div>
                                 {{-- @endif --}}
 
                             </div>
@@ -247,12 +276,12 @@
                             </div>
                             <p class="slide-title gold-text mt-5 mb-0">Ameneties</p>
                             {{-- @if ($item->price and $item->double) --}}
-                                <div>
-                                    @foreach (json_decode($item->ameneties, true) as $amenety)
-                                        <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
-                                    @endforeach
+                            <div>
+                                @foreach (json_decode($item->ameneties, true) as $amenety)
+                                    <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
+                                @endforeach
 
-                                </div>
+                            </div>
                             {{-- @endif --}}
 
                         </div>
