@@ -16,7 +16,39 @@
     </div>
   </div>
     <main>
-            @foreach ($data as $key => $item)
+        <div class="section-space-yaxis-100">
+            <div class="container">
+                <div class="row my-3 mb-4">
+                    <div class="col-md-12 text-center">
+                        <img src="{{asset('assets/images/saharina-text-logo.png')}}" class="middle-logo" />
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-8 offset-md-2 text-center">
+                        <p class="dark-blue-text page-info">{{$data['subTitle']->bahariya_body}}</p>
+                    </div>
+                </div>
+    
+                <div class="row mt-5">
+                    <div class="col-md-4 offset-md-4">
+                        <div class="d-flex justify-content-between">
+                            <a href="{{$data['subTitle']->facebook}}" class="bold-social"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="{{$data['subTitle']->instagram}}" class="bold-social"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a href="{{$data['subTitle']->youtube}}" class="bold-social"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row my-5">
+                    <div class="col-md-12 text-center">
+                        <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+            @foreach ($data['ActivitiesLodge'] as $key => $item)
             @if ($key % 2 == 0)
             <div class="container-fluid mr-0 pr-0">
                 <div class="section-space-top-100">

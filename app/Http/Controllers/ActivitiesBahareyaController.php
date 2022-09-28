@@ -20,14 +20,16 @@ class ActivitiesBahareyaController extends Controller
 
     public function camp()
     {
-        $data = ActivitiesCamp::get();
-     
+        $data['ActivitiesCamp'] = ActivitiesCamp::get();
+        $data['subTitle'] = PageSubTitle::first();
+
         return view('activities-camp', compact('data'));
     } 
       public function lodge()
     {
-        $data = ActivitiesLodge::get();
-     
+        $data['ActivitiesLodge'] = ActivitiesLodge::get();
+        $data['subTitle'] = PageSubTitle::first();
+
         return view('activities-lodge', compact('data'));
     }
 }
