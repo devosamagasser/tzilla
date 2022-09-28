@@ -1699,6 +1699,9 @@ Custom media queries
 
 
 @media only screen and (max-width: 768px) {
+	.desktop-side{
+		display: none;
+	}
 	.head-slider .carousel-control-prev{
 		left: 40%;
 	}

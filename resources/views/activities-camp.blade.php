@@ -39,7 +39,11 @@
                     </div>
                 @else
                     <div class="container-fluid ml-0 pl-0">
+                        @if(count($data)==$key+1)
+                        <div class="section-space-yaxis-100">
+                        @else
                         <div class="section-space-top-100">
+                        @endif
                             <div class="row align-items-center my-3 ml-0">
                                 <div class="col-md-6 mobile-side mobile-spacing">
                                     <p class="side-double-line-gold side-title-darkBlue">{{$item->title}}</p>

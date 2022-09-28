@@ -36,6 +36,18 @@
                 </div>
                 <div class="row mt-4">
                     <div class="col-md-8 offset-md-2">
+                      <p class="graced-title">Reservations</p>
+                      <div class="page-card py-5 px-4">
+                        
+                        <ul class="white-text page-list3">
+                          <li>Reservations & bookings are done through the website.</li>
+                          <li>Rooms can be placed on hold for 24 hours during high season.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                <div class="row mt-4">
+                    <div class="col-md-8 offset-md-2">
                         <p class="graced-title">Cancelation Policy</p>
                         <div class="page-card py-5 px-4">
                             <p class="white-text">Our refund policy is based on the total amount & not on the deposit.</p>
