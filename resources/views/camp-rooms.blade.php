@@ -15,7 +15,7 @@
         </div>
     </div>
 
-    
+
     <main>
         <div class="container">
             @foreach ($data['CampRoom'] as $key => $item)
@@ -28,32 +28,40 @@
                                 <p class="medium-blue-text mb-0">{!! $item->body !!}</p>
 
                                 @if ($item->single)
-                                    <p class="medium-blue-text mb-0">Single &#160;&#160;&#160;&#160; 
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->single }} LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                    <p class="medium-blue-text mb-0">Single &#160;&#160;&#160;&#160;
+                                        Week Days <span class="text-part1 side-title-gold">{{ $item->single }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span
+                                            class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
 
                                 @if ($item->double)
-                                    <p class="medium-blue-text mb-0">Double &#160;&#160;&#160;&#160; 
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->double }} LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                    <p class="medium-blue-text mb-0">Double &#160;&#160;&#160;&#160;
+                                        Week Days <span class="text-part1 side-title-gold">{{ $item->double }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span
+                                            class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
                                 @if ($item->triple)
-                                    <p class="medium-blue-text mb-0">Triple &#160;&#160;&#160;&#160; 
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->triple }} LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                    <p class="medium-blue-text mb-0">Triple &#160;&#160;&#160;&#160;
+                                        Week Days <span class="text-part1 side-title-gold">{{ $item->triple }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span
+                                            class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
                                 @if ($item->quadruple)
-                                    <p class="medium-blue-text mb-0">Quadruple &#160;&#160;&#160;&#160; 
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->quadruple }} LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                    <p class="medium-blue-text mb-0">Quadruple &#160;&#160;&#160;&#160;
+                                        Week Days <span class="text-part1 side-title-gold">{{ $item->quadruple }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span
+                                            class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
                                 @if ($item->price)
@@ -96,32 +104,40 @@
                                         class="side-title-gold">{{ $item->title }}</span></p>
                                 <p class="medium-blue-text mb-0">{!! $item->body !!}</p>
                                 @if ($item->single)
-                                <p class="medium-blue-text mb-0">Single &#160;&#160;&#160;&#160; 
-                                    Week Days <span class="text-part1 side-title-gold">{{ $item->single }} LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                    &#160;&#160;&#160;
-                                    Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                </p>
+                                    <p class="medium-blue-text mb-0">Single &#160;&#160;&#160;&#160;
+                                        Week Days <span class="text-part1 side-title-gold">{{ $item->single }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                        &#160;&#160;&#160;
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->single_end }} LE</span><span
+                                            class="text-part2 dark-blue-text">/night</span>
+                                    </p>
                                 @endif
 
                                 @if ($item->double)
-                                    <p class="medium-blue-text mb-0">Double &#160;&#160;&#160;&#160; 
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->double }} LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                    <p class="medium-blue-text mb-0">Double &#160;&#160;&#160;&#160;
+                                        Week Days <span class="text-part1 side-title-gold">{{ $item->double }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->double_end }} LE</span><span
+                                            class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
                                 @if ($item->triple)
-                                    <p class="medium-blue-text mb-0">Triple &#160;&#160;&#160;&#160; 
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->triple }} LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                    <p class="medium-blue-text mb-0">Triple &#160;&#160;&#160;&#160;
+                                        Week Days <span class="text-part1 side-title-gold">{{ $item->triple }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->triple_end }} LE</span><span
+                                            class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
                                 @if ($item->quadruple)
-                                    <p class="medium-blue-text mb-0">Quadruple &#160;&#160;&#160;&#160; 
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->quadruple }} LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                    <p class="medium-blue-text mb-0">Quadruple &#160;&#160;&#160;&#160;
+                                        Week Days <span class="text-part1 side-title-gold">{{ $item->quadruple }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
                                         &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }} LE</span><span
+                                            class="text-part2 dark-blue-text">/night</span>
                                     </p>
                                 @endif
                                 @if ($item->price)
@@ -159,88 +175,96 @@
 
                     </div>
                 @else
-                @if(count($data['CampRoom'])==$key+1)
-                <div class="section-space-yaxis-100">
-                @else
-                <div class="section-space-top-100">
-                @endif
-                        <div class="row justify-content-center align-items-center my-3">
+                    @if (count($data['CampRoom']) == $key + 1)
+                        <div class="section-space-yaxis-100">
+                        @else
+                            <div class="section-space-top-100">
+                    @endif
+                    <div class="row justify-content-center align-items-center my-3">
 
-                            <div class="col-md-6 mobile-spacing">
-                                <p class="side-double-line-gold side-title-darkBlue"><span
-                                        class="side-title-gold">{{ $item->title }}</span>
-                                </p>
-                                <p class="medium-blue-text">{!! $item->body !!}</p>
-                                <div class="d-flex justify-content-between w-50 my-3">
-                                    @if ($item->single)
-                                        <p class="medium-blue-text mb-0">Single &#160;&#160;&#160;&#160; 
-                                            Week Days <span class="text-part1 side-title-gold">{{ $item->single }} LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                            &#160;&#160;&#160;
-                                            Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                        </p>
-                                    @endif
+                        <div class="col-md-6 mobile-spacing">
+                            <p class="side-double-line-gold side-title-darkBlue"><span
+                                    class="side-title-gold">{{ $item->title }}</span>
+                            </p>
+                            <p class="medium-blue-text">{!! $item->body !!}</p>
+                            <div class="d-flex justify-content-between w-50 my-3">
+                                @if ($item->single)
+                                    <p class="medium-blue-text mb-0">Single &#160;&#160;&#160;&#160;
+                                        Week Days <span class="text-part1 side-title-gold">{{ $item->single }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                        &#160;&#160;&#160;
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->single_end }} LE</span><span
+                                            class="text-part2 dark-blue-text">/night</span>
+                                    </p>
+                                @endif
 
-                                    @if ($item->double)
-                                        <p class="medium-blue-text mb-0">Double &#160;&#160;&#160;&#160; 
-                                            Week Days <span class="text-part1 side-title-gold">{{ $item->double }} LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                            &#160;&#160;&#160;
-                                            Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                        </p>
-                                    @endif
-                                    @if ($item->triple)
-                                        <p class="medium-blue-text mb-0">Triple &#160;&#160;&#160;&#160; 
-                                            Week Days <span class="text-part1 side-title-gold">{{ $item->triple }} LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                            &#160;&#160;&#160;
-                                            Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                        </p>
-                                    @endif
-                                    @if ($item->quadruple)
-                                        <p class="medium-blue-text mb-0">Quadruple &#160;&#160;&#160;&#160; 
-                                            Week Days <span class="text-part1 side-title-gold">{{ $item->quadruple }} LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                            &#160;&#160;&#160;
-                                            Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                        </p>
-                                    @endif
-                                    @if ($item->price)
-                                        <p class="medium-blue-text mb-0">Price&#160;&#160;&#160;&#160;<span
-                                                class="text-part1 side-title-gold">+{{ $item->price }} LE</span><span
-                                                class="text-part2 dark-blue-text">/night</span></p>
-                                    @endif
-                                </div>
-                                <div class="d-flex justify-content-between w-50 my-3">
-                                    @if ($item->sqm)
-                                        <p class="mb-0 dark-blue-text"><span
-                                                class="pe-7s-box2 page-info2 align-middle"></span>
-                                            {{ $item->sqm }} sqm</p>
-                                    @endif
+                                @if ($item->double)
+                                    <p class="medium-blue-text mb-0">Double &#160;&#160;&#160;&#160;
+                                        Week Days <span class="text-part1 side-title-gold">{{ $item->double }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                        &#160;&#160;&#160;
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->double_end }} LE</span><span
+                                            class="text-part2 dark-blue-text">/night</span>
+                                    </p>
+                                @endif
+                                @if ($item->triple)
+                                    <p class="medium-blue-text mb-0">Triple &#160;&#160;&#160;&#160;
+                                        Week Days <span class="text-part1 side-title-gold">{{ $item->triple }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                        &#160;&#160;&#160;
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->triple_end }} LE</span><span
+                                            class="text-part2 dark-blue-text">/night</span>
+                                    </p>
+                                @endif
+                                @if ($item->quadruple)
+                                    <p class="medium-blue-text mb-0">Quadruple &#160;&#160;&#160;&#160;
+                                        Week Days <span class="text-part1 side-title-gold">{{ $item->quadruple }}
+                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
+                                        &#160;&#160;&#160;
+                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }} LE</span><span
+                                            class="text-part2 dark-blue-text">/night</span>
+                                    </p>
+                                @endif
+                                @if ($item->price)
+                                    <p class="medium-blue-text mb-0">Price&#160;&#160;&#160;&#160;<span
+                                            class="text-part1 side-title-gold">+{{ $item->price }} LE</span><span
+                                            class="text-part2 dark-blue-text">/night</span></p>
+                                @endif
+                            </div>
+                            <div class="d-flex justify-content-between w-50 my-3">
+                                @if ($item->sqm)
+                                    <p class="mb-0 dark-blue-text"><span
+                                            class="pe-7s-box2 page-info2 align-middle"></span>
+                                        {{ $item->sqm }} sqm</p>
+                                @endif
 
-                                    @if ($item->adults)
-                                        <p class="mb-0 dark-blue-text"><span
-                                                class="pe-7s-users page-info2 align-middle"></span>
-                                            {{ $item->adults }} adults</p>
-                                    @endif
-
-                                </div>
-                                <p class="slide-title gold-text mt-5 mb-0">Ameneties</p>
-                                @if ($item->price and $item->double)
-                                    <div>
-                                        @foreach (json_decode($item->ameneties,true) as $amenety)
-                                        <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
-                                        @endforeach    
-                                       
-                                    </div>
+                                @if ($item->adults)
+                                    <p class="mb-0 dark-blue-text"><span
+                                            class="pe-7s-users page-info2 align-middle"></span>
+                                        {{ $item->adults }} adults</p>
                                 @endif
 
                             </div>
+                            <p class="slide-title gold-text mt-5 mb-0">Ameneties</p>
+                            @if ($item->price and $item->double)
+                                <div>
+                                    @foreach (json_decode($item->ameneties, true) as $amenety)
+                                        <img src="{{ asset($amenety) }}" class="inner-icon mr-3" />
+                                    @endforeach
 
-                            <div class="col-md-6">
-                                <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
-                            </div>
+                                </div>
+                            @endif
 
                         </div>
+
+                        <div class="col-md-6">
+                            <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
+                        </div>
+
                     </div>
-                @endif
-            @endforeach
+        </div>
+        @endif
+        @endforeach
 
 
         </div>
