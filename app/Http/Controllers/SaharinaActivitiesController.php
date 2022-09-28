@@ -12,7 +12,7 @@ class SaharinaActivitiesController extends Controller
 
     public function index()
     {
-        $data = SaharinaActivity::with('bahariyas','fayoums')->first();      
+        $data['SaharinaActivity'] = SaharinaActivity::with('bahariyas','fayoums')->first();      
           $data['subTitle'] = PageSubTitle::first();
 
 
