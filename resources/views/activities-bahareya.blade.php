@@ -33,18 +33,18 @@
             </div>
             <div class="row">
                 <div class="col-md-8 offset-md-2 text-center">
-                    <p class="dark-blue-text page-info">{{$data->body}}</p>
+                    <p class="dark-blue-text page-info">{{$data['subTitle']->bahariya_body}}</p>
                 </div>
             </div>
 
             <div class="row mt-5">
                 <div class="col-md-4 offset-md-4">
                     <div class="d-flex justify-content-between">
-                        <a href="{{$data->facebook}}" class="bold-social"><i
+                        <a href="{{$data['subTitle']->facebook}}" class="bold-social"><i
                                 class="fab fa-facebook-f"></i></a>
-                        <a href="{{$data->instagram}}" class="bold-social"><i
+                        <a href="{{$data['subTitle']->instagram}}" class="bold-social"><i
                                 class="fab fa-instagram"></i></a>
-                        <a href="{{$data->youtube}}" class="bold-social"><i class="fab fa-youtube"></i></a>
+                        <a href="{{$data['subTitle']->youtube}}" class="bold-social"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
             </div>
@@ -55,14 +55,17 @@
             </div>
         </div>
     </div>
+
+    @foreach ($data['ActivitiesBahareya'] as $data)
+        
     <div class="container-fluid mr-0 pr-0">
         <div class="">
             <div class="row justify-content-center align-items-center my-3 mr-0">
                 <div class="col-md-5 offset-md-1 mobile-spacing">
-                    <p class="side-double-line-blue side-title-darkBlue">{{$data->bahariya_title ?? ""}}</p>
-                    <p class="medium-blue-text">{{$data->bahariya_body}}</p>
+                    <p class="side-double-line-blue side-title-darkBlue">{{$data->title ?? ""}}</p>
+                    <p class="medium-blue-text">{{$data->body}}</p>
                     <ul class="page-list2">
-                        @foreach (explode("\n", $data->bahariya_extry);
+                        @foreach (explode("\n", $data->extry);
                         as $item)
                             
                         <li>{{$item}}</li>
@@ -71,12 +74,14 @@
                     <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
                 </div>
                 <div class="col-md-5 offset-md-1 pr-md-0 mr-md-0">
-                    <img src="{{asset('storage/'.$data->bahariya_image)}}" class="side-img w-100">
+                    <img src="{{asset('storage/'.$data->image)}}" class="side-img w-100">
                 </div>
             </div>
         </div>
     </div>
+    @endforeach
 
+{{-- 
     <div class="container-fluid ml-0 pl-0">
         <div class="section-space-top-100">
             <div class="row align-items-center my-3 ml-0">
@@ -133,5 +138,5 @@
                 </div>
             </div>
         </div>
-    </div>
+    </div> --}}
 @endsection
