@@ -56,14 +56,16 @@
         </div>
     </div>
 
-    @foreach ($data['ActivitiesBahareya'] as $data)
-        
+    @foreach ($data['ActivitiesBahareya'] as $key => $data)
+        @if ($key % 2 == 0)
+            
+      
     <div class="container-fluid mr-0 pr-0">
         <div class="">
             <div class="row justify-content-center align-items-center my-3 mr-0">
                 <div class="col-md-5 offset-md-1 mobile-spacing">
-                    <p class="side-double-line-blue side-title-darkBlue">{{$data->title ?? ""}}</p>
-                    <p class="medium-blue-text">{{$data->body}}</p>
+                    <p class="side-double-line-blue side-title-darkBlue">{!!$data->title ?? ""!!}</p>
+                    <p class="medium-blue-text">{!! $data->body !!}</p>
                     <ul class="page-list2">
                         @foreach (explode("\n", $data->extry);
                         as $item)
@@ -79,6 +81,43 @@
             </div>
         </div>
     </div>
+    @else
+    <div class="container-fluid ml-0 pl-0">
+        <div class="section-space-top-100">
+            <div class="row align-items-center my-3 ml-0">
+                <div class="col-md-6 mobile-side mobile-spacing">
+                    <p class="side-double-line-blue side-title-darkBlue">{{$data->title ?? ""}}</p>
+                    <p class="medium-blue-text">{{$data->body}}</p>
+                    <ul class="page-list2">
+                        @foreach (explode("\n", $data->extry);
+                        as $item)
+                            
+                        <li>{{$item}}</li>
+                        @endforeach
+                    </ul>
+                    <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
+                </div>
+                <div class="col-md-5 offset-md-1 pl-md-0 ml-md-0">
+                    <img src="{{asset('storage/'.$data->image)}}" class="side-img w-100">
+                </div>
+                <div class="col-md-5 offset-md-1 desktop-side">
+                    <p class="side-double-line-blue side-title-darkBlue">{{$data->title ?? ""}}</p>
+                    <p class="medium-blue-text">{{$data->body}}</p>
+                    <ul class="page-list2">
+                       
+                        @foreach (explode("\n", $data->extry);
+                        as $item)
+                            
+                        <li>{{$item}}</li>
+                        @endforeach
+                    </ul>
+                    <a href="{{route('send.request')}}"><button class="bold-btn">Send a Request</button></a>
+                </div>
+
+            </div>
+        </div>
+    </div> 
+    @endif
     @endforeach
 
 {{-- 
