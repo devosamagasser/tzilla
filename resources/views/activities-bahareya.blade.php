@@ -86,8 +86,8 @@
         <div class="section-space-top-100">
             <div class="row align-items-center my-3 ml-0">
                 <div class="col-md-6 mobile-side mobile-spacing">
-                    <p class="side-double-line-blue side-title-darkBlue">{{$data->title ?? ""}}</p>
-                    <p class="medium-blue-text">{{$data->body}}</p>
+                    <p class="side-double-line-blue side-title-darkBlue">{!!$data->title ?? ""!!}</p>
+                    <p class="medium-blue-text">{!!$data->body!!}</p>
                     <ul class="page-list2">
                         @foreach (explode("\n", $data->extry);
                         as $item)
@@ -101,8 +101,8 @@
                     <img src="{{asset('storage/'.$data->image)}}" class="side-img w-100">
                 </div>
                 <div class="col-md-5 offset-md-1 desktop-side">
-                    <p class="side-double-line-blue side-title-darkBlue">{{$data->title ?? ""}}</p>
-                    <p class="medium-blue-text">{{$data->body}}</p>
+                    <p class="side-double-line-blue side-title-darkBlue">{!!$data->title ?? ""!!}</p>
+                    <p class="medium-blue-text">{!!$data->body!!}</p>
                     <ul class="page-list2">
                        
                         @foreach (explode("\n", $data->extry);
