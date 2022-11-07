@@ -3,25 +3,31 @@
 @section('content')
     <div id="carouselExampleControls" class="carousel slide head-slider2">
         <div class="carousel-inner">
-            <div class="carousel-item active">
-                <div class="overlay-gradient">
-                    <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/lodge-room-head.jpg') }}" alt="Slide">
-                </div>
-            </div>
+            
 
+<<<<<<< HEAD
             {{-- <div class="carousel-item">
+=======
+            @foreach ($data['subTitle'] as $key => $item)
+            <div class="carousel-item {{$key == 0 ? "active" : ""}}">
+>>>>>>> 1b74b12b52288e1643eec0638450ad05b72a54fa
                 <a href="tzila-camp.html">
                     <div class="overlay-gradient">
-                        <img class="d-block w-100 sliderImg" src="assets/images/camp-head.jpg" alt="Slide">
+                        <img class="d-block w-100 sliderImg" src="{{asset('storage/'.$item->images)}}" alt="Slide">
                     </div>
                 </a>
             </div>
+<<<<<<< HEAD
 
             <div class="carousel-item">
                 <a href="tzila-lodge.html">
                     <img class="d-block w-100 sliderImg" src="assets/images/lodge-head.jpg" alt="Slide">
                 </a>
             </div> --}}
+=======
+            @endforeach
+           
+>>>>>>> 1b74b12b52288e1643eec0638450ad05b72a54fa
 
             <div class="slider-text">
                 <p class="slide-title">{!! $data['subTitle']->lodge_room_title ?? '' !!}</p>
