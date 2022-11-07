@@ -7,7 +7,7 @@
         <div class="carousel-inner">
             <div class="carousel-item active">
                 <div class="overlay-gradient">
-                    @if ($data['TzilaBahareya']->banner)
+                    @if ($data['SaharinaActivity']->banner)
                         <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . $data['SaharinaActivity']->banner) }}"
                             alt="Slide">
                     @else
