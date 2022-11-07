@@ -4,31 +4,16 @@
     <div id="carouselExampleControls" data-ride="carousel" class="carousel slide head-slider" data-interval="2000">
         <div class="carousel-inner">
 
-            <div class="carousel-item active">
-                <a href="{{ route('tzila-bahareya') }}">
-                    <div class="overlay-gradient">
-                        <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/slider1.jpg') }}" alt="Slide">
-                    </div>
+            @foreach ($data['banners'] as $item)
+                <div class="carousel-item active">
+                    <a href="{{ route('tzila-bahareya') }}">
+                        <div class="overlay-gradient">
+                            <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . $item->image) }}" alt="Slide">
+                        </div>
 
-                </a>
-            </div>
-
-            <div class="carousel-item">
-                <a href="{{ route('tzila-camp') }}">
-                    <div class="overlay-gradient">
-                        <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/camp-head.jpg') }}"
-                            alt="Slide">
-                    </div>
-
-                </a>
-            </div>
-
-            <div class="carousel-item">
-                <a href="{{ route('tzila-lodge') }}">
-                    <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/lodge-head.jpg') }}" alt="Slide">
-
-                </a>
-            </div>
+                    </a>
+                </div>
+            @endforeach
 
         </div>
         <a class="carousel-control-prev gold-arrow" href="#carouselExampleControls" role="button" data-slide="prev">
@@ -54,7 +39,7 @@
             </div>
             <div class="row">
                 <div class="col-md-6 offset-md-3 text-center">
-                    <p class="dark-blue-text page-info">{!!$data['subTitle']->top_home ?? "" !!}</p>
+                    <p class="dark-blue-text page-info">{!! $data['subTitle']->top_home ?? '' !!}</p>
                 </div>
             </div>
             <div class="row">
@@ -66,7 +51,7 @@
     </div>
     {{-- @foreach ($data['home'] as $key => $item)
         @if ($key % 2 == 0) --}}
-    @if (count($data['home']) == 1  or count($data['home']) > 1)
+    @if (count($data['home']) == 1 or count($data['home']) > 1)
         <div class="container-fluid mr-0 pr-0">
             <div class="section-space-top-100">
                 <div class="row justify-content-center align-items-center mr-0">
@@ -96,7 +81,7 @@
                                 class="side-title-green">Lodge</span>
                         </p>
                         <p class="medium-blue-text">{!! $data['home'][1]?->body ?? '' !!}.</p>
-                        <a href="{{ route('tzila-lodge') }}"><button class="side-green-btn my-3 animated-btn">Explore 
+                        <a href="{{ route('tzila-lodge') }}"><button class="side-green-btn my-3 animated-btn">Explore
                                 <span class="animated-arrow">&#8594;</span></button></a>
                     </div>
                     <div class="col-md-5 offset-md-1 pl-md-0 ml-md-0">
@@ -180,7 +165,7 @@
             </div>
             <div class="row mb-5">
                 <div class="col-md-6 offset-md-3 text-center">
-                    <p class="dark-blue-text page-info">{!!$data['subTitle']->lower_home ?? "" !!}</p>
+                    <p class="dark-blue-text page-info">{!! $data['subTitle']->lower_home ?? '' !!}</p>
                 </div>
             </div>
             <div class="row">
@@ -191,12 +176,12 @@
                                 <img src="{{ asset('storage/' . $offer->image) }}" class="owl-slide-img">
                                 <div class="offer-caption">
                                     <p class="offer-info dark-blue-text">{{ $offer->title }}</p>
-                                    @if($offer->type=="Camp")
-                                    <p class="offer-info gold-text">{{ $offer->type }}</p>
-                                    @elseif($offer->type=="Lodge")
-                                    <p class="offer-info green-text">{{ $offer->type }}</p>
+                                    @if ($offer->type == 'Camp')
+                                        <p class="offer-info gold-text">{{ $offer->type }}</p>
+                                    @elseif($offer->type == 'Lodge')
+                                        <p class="offer-info green-text">{{ $offer->type }}</p>
                                     @else
-                                    <p class="offer-info light-blue-text">{{ $offer->type }}</p>
+                                        <p class="offer-info light-blue-text">{{ $offer->type }}</p>
                                     @endif
                                     <a class="caption-link">View Offer
                                         &#x27F6;</a>
@@ -242,5 +227,5 @@
         </div>
     </div>
 
-        @include('layouts.contact')
+    @include('layouts.contact')
 @endsection
