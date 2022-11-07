@@ -6,8 +6,9 @@
 
             <div class="carousel-item active">
                 <div class="overlay-gradient">
-                    <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/bahareya-room-head.jpg') }}"
-                        alt="Slide">
+                    <img class="d-block w-100 sliderImg"
+                    src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $data['images'][0])) }}"
+                    alt="Slide">
                 </div>
             </div>
             {{-- <div class="carousel-item">

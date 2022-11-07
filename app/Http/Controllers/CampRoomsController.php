@@ -15,7 +15,7 @@ class CampRoomsController extends Controller
     {
         $data['CampRoom'] = CampRoom::get();
         $data['subTitle'] = PageSubTitle::first();
-
+        $data['images'] = explode(",", $data['subTitle']->camp_room_banners);
        // dd($data);
         return view('camp-rooms', compact('data'));
     }
