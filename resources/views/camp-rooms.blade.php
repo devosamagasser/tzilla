@@ -3,7 +3,7 @@
 @section('content')
     <div id="carouselExampleControls" class="carousel slide head-slider2">
         <div class="carousel-inner">
-            
+
             <div class="carousel-item active">
                 <div class="overlay-gradient">
                     <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/bahareya-room-head.jpg') }}"
