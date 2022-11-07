@@ -4,8 +4,8 @@
     <div id="carouselExampleControls" data-ride="carousel" class="carousel slide head-slider" data-interval="2000">
         <div class="carousel-inner">
 
-            @foreach ($data['banners'] as $item)
-                <div class="carousel-item active">
+            @foreach ($data['banners'] as $key => $item)
+                <div class="carousel-item {{$key == 0 ? "active" : ""}}">
                     <a href="{{ route('tzila-bahareya') }}">
                         <div class="overlay-gradient">
                             <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . $item->images) }}" alt="Slide">
