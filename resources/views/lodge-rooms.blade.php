@@ -4,35 +4,27 @@
     <div id="carouselExampleControls" class="carousel slide head-slider2">
         <div class="carousel-inner">
 
-            <div class="carousel-item">
+            @foreach ($data['images'] as $key => $item)
+                <div class="carousel-item {{ $key == 0 ? 'active' : '' }}">
+                    <a href="{{ route('tzila-bahareya') }}">
+                        <div class="overlay-gradient">
+                            <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . $item) }}" alt="Slide">
+                        </div>
 
-                @foreach ($data['images'] as $key => $item)
-                    <div class="carousel-item {{ $key == 0 ? 'active' : '' }}">
-
-                        <a href="tzila-camp.html">
-                            <div class="overlay-gradient">
-                                <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . $item) }}"
-                                    alt="Slide">
-                            </div>
-                        </a>
-                    </div>
-                @endforeach
-
-
-                <div class="slider-text">
-                    <p class="slide-title">{!! $data['subTitle']->lodge_room_title ?? '' !!}</p>
-                    <p class="slide-subtitle side-title-green">{!! $data['subTitle']->lodge_room ?? '' !!}</p>
+                    </a>
                 </div>
-            </div>
-            {{-- <a class="carousel-control-prev gold-arrow" href="#carouselExampleControls" role="button" data-slide="prev">
+            @endforeach
+
+        </div>
+
+        <a class="carousel-control-prev gold-arrow" href="#carouselExampleControls" role="button" data-slide="prev">
             <span class="slider-arrow" aria-hidden="true">&#x27F5;</span>
             <span class="sr-only">Previous</span>
         </a>
         <a class="carousel-control-next gold-arrow" href="#carouselExampleControls" role="button" data-slide="next">
             <span class="slider-arrow" aria-hidden="true">&#x27F6;</span>
             <span class="sr-only">Next</span>
-        </a> --}}
-        </div>
+        </a>
     </div>
     <main>
         <div class="container">
