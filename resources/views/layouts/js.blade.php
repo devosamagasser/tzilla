@@ -61,7 +61,7 @@
       }
     });
     </script>
-<script type="text/javascript">
+{{-- <script type="text/javascript">
     var prevScrollpos = window.pageYOffset;
     window.onscroll = function() {
 
@@ -82,10 +82,12 @@
         prevScrollpos = currentScrollpos;
 
     }
-</script>
+</script> --}}
 <script type="text/javascript">
     $(document).ready(function() {
         $('.offers-carousel').owlCarousel({
+            autoplay:true,
+            autoplayTimeout:2500,
             loop: true,
             margin: 30,
             responsiveClass: true,
@@ -110,6 +112,8 @@
 <script type="text/javascript">
     $(document).ready(function() {
         $('.gallery-carousel').owlCarousel({
+            autoplay:true,
+            autoplayTimeout:2500,
             loop: true,
             margin: 30,
             responsiveClass: true,

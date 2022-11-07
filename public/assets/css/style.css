@@ -1,6 +1,6 @@
 @font-face{
   font-family: 'light';
-  src: url('../fonts/HelveticaNeue-Light.ttf');
+  src: url('../fonts/Roboto-Light.ttf');
   font-display: swap;
 }
 @font-face{
@@ -80,9 +80,9 @@ body{
 }
 .navi.scrolled .tzila-logo{
 	transition: 0.3s ease;
-	width: 14rem;
-	height: 5rem;
-	margin-top: 0rem;
+	width: 13rem;
+    height: 2.8rem;
+    margin-top: 1rem;
 }
 .navi2.scrolled .tzila-logo{
 	width: 20rem;
@@ -195,7 +195,7 @@ option{
 	position: absolute;
 	transform: translate(-120%, -15%);
 	z-index: 3;
-	height: 3rem;
+	height: 2.6rem;
 	width: 10rem;
 	transition: 0.3s ease;
 }
@@ -318,7 +318,7 @@ option{
 .navi.scrolled .book-btn-expand, .text-navi .book-btn-expand{
 	top: 1rem;
 }
-.book-btn-expand .nav-selection-bar{
+.book-btn-expand .nav-selection-bar, .form-modal .nav-selection-bar{
 	border: none;
 	background-color: transparent;
 	border-radius: 0;
@@ -326,7 +326,7 @@ option{
 	text-transform: uppercase;
 	font-size: 0.9rem;
 }
-.book-btn-expand .nav-selection-bar:focus{
+.book-btn-expand .nav-selection-bar:focus, .form-modal .nav-selection-bar:focus{
 	background-color:#14284D;
 }
 .book-btn-expand label{
@@ -399,6 +399,7 @@ option{
 .navi.scrolled .navline2{
 	background-color: #F1F2F2;
 	padding: 0rem;
+	height: 5.6rem;
 	transition: 0.3s ease-in-out;
 	box-shadow: 0px 0px 8px 0px lightgrey;
 }
@@ -409,7 +410,7 @@ option{
 	color: #14284d;
 }*/
 .navi.scrolled .navline2 .nav-btn{
-	margin-top: 1rem;
+	margin-top: 1.5rem;
 }
 /*.select::after {
   content: '\203A';
@@ -524,7 +525,7 @@ select {
 }
 .slide-subtitle{
 	color: #8ab0c7;
-	/*font-family: 'bold';*/
+	font-family: 'light';
 	font-size: 1.8rem;
 }
 .slide-subtitle2{
@@ -551,6 +552,9 @@ a, a:hover{
 }
 .section-space-yaxis-50{
  	padding-top: 50px;
+    padding-bottom: 50px;
+}
+.section-space-bottom-50{
     padding-bottom: 50px;
 }
 .side-title-darkBlue{
@@ -627,6 +631,9 @@ a, a:hover{
 }
 .medium-blue-text{
 	color: #435371;
+}
+.medium-blue-text em{
+	font-size: 14px;
 }
 .medium-dark-blue-text{
 	color: #577694;
@@ -769,6 +776,7 @@ a, a:hover{
 	border-radius: 0;
 	padding: 0.7rem 2rem;
 	font-size: 0.9rem;
+	text-transform: uppercase;
 }
 .side-blue-btn:focus, .side-green-btn:focus, .side-gold-btn:focus{
 	outline: 0;
@@ -901,7 +909,7 @@ a, a:hover{
 	/*min-height: 100vh;*/
 	background-size: cover;
 	background-position: center;
-	padding: 2rem 0rem;
+	/* padding: 2rem 0rem; */
 	margin: auto;
 }
 .owl-slide-img{
@@ -919,15 +927,19 @@ a, a:hover{
 .activities-caption{
 	background-color: #ffffff;
 	padding: 1.5rem;
-	height: 12rem;
-    overflow: scroll;
+	height: 12rem; 
 }
-.activities-caption::-webkit-scrollbar{
+.caption-bar{
+	height: 100%;
+	overflow: scroll;
+}
+.activities-caption .caption-bar::-webkit-scrollbar{
 	display: none;
 }
 .caption-link, .caption-link:hover{
 	color: #b79346;
 	font-size: 0.9rem;
+	text-transform: uppercase;
 }
 .offer-info{
 	font-size: 1.1rem;
@@ -939,6 +951,7 @@ a, a:hover{
 }
 .offers-carousel .item{
 	position: relative;
+	Cursor: pointer;
 }
 .offers-carousel .owl-nav{
 	/*text-align: left;*/
@@ -973,14 +986,16 @@ a, a:hover{
 	outline: 0;
 }
 .bahariya-offers .offer-caption, .lodge-offers .offer-caption, .camp-offers .offer-caption{
-	height: 15rem;
+	height: 10rem;
+	/* overflow: scroll; */
 } 
 .bahariya-offers .slide-title, .lodge-offers .slide-title, .camp-offers .slide-title{
 	height: 5rem;
 	overflow: scroll;
 }
 .bahariya-offers .slide-title::-webkit-scrollbar, .lodge-offers .slide-title::-webkit-scrollbar,
-.camp-offers .slide-title::-webkit-scrollbar{
+.camp-offers .slide-title::-webkit-scrollbar, .bahariya-offers .offer-caption::-webkit-scrollbar, 
+.lodge-offers .offer-caption::-webkit-scrollbar, .camp-offers .offer-caption::-webkit-scrollbar{
 	display: none;
 }
 .contact-form label{
@@ -1195,7 +1210,7 @@ a, a:hover{
 	font-size: 1rem;
 }
 .inner-icon{
-	width: 3rem;
+	width: 4.5rem;
 	background-color: #f2f2f2;
 	padding: 0.4rem;
 	border-radius: 50%;
@@ -1250,7 +1265,7 @@ a, a:hover{
     border-radius: 50px;
 }
 .navi.scrolled .navline2 .menu{
-	top: 45%;
+	top: 50%;
 }
 .menu span {
 	position: relative;
@@ -1598,11 +1613,11 @@ a, a:hover{
 }
 
 .pattern-icon{
-	width: 5rem;
+	width: 4.5rem;
 }
 .reverse-pattern{
 	transform: rotate(-180deg);
-	width: 5rem;
+	width: 4.5rem;
 }
 .collection-pattern-icon{
 	width: 12rem;
@@ -1618,12 +1633,22 @@ a, a:hover{
 }
 .page-list2 li, .page-list3 li{
 	margin-bottom: 0.7rem;
+	display: flex;
+	width: 100%;
 }
 .page-list2 li::before, .page-list3 li::before{
- 	content:url('../images/pyramid.svg');
-	color: #B79346;
-	width: 0.8rem;
-	margin-right: 0.5rem;
+	background: url(../images/pyramid.svg);
+    color: #B79346;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 1.3rem;
+    height: 0.9rem;
+    content: "";
+    margin-right: 0.5rem;
+    margin-top: 0.3rem;
+}
+.page-list2 li span{
+	width: 15rem;
 }
 .middle-image{
 	width: 100%;
@@ -1644,6 +1669,54 @@ a, a:hover{
     text-align: center;
     margin: auto;
     width: 100%;
+}
+.modal-card{
+	background-color: #14284d;
+	color: #FFFFFF;
+	border-radius: 40px;
+	text-align: center;
+	
+}
+.modal-card .modal-body{
+	height: 14rem;
+	margin-bottom: 2rem;
+	
+}
+.modal-content-info{
+	overflow: scroll;
+	height: 10rem;
+}
+.modal-card .modal-body .modal-content-info::-webkit-scrollbar{
+	display: none;
+}
+.modal-card .close, .form-modal .close{
+	color: #FFFFFF;
+	text-shadow: none;
+	opacity: 1;
+	font-family: 'light';
+	margin-bottom: 2rem;
+	padding: 0 1rem;
+}
+.modal-card .modal-header{
+	border-bottom: none;
+	justify-content: end;
+    padding: 1rem 2rem;
+}
+.modal-card .modal-header{
+	border-bottom: none;
+	justify-content: end;
+    padding: 1rem 2rem;
+}
+.modal-card .close:focus, .form-modal .close:focus{
+	outline: 0;
+	opacity: 1;
+}
+.form-modal{
+	background-color: #14284d;
+	color: #FFFFFF;
+}
+.form-modal .calendar-select::before{
+	color: #FFFFFF;
 }
 /*
 ####################################################

@@ -5,7 +5,12 @@
         <div class="carousel-inner">
             <div class="carousel-item active">
                 <div class="overlay-gradient">
+                    @if($data['TzilaBahareya']->banner)
+                        <img class="d-block w-100 sliderImg" src="{{asset('storage/'. $data['TzilaBahareya']->banner)}}" alt="Slide" />
+                    @else
                     <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/slide-head2.jpg') }}" alt="Slide" />
+                    @endif
+                    
                 </div>
                 <div class="slider-text">
                     <p class="slide-title">{!!$data['TzilaBahareya']->title ?? "" !!}</p>
@@ -47,7 +52,7 @@
         @endforeach
 
     </div>
-    <div class="container my-5">
+    <div class="container mt-5">
         <div class="row">
             <div class="col-md-12 text-center">
                 <img src="{{ asset('assets/images/pyramids-collection2.svg') }}" class="pattern-icon mt-5" />
@@ -56,7 +61,7 @@
     </div>
     <div class="container">
         <div class="section-space-top-100">
-            <div class="row justify-content-center align-items-center my-3">
+            <div class="row justify-content-center align-items-center">
                 <div class="col-md-6 mobile-spacing">
                     <p class="side-double-line-blue side-title-darkBlue"><span
                             class="side-title-lightBlue">Rooms</span></p>
@@ -74,7 +79,7 @@
         </div>
 
         <div class="section-space-top-100">
-            <div class="row justify-content-center align-items-center my-3">
+            <div class="row justify-content-center align-items-center">
                 <div class="col-md-6 mobile-side mobile-spacing">
                     <p class="side-double-line-blue side-title-darkBlue"><span
                             class="side-title-lightBlue">Service & Facility</span></p>
@@ -97,7 +102,7 @@
 
 
         <div class="section-space-top-100">
-            <div class="row justify-content-center align-items-center my-3">
+            <div class="row justify-content-center align-items-center">
                 <div class="col-md-6 mobile-spacing">
                     <p class="side-double-line-blue side-title-darkBlue"><span
                             class="side-title-lightBlue">Activities</span></p>
@@ -115,7 +120,7 @@
         </div>
 
         <div class="section-space-top-100">
-            <div class="row justify-content-center align-items-center my-3">
+            <div class="row justify-content-center align-items-center">
                 <div class="col-md-6 mobile-side mobile-spacing">
                     <p class="side-double-line-blue side-title-darkBlue"><span
                             class="side-title-lightBlue">Dining</span></p>

@@ -16,7 +16,7 @@
     </div>
   </div>
     <main>
-        <div class="section-space-yaxis-100">
+        <div class="section-space-top-100">
             <div class="container">
                 <div class="row my-3 mb-4">
                     <div class="col-md-12 text-center">
@@ -47,16 +47,15 @@
                 </div>
             </div>
         </div>
-    
             @foreach ($data['ActivitiesLodge'] as $key => $item)
             @if ($key % 2 == 0)
             <div class="container-fluid mr-0 pr-0">
-                @if(count($data)==$key+1)
+                @if(count($data['ActivitiesLodge'])== $key + 1)
                 <div class="section-space-yaxis-100">
                 @else
                 <div class="section-space-top-100">
                 @endif
-                    <div class="row justify-content-center align-items-center my-3 mr-0">
+                    <div class="row justify-content-center align-items-center mr-0">
                         <div class="col-md-5 offset-md-1 mobile-spacing">
                             <p class="side-double-line-green side-title-darkBlue"><span
                                 class="side-title-green">{{ $item->title }}</span></p>
@@ -72,12 +71,13 @@
             </div>
             @else
             <div class="container-fluid ml-0 pl-0">
-                @if(count($data)==$key+1)
+                @if(count($data['ActivitiesLodge'])== $key + 1)
                 <div class="section-space-yaxis-100">
                 @else
                 <div class="section-space-top-100">
                 @endif
-                    <div class="row align-items-center my-3 ml-0">
+                
+                    <div class="row align-items-center ml-0">
                         <div class="col-md-6 mobile-side mobile-spacing">
                             <p class="side-double-line-green side-title-darkBlue"><span
                                 class="side-title-green">{{ $item->title }}</span></p>

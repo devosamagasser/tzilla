@@ -24,7 +24,7 @@
       </div> -->
     </div>
   </div>
-    <div class="section-space-yaxis-100">
+    <div class="section-space-top-100">
         <div class="container">
             <div class="row my-3 mb-4">
                 <div class="col-md-12 text-center">
@@ -38,7 +38,7 @@
             </div>
 
             <div class="row mt-5">
-                <div class="col-md-4 offset-md-4">
+                <div class="col-xl-4 offset-xl-4 col-lg-4 offset-lg-4 col-md-6 offset-md-3">
                     <div class="d-flex justify-content-between">
                         <a href="{{$data['subTitle']->facebook}}" class="bold-social"><i
                                 class="fab fa-facebook-f"></i></a>
@@ -62,7 +62,7 @@
       
     <div class="container-fluid mr-0 pr-0">
         <div class="section-space-top-100">
-            <div class="row justify-content-center align-items-center my-3 mr-0">
+            <div class="row justify-content-center align-items-center mr-0">
                 <div class="col-md-5 offset-md-1 mobile-spacing">
                     <p class="side-double-line-blue side-title-darkBlue"><span
                         class="side-title-lightBlue">{!!$data->title ?? ""!!}</span></p>
@@ -85,7 +85,7 @@
     @else
     <div class="container-fluid ml-0 pl-0">
         <div class="section-space-top-100">
-            <div class="row align-items-center my-3 ml-0">
+            <div class="row align-items-center ml-0">
                 <div class="col-md-6 mobile-side mobile-spacing">
                     <p class="side-double-line-blue side-title-darkBlue"><span
                         class="side-title-lightBlue">{!!$data->title ?? ""!!}</span></p>

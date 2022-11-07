@@ -10,7 +10,7 @@
                         alt="Slide">
                 </div>
             </div>
-            <div class="carousel-item">
+            {{-- <div class="carousel-item">
                 <a href="tzila-camp.html">
                     <div class="overlay-gradient">
                         <img class="d-block w-100 sliderImg" src="assets/images/camp-head.jpg" alt="Slide">
@@ -22,7 +22,7 @@
                 <a href="tzila-lodge.html">
                     <img class="d-block w-100 sliderImg" src="assets/images/lodge-head.jpg" alt="Slide">
                 </a>
-            </div>
+            </div> --}}
 
             <div class="slider-text">
                 <p class="slide-title">{!! $data['subTitle']->lodge_room_title ?? '' !!}</p>
@@ -34,14 +34,14 @@
                 <p class="slide-subtitle">{!! $data['subTitle']->camp_room ?? '' !!}</p>
             </div>
         </div>
-        <a class="carousel-control-prev gold-arrow" href="#carouselExampleControls" role="button" data-slide="prev">
+        {{-- <a class="carousel-control-prev gold-arrow" href="#carouselExampleControls" role="button" data-slide="prev">
             <span class="slider-arrow" aria-hidden="true">&#x27F5;</span>
             <span class="sr-only">Previous</span>
         </a>
         <a class="carousel-control-next gold-arrow" href="#carouselExampleControls" role="button" data-slide="next">
             <span class="slider-arrow" aria-hidden="true">&#x27F6;</span>
             <span class="sr-only">Next</span>
-        </a>
+        </a> --}}
     </div>
     </div>
 
@@ -57,41 +57,57 @@
                                 <p class="medium-blue-text mb-0">{!! $item->body !!}</p>
 
                                 @if ($item->single)
-                                    <p class="medium-blue-text mb-0">Single &#160;&#160;&#160;&#160;
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->single }}
-                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                        &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span
-                                            class="text-part2 dark-blue-text">/night</span>
-                                    </p>
+                                    <div class="row align-items-end">
+                                        <div class="col-md-2">
+                                            <p class="medium-blue-text mb-0">Single</p>
+                                        </div>
+                                        <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Week Days <span class="text-part1 side-title-gold">{{ $item->single }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div>
+                                        <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Week Ends <span class="text-part1 side-title-gold">{{ $item->single_end }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div>
+                                    </div>
                                 @endif
 
                                 @if ($item->double)
-                                    <p class="medium-blue-text mb-0">Double &#160;&#160;&#160;&#160;
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->double }}
-                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                        &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span
-                                            class="text-part2 dark-blue-text">/night</span>
-                                    </p>
+                                <div class="row align-items-end">
+                                    <div class="col-md-2">
+                                        <p class="medium-blue-text mb-0">Double</p>
+                                    </div>
+                                    <div class="col-md-5">
+                                        <p class="medium-blue-text mb-0">Week Days <span class="text-part1 side-title-gold">{{ $item->double }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                    </div>
+                                    <div class="col-md-5">
+                                        <p class="medium-blue-text mb-0">Week Ends <span class="text-part1 side-title-gold">{{ $item->double_end }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                    </div>
+                                </div>
                                 @endif
                                 @if ($item->triple)
-                                    <p class="medium-blue-text mb-0">Triple &#160;&#160;&#160;&#160;
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->triple }}
-                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                        &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span
-                                            class="text-part2 dark-blue-text">/night</span>
-                                    </p>
+                                <div class="row align-items-end">
+                                    <div class="col-md-2">
+                                        <p class="medium-blue-text mb-0">Triple</p>
+                                    </div>
+                                    <div class="col-md-5">
+                                        <p class="medium-blue-text mb-0">Week Days <span class="text-part1 side-title-gold">{{ $item->triple }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                    </div>
+                                    <div class="col-md-5">
+                                        <p class="medium-blue-text mb-0">Week Ends <span class="text-part1 side-title-gold">{{ $item->triple_end }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                    </div>
+                                </div>
                                 @endif
                                 @if ($item->quadruple)
-                                    <p class="medium-blue-text mb-0">Quadruple &#160;&#160;&#160;&#160;
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->quadruple }}
-                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                        &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">1800 LE</span><span
-                                            class="text-part2 dark-blue-text">/night</span>
-                                    </p>
+                                    <div class="row align-items-end">
+                                        <div class="col-md-2">
+                                            <p class="medium-blue-text mb-0">Quadruple</p>
+                                        </div>
+                                        <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Week Days <span class="text-part1 side-title-gold">{{ $item->quadruple }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div>
+                                        <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Week Ends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div>
+                                    </div>
                                 @endif
                                 @if ($item->price)
                                     <p class="medium-blue-text mb-0">Price&#160;&#160;&#160;&#160;<span
@@ -121,6 +137,7 @@
                                     @endforeach
 
                                 </div>
+                                <button class="side-gold-btn my-3 animated-btn mt-5" data-toggle="modal" data-target="#bookRoom-{{$item->id}}">Book <span class="animated-arrow">&#8594;</span></button>
                                 {{-- @endif --}}
 
                             </div>
@@ -132,42 +149,59 @@
                                 <p class="side-double-line-gold side-title-darkBlue"><span
                                         class="side-title-gold">{{ $item->title }}</span></p>
                                 <p class="medium-blue-text mb-0">{!! $item->body !!}</p>
+                                
                                 @if ($item->single)
-                                    <p class="medium-blue-text mb-0">Single &#160;&#160;&#160;&#160;
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->single }}
-                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                        &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->single_end }}
-                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                    </p>
+                                    <div class="row align-items-end">
+                                        <div class="col-md-2">
+                                            <p class="medium-blue-text mb-0">Single</p>
+                                        </div>
+                                        <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Week Days <span class="text-part1 side-title-gold">{{ $item->single }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div>
+                                        <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Week Ends <span class="text-part1 side-title-gold">{{ $item->single_end }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div>
+                                    </div>
                                 @endif
 
                                 @if ($item->double)
-                                    <p class="medium-blue-text mb-0">Double &#160;&#160;&#160;&#160;
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->double }}
-                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                        &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->double_end }}
-                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                    </p>
+                                    <div class="row align-items-end">
+                                        <div class="col-md-2">
+                                            <p class="medium-blue-text mb-0">Double</p>
+                                        </div>
+                                        <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Week Days <span class="text-part1 side-title-gold">{{ $item->double }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div>
+                                        <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Week Ends <span class="text-part1 side-title-gold">{{ $item->double_end }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div>
+                                    </div>
                                 @endif
                                 @if ($item->triple)
-                                    <p class="medium-blue-text mb-0">Triple &#160;&#160;&#160;&#160;
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->triple }}
-                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                        &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->triple_end }}
-                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                    </p>
+                                    <div class="row align-items-end">
+                                        <div class="col-md-2">
+                                            <p class="medium-blue-text mb-0">Triple</p>
+                                        </div>
+                                        <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Week Days <span class="text-part1 side-title-gold">{{ $item->triple }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div>
+                                        <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Week Ends <span class="text-part1 side-title-gold">{{ $item->triple_end }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div>
+                                    </div>
                                 @endif
                                 @if ($item->quadruple)
-                                    <p class="medium-blue-text mb-0">Quadruple &#160;&#160;&#160;&#160;
-                                        Week Days <span class="text-part1 side-title-gold">{{ $item->quadruple }}
-                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                        &#160;&#160;&#160;
-                                        Week Ends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }}
-                                            LE</span><span class="text-part2 dark-blue-text">/night</span>
-                                    </p>
+                                    <div class="row align-items-end">
+                                        <div class="col-md-2">
+                                            <p class="medium-blue-text mb-0">Quadruple</p>
+                                        </div>
+                                        <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Week Days <span class="text-part1 side-title-gold">{{ $item->quadruple }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div>
+                                        <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Week Ends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }} LE</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div>
+                                    </div>
                                 @endif
                                 @if ($item->price)
                                     <p class="medium-blue-text mb-0">Price&#160;&#160;&#160;&#160;<span
@@ -197,7 +231,7 @@
 
                                 </div>
                                 {{-- @endif --}}
-
+                                <button class="side-gold-btn my-3 animated-btn mt-5" data-toggle="modal" data-target="#bookRoom-{{$item->id}}">Book <span class="animated-arrow">&#8594;</span></button>
                             </div>
 
                         </div>
@@ -283,7 +317,7 @@
 
                             </div>
                             {{-- @endif --}}
-
+                            <button class="side-gold-btn my-3 animated-btn mt-5" data-toggle="modal" data-target="#bookRoom-{{$item->id}}">Book <span class="animated-arrow">&#8594;</span></button>
                         </div>
 
                         <div class="col-md-6">
@@ -293,6 +327,77 @@
                     </div>
         </div>
         @endif
+        <div class="modal fade" id="bookRoom-{{$item->id}}" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered" role="document">
+                <div class="modal-content form-modal">
+                    <div class="modal-body">
+                        <form action="{{ route('camp-rooms-book',['id'=>$item->id]) }}" method="POST" id="booking_form">
+                            @csrf
+                            <div class="row">
+                                <div class="col-md-12 text-right">
+                                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                    <span aria-hidden="true">X</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-10 offset-md-1">
+                                    <div class="input-group mr-2 mb-4">
+                                    <div class="select calendar-select w-100">
+                                        <input class="form-control nav-selection-bar date-input input from"
+                                        type="text" required placeholder="Check In - Out" name="from" id="from"
+                                        required />
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-10 offset-md-1">
+                                    <div class="input-group mr-2 mb-4">
+                                    <div class="select calendar-select w-100">
+                                        <input class="form-control nav-selection-bar date-input input to" type="text"
+                                        required placeholder="Check In - Out" name="to" required />
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                              <div class="row">
+                                <div class="col-md-10 offset-md-1">
+                                    <div class="number page-counter d-flex justify-content-between align-items-center mb-5">
+                                    <label><i class="fas fa-bed"></i> Guests</label>
+                                    <div>
+                                        <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <i class="fas fa-male guest-icon"></i>
+                                        <span class="mr-2 guest-type">Adult</span>
+                                        <div>
+                                            <span class="minus"><i class="fas fa-caret-left"></i></span>
+                                            <input type="text" value="0" name="adults_number" required/>
+                                            <span class="plus"><i class="fas fa-caret-right"></i></span>
+                                        </div>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                        <i class="fas fa-child guest-icon"></i>
+                                        <span class="mr-2 guest-type">Kid</span>
+                                        <div>
+                                            <span class="minus"><i class="fas fa-caret-left"></i></span>
+                                            <input type="text" value="0" name="children" required/>
+                                            <span class="plus"><i class="fas fa-caret-right"></i></span>
+                                        </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-10 offset-md-1">
+                                    <button type="submit" class="side-blue-btn2">BOOK</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
         @endforeach
 
 

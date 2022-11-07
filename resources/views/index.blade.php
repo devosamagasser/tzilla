@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('content')
-    <div id="carouselExampleControls" data-ride="carousel" class="carousel slide head-slider">
+    <div id="carouselExampleControls" data-ride="carousel" class="carousel slide head-slider" data-interval="2000">
         <div class="carousel-inner">
 
             <div class="carousel-item active">
@@ -40,7 +40,7 @@
             <span class="sr-only">Next</span>
         </a>
     </div>
-    <div class="section-space-yaxis-50">
+    <div class="section-space-top-100">
         <div class="container">
             <div class="row">
                 <div class="col-md-12 text-center">
@@ -69,7 +69,7 @@
     @if (count($data['home']) == 1  or count($data['home']) > 1)
         <div class="container-fluid mr-0 pr-0">
             <div class="section-space-top-100">
-                <div class="row justify-content-center align-items-center my-3 mr-0">
+                <div class="row justify-content-center align-items-center mr-0">
                     <div class="col-md-5 offset-md-1 mobile-spacing">
                         <p class="side-double-line-blue side-title-darkBlue">Tzila <span
                                 class="side-title-lightBlue">Bahariya</span></p>
@@ -90,7 +90,7 @@
         <div class="section-space-top-100">
             <div class="container-fluid ml-0 pl-0">
 
-                <div class="row align-items-center my-3 ml-0">
+                <div class="row align-items-center ml-0">
                     <div class="col-md-6 mobile-side mobile-spacing">
                         <p class="side-double-line-green side-title-darkBlue">Tzila <span
                                 class="side-title-green">Lodge</span>
@@ -118,7 +118,7 @@
     @if (count($data['home']) == 3 or count($data['home']) > 2)
         <div class="container-fluid mr-0 pr-0">
             <div class="section-space-top-100">
-                <div class="row justify-content-center align-items-center my-3 mr-0">
+                <div class="row justify-content-center align-items-center mr-0">
                     <div class="col-md-5 offset-md-1 mobile-spacing">
                         <p class="side-double-line-gold side-title-darkBlue">Tzila <span class="side-title-gold">Camp</span>
                         </p>
@@ -168,7 +168,7 @@
 
     <div class="section-space-yaxis-100">
         <div class="container">
-            <div class="row mt-4">
+            <div class="row">
                 <div class="col-md-12 text-center">
                     <p class="side-subtitle-darkBlue">Offers</p>
                 </div>
@@ -187,7 +187,7 @@
                 <div class="col-10 offset-1">
                     <div class="owl-carousel owl-theme offers-carousel">
                         @foreach ($data['offers'] as $offer)
-                            <div class="item">
+                            <div class="item" data-toggle="modal" data-target="#offerModal_{{$offer->id}}">
                                 <img src="{{ asset('storage/' . $offer->image) }}" class="owl-slide-img">
                                 <div class="offer-caption">
                                     <p class="offer-info dark-blue-text">{{ $offer->title }}</p>
@@ -198,13 +198,46 @@
                                     @else
                                     <p class="offer-info light-blue-text">{{ $offer->type }}</p>
                                     @endif
-                                    <a href="{{ route('offers-inner', $offer->id) }}" class="caption-link">Book Now
+                                    <a class="caption-link">View Offer
                                         &#x27F6;</a>
                                 </div>
                             </div>
+                           
                         @endforeach
                     </div>
                 </div>
+                @foreach ($data['offers'] as $offer)
+                    <div class="modal fade" id="offerModal_{{$offer->id}}" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered" role="document">
+                            <div class="modal-content modal-card">
+                                <div class="modal-body">
+                                    <div class="row">
+                                        <div class="col-12">
+                                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                            <span aria-hidden="true">X</span>
+                                        </button>
+                                        </div>
+                                    </div>
+                                    <div class="modal-content-info">
+                                        <p class="slide-title">{{ $offer->title }}</p>
+                                        <p class="mid-text">{{ $offer->body }}</p>
+                                        <p class="mid-text">  @if ($offer->week_day != null and $offer->week_end != null)
+                                            <p class="mb-0 mt-auto"><span class="font-weight-bold">Week Day-</span>
+                                                {{ $offer->week_day }}
+                                                L.E/
+                                                PP</p>
+                                            <p><span class="font-weight-bold">Week End-</span>
+                                                {{ $offer->week_end }}
+                                                L.E/ PP</p>
+                                        @else
+                                            <p class="mt-auto">{!! $offer->note !!}</p>
+                                        @endif</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                @endforeach
             </div>
         </div>
     </div>

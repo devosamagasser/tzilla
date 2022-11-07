@@ -34,6 +34,9 @@ Route::get('/activities-lodge',[App\Http\Controllers\ActivitiesBahareyaControlle
 Route::get('/lodge-rooms',[App\Http\Controllers\LodgeRoomsController::class,'index'])->name('lodge-rooms');
 Route::get('/bahareya-rooms',[App\Http\Controllers\BahareyaRoomsController::class,'index'])->name('bahareya-rooms');
 Route::get('/camp-rooms',[App\Http\Controllers\CampRoomsController::class,'index'])->name('camp-rooms');
+Route::post('/lodge-rooms/book/{id}',[App\Http\Controllers\LodgeRoomsController::class,'book'])->name('lodge-rooms-book');
+Route::post('/bahareya-rooms/book/{id}',[App\Http\Controllers\BahareyaRoomsController::class,'book'])->name('bahareya-rooms-book');
+Route::post('/camp-rooms/book/{id}',[App\Http\Controllers\CampRoomsController::class,'book'])->name('camp-rooms-book');
 Route::get('/send-request',[App\Http\Controllers\HomeController::class,'sendRequest'])->name('send.request');
 Route::post('/send',[App\Http\Controllers\HomeController::class,'send'])->name('send');
 Route::get('/contact-us',[App\Http\Controllers\HomeController::class,'contactUs'])->name('contact-us');

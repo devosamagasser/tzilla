@@ -47,7 +47,7 @@
                     </div>
                 </div> --}}
 
-                <div class="row desktop-side mb-4">
+                <div class="row desktop-side">
                     @foreach ($galleries as $gallery)
                         <div class="col-md-4 mb-4">
                             <img src="{{asset('storage/'.$gallery->image) }}" class="w-100 shadow-1-strong m-0 gallery-side5"

@@ -144,6 +144,9 @@
                             <li class="nav-item">
                                 <a class="nav-link" href="{{ route('gallery') }}">Gallery</a>
                             </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="{{ route('contact-us') }}">Contact Us</a>
+                            </li>
                         </ul>
                         <button class="mobile-nav-btn d-md-none d-block">Book Now</button>
 

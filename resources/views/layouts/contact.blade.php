@@ -3,8 +3,8 @@
     <div class="row align-items-center">
         <div class="col-md-6 text-center p-4">
             <p class="mid-title medium-dark-blue-text">Stay Connected</p>
-            <p class="mid-text medium-dark-blue-text mb-0">Integer ac interdum lacus. Nunc porta semper
-                lacus a varius. Pellentesque habitant morbi tristique</p>
+            <p class="mid-text medium-dark-blue-text mb-0">Join our adventure by getting notified with our latest
+                updates and events through our newsletter</p>
         </div>
 
         <div class="col-md-6">

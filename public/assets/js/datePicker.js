@@ -19,5 +19,5 @@ $(function() {
 
 $(document).ready(function() {
     $(".from ").val(moment().format("DD-MM-YYYY"));
-    $(".to ").val(moment().add(5, "day").format("DD-MM -YYYY"));
+    $(".to ").val(moment().add(5, "day").format("DD-MM-YYYY"));
 });
