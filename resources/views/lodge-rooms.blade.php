@@ -6,12 +6,12 @@
 
             <div class="carousel-item">
 
-                @foreach ($data['subTitle'] as $key => $item)
+                @foreach ($data['images'] as $key => $item)
                     <div class="carousel-item {{ $key == 0 ? 'active' : '' }}">
 
                         <a href="tzila-camp.html">
                             <div class="overlay-gradient">
-                                <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . $item->images) }}"
+                                <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . $item) }}"
                                     alt="Slide">
                             </div>
                         </a>
