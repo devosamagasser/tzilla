@@ -3,38 +3,28 @@
 @section('content')
     <div id="carouselExampleControls" class="carousel slide head-slider2">
         <div class="carousel-inner">
-            
-
-<<<<<<< HEAD
-            {{-- <div class="carousel-item">
-=======
-            @foreach ($data['subTitle'] as $key => $item)
-            <div class="carousel-item {{$key == 0 ? "active" : ""}}">
->>>>>>> 1b74b12b52288e1643eec0638450ad05b72a54fa
-                <a href="tzila-camp.html">
-                    <div class="overlay-gradient">
-                        <img class="d-block w-100 sliderImg" src="{{asset('storage/'.$item->images)}}" alt="Slide">
-                    </div>
-                </a>
-            </div>
-<<<<<<< HEAD
 
             <div class="carousel-item">
-                <a href="tzila-lodge.html">
-                    <img class="d-block w-100 sliderImg" src="assets/images/lodge-head.jpg" alt="Slide">
-                </a>
-            </div> --}}
-=======
-            @endforeach
-           
->>>>>>> 1b74b12b52288e1643eec0638450ad05b72a54fa
 
-            <div class="slider-text">
-                <p class="slide-title">{!! $data['subTitle']->lodge_room_title ?? '' !!}</p>
-                <p class="slide-subtitle side-title-green">{!! $data['subTitle']->lodge_room ?? '' !!}</p>
+                @foreach ($data['subTitle'] as $key => $item)
+                    <div class="carousel-item {{ $key == 0 ? 'active' : '' }}">
+
+                        <a href="tzila-camp.html">
+                            <div class="overlay-gradient">
+                                <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . $item->images) }}"
+                                    alt="Slide">
+                            </div>
+                        </a>
+                    </div>
+                @endforeach
+
+
+                <div class="slider-text">
+                    <p class="slide-title">{!! $data['subTitle']->lodge_room_title ?? '' !!}</p>
+                    <p class="slide-subtitle side-title-green">{!! $data['subTitle']->lodge_room ?? '' !!}</p>
+                </div>
             </div>
-        </div>
-        {{-- <a class="carousel-control-prev gold-arrow" href="#carouselExampleControls" role="button" data-slide="prev">
+            {{-- <a class="carousel-control-prev gold-arrow" href="#carouselExampleControls" role="button" data-slide="prev">
             <span class="slider-arrow" aria-hidden="true">&#x27F5;</span>
             <span class="sr-only">Previous</span>
         </a>
@@ -42,7 +32,7 @@
             <span class="slider-arrow" aria-hidden="true">&#x27F6;</span>
             <span class="sr-only">Next</span>
         </a> --}}
-    </div>
+        </div>
     </div>
     <main>
         <div class="container">
@@ -80,7 +70,9 @@
                                 @endforeach
 
                             </div>
-                            <button class="side-green-btn my-3 animated-btn mt-5" data-toggle="modal" data-target="#bookRoom-{{$item->id}}">Book <span class="animated-arrow">&#8594;</span></button>
+                            <button class="side-green-btn my-3 animated-btn mt-5" data-toggle="modal"
+                                data-target="#bookRoom-{{ $item->id }}">Book <span
+                                    class="animated-arrow">&#8594;</span></button>
                         </div>
                         <div class="col-md-6">
                             <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
@@ -111,7 +103,9 @@
                                 @endforeach
 
                             </div>
-                            <button class="side-green-btn my-3 animated-btn mt-5" data-toggle="modal" data-target="#bookRoom-{{$item->id}}">Book <span class="animated-arrow">&#8594;</span></button>
+                            <button class="side-green-btn my-3 animated-btn mt-5" data-toggle="modal"
+                                data-target="#bookRoom-{{ $item->id }}">Book <span
+                                    class="animated-arrow">&#8594;</span></button>
                         </div>
 
                     </div>
@@ -149,7 +143,8 @@
                     @endforeach
 
                 </div>
-                <button class="side-green-btn my-3 animated-btn mt-5">Book <span class="animated-arrow">&#8594;</span></button>
+                <button class="side-green-btn my-3 animated-btn mt-5">Book <span
+                        class="animated-arrow">&#8594;</span></button>
             </div>
 
             <div class="col-md-6">
@@ -159,64 +154,68 @@
         </div>
         </div>
         @endif
-        <div class="modal fade" id="bookRoom-{{$item->id}}" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+        <div class="modal fade" id="bookRoom-{{ $item->id }}" tabindex="-1" role="dialog"
+            aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
             <div class="modal-dialog modal-dialog-centered" role="document">
                 <div class="modal-content form-modal">
                     <div class="modal-body">
-                        <form action="{{ route('lodge-rooms-book',['id'=>$item->id]) }}" method="POST" id="booking_form">
+                        <form action="{{ route('lodge-rooms-book', ['id' => $item->id]) }}" method="POST"
+                            id="booking_form">
                             @csrf
                             <div class="row">
                                 <div class="col-md-12 text-right">
                                     <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                                    <span aria-hidden="true">X</span>
+                                        <span aria-hidden="true">X</span>
                                     </button>
                                 </div>
                             </div>
                             <div class="row">
                                 <div class="col-md-10 offset-md-1">
                                     <div class="input-group mr-2 mb-4">
-                                    <div class="select calendar-select w-100">
-                                        <input class="form-control nav-selection-bar date-input input from"
-                                        type="text" required placeholder="Check In - Out" name="from" id="from"
-                                        required />
-                                    </div>
+                                        <div class="select calendar-select w-100">
+                                            <input class="form-control nav-selection-bar date-input input from"
+                                                type="text" required placeholder="Check In - Out" name="from"
+                                                id="from" required />
+                                        </div>
                                     </div>
                                 </div>
                             </div>
                             <div class="row">
                                 <div class="col-md-10 offset-md-1">
                                     <div class="input-group mr-2 mb-4">
-                                    <div class="select calendar-select w-100">
-                                        <input class="form-control nav-selection-bar date-input input to" type="text"
-                                        required placeholder="Check In - Out" name="to" required />
-                                    </div>
+                                        <div class="select calendar-select w-100">
+                                            <input class="form-control nav-selection-bar date-input input to"
+                                                type="text" required placeholder="Check In - Out" name="to"
+                                                required />
+                                        </div>
                                     </div>
                                 </div>
                             </div>
-                              <div class="row">
+                            <div class="row">
                                 <div class="col-md-10 offset-md-1">
-                                    <div class="number page-counter d-flex justify-content-between align-items-center mb-5">
-                                    <label><i class="fas fa-bed"></i> Guests</label>
-                                    <div>
-                                        <div class="d-flex justify-content-between align-items-center mb-2">
-                                        <i class="fas fa-male guest-icon"></i>
-                                        <span class="mr-2 guest-type">Adult</span>
+                                    <div
+                                        class="number page-counter d-flex justify-content-between align-items-center mb-5">
+                                        <label><i class="fas fa-bed"></i> Guests</label>
                                         <div>
-                                            <span class="minus"><i class="fas fa-caret-left"></i></span>
-                                            <input type="text" value="0" name="adults_number" required/>
-                                            <span class="plus"><i class="fas fa-caret-right"></i></span>
+                                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                                <i class="fas fa-male guest-icon"></i>
+                                                <span class="mr-2 guest-type">Adult</span>
+                                                <div>
+                                                    <span class="minus"><i class="fas fa-caret-left"></i></span>
+                                                    <input type="text" value="0" name="adults_number" required />
+                                                    <span class="plus"><i class="fas fa-caret-right"></i></span>
+                                                </div>
+                                            </div>
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <i class="fas fa-child guest-icon"></i>
+                                                <span class="mr-2 guest-type">Kid</span>
+                                                <div>
+                                                    <span class="minus"><i class="fas fa-caret-left"></i></span>
+                                                    <input type="text" value="0" name="children" required />
+                                                    <span class="plus"><i class="fas fa-caret-right"></i></span>
+                                                </div>
+                                            </div>
                                         </div>
-                                        </div>
-                                        <div class="d-flex justify-content-between align-items-center">
-                                        <i class="fas fa-child guest-icon"></i>
-                                        <span class="mr-2 guest-type">Kid</span>
-                                        <div>
-                                            <span class="minus"><i class="fas fa-caret-left"></i></span>
-                                            <input type="text" value="0" name="children" required/>
-                                            <span class="plus"><i class="fas fa-caret-right"></i></span>
-                                        </div>
-                                        </div>
-                                    </div>
                                     </div>
                                 </div>
                             </div>
