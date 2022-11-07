@@ -4,11 +4,11 @@
     <div id="carouselExampleControls" class="carousel slide head-slider2">
         <div class="carousel-inner">
 
-            @foreach ($data['images'] as $key => $item)
+            @foreach ($data['images'] as $key => $image)
                 <div class="carousel-item {{ $key == 0 ? 'active' : '' }}">
                     <a href="{{ route('tzila-bahareya') }}">
                         <div class="overlay-gradient">
-                            <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . $item) }}" alt="Slide">
+                            <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}" alt="Slide">
                         </div>
 
                     </a>
