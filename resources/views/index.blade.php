@@ -8,7 +8,7 @@
                 <div class="carousel-item active">
                     <a href="{{ route('tzila-bahareya') }}">
                         <div class="overlay-gradient">
-                            <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . $item->image) }}" alt="Slide">
+                            <img class="d-block w-100 sliderImg" src="{{ asset('storage/' . $item->images) }}" alt="Slide">
                         </div>
 
                     </a>
