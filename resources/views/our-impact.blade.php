@@ -5,7 +5,11 @@
     <div class="carousel-inner">
       <div class="carousel-item active">
         <div class="overlay-gradient">
-          <img class="d-block w-100 sliderImg" src="{{asset('assets/images/impact-head.jpg')}}" alt="Slide">
+            @if ($data['banner'])
+            <img class="d-block w-100 sliderImg" src="{{ asset('storage/'.$data['ourImpact']->banner) }}" alt="Slide">
+            @else
+            <img class="d-block w-100 sliderImg" src="{{asset('assets/images/impact-head.jpg')}}" alt="Slide">
+            @endif
         </div>
         <div class="slider-text">
           <p class="slide-title">Embracing</p>
