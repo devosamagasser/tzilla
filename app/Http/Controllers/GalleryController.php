@@ -14,6 +14,6 @@ class GalleryController extends Controller
         $data['galleries'] = Gallery::get();
         $data['subTitle'] = PageSubTitle::first();
 
-        return view('gallery', compact('galleries'));
+        return view('gallery', compact('data'));
     }
 }
