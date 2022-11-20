@@ -59,7 +59,7 @@
 
                 <div class="mobile-side">
                     <div class="row mb-4">
-                        @foreach ($galleries as $key => $gallery)
+                        @foreach ($data['galleries'] as $key => $gallery)
                             <div class="col-6">
                                 <img src="{{asset('storage/'.$gallery->image) }}" class="w-100 shadow-1-strong mb-4 gallery-side2"
                                     alt="Waves at Sea" />
