@@ -5,7 +5,7 @@
         <div class="carousel-inner">
             <div class="carousel-item active">
                 <div class="overlay-gradient">
-                    <img class="d-block w-100 sliderImg" src="{{asset('assets/images/gallery-head.jpg')}}" alt="Slide">
+                    <img class="d-block w-100 sliderImg" src="{{asset('storage/'.$data['subTitle']->gallery_banner)}}" alt="Slide">
                 </div>
                 <div class="middle-slider-text">
                     <p class="slide-title text-center mb-0">Gallery</p>
@@ -48,7 +48,7 @@
                 </div> --}}
 
                 <div class="row desktop-side">
-                    @foreach ($galleries as $gallery)
+                    @foreach ($data['galleries'] as $gallery)
                         <div class="col-md-4 mb-4">
                             <img src="{{asset('storage/'.$gallery->image) }}" class="w-100 shadow-1-strong m-0 gallery-side5"
                                 alt="Boat on Calm Water" />
