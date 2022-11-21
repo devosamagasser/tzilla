@@ -61,7 +61,7 @@
                             <div id="roomSlider1" class="carousel slide room-slider" data-ride="carousel">
                                 <div class="carousel-inner">
                                     @php
-                                                $data['BahareyaRoom_images'] = explode(",", $item->image);
+                                        $data['BahareyaRoom_images'] = explode(',', $item->image);
                                     @endphp
                                     @foreach ($data['BahareyaRoom_images'] as $item)
                                         <div class="carousel-item active">
@@ -156,8 +156,8 @@
                 <div id="roomSlider2" class="carousel slide room-slider" data-ride="carousel">
                     <div class="carousel-inner">
                         @php
-                        $data['BahareyaRoom_images'] = explode(",", $item->image);
-            @endphp
+                            $data['BahareyaRoom_images'] = explode(',', $item->image);
+                        @endphp
                         @foreach ($data['BahareyaRoom_images'] as $item)
                             <div class="carousel-item active">
                                 <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $item)) }}"

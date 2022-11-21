@@ -32,6 +32,7 @@ class BahareyaRoomsController extends Controller
         $data['subTitle'] = PageSubTitle::first();
         $data['images'] = explode(",", $data['subTitle']->bahariya_room_banners);
 
+        dd($data);
        // dd($data);
         return view('bahareya-rooms', compact('data'));
     }
