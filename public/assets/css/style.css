@@ -845,6 +845,24 @@ a, a:hover{
 	object-fit: cover;
 	object-position: center;
 }
+.room-slider .carousel-control-next, .room-slider .carousel-control-prev{
+	background-color: #FFFFFF;
+	color: #14284D;
+	border: none;
+	font-size: 1.5rem;
+	opacity: 1;
+	top: 50%;
+	transform: translate(0%, -50%);
+	margin: 0 0.5rem;
+	line-height: 0;
+	width: 3rem;
+	height: 3rem;
+	border-radius: 50px;
+}
+.room-slider .carousel-control-next:hover, .room-slider .carousel-control-prev:hover{
+	background-color: #14284D;
+	color: #FFFFFF;
+}
 .gallery-side1{
 	height: 21.7rem;
 	width: 100%;
