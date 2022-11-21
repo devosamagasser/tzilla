@@ -82,7 +82,7 @@
                                     <span class="sr-only">Next</span>
                                 </button>
                             </div>
-                            <!-- <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"> -->
+
                         </div>
                         <div class="col-md-6 desktop-side">
                             <p class="side-double-line-blue side-title-darkBlue"><span
