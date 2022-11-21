@@ -21,7 +21,7 @@
             </div>
         </div>
     </div>
-    
+
     <main>
         <div class="container">
 
@@ -60,21 +60,21 @@
                         <div class="col-md-6">
                             <div id="roomSlider1" class="carousel slide room-slider" data-ride="carousel">
                                 <div class="carousel-inner">
-                                    <div class="carousel-item active">
-                                        <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
-                                    </div>
+                                    @foreach ($data['BahareyaRoom_images'] as $item)
+                                        <div class="carousel-item active">
+                                            <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $item)) }}"
+                                                class="side-img w-100" />
+                                        </div>
+                                    @endforeach
+
                                 </div>
-                                <button class="carousel-control-prev" type="button" data-target="#roomSlider1" data-slide="prev">
+                                <button class="carousel-control-prev" type="button" data-target="#roomSlider1"
+                                    data-slide="prev">
                                     <span class="slider-arrow" aria-hidden="true">⟵</span>
                                     <span class="sr-only">Previous</span>
                                 </button>
-                                <button class="carousel-control-next" type="button" data-target="#roomSlider1" data-slide="next">
+                                <button class="carousel-control-next" type="button" data-target="#roomSlider1"
+                                    data-slide="next">
                                     <span class="slider-arrow" aria-hidden="true">⟶</span>
                                     <span class="sr-only">Next</span>
                                 </button>
@@ -152,15 +152,12 @@
                 <!-- <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"> -->
                 <div id="roomSlider2" class="carousel slide room-slider" data-ride="carousel">
                     <div class="carousel-inner">
-                        <div class="carousel-item active">
-                            <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
-                        </div>
-                        <div class="carousel-item">
-                            <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
-                        </div>
-                        <div class="carousel-item">
-                            <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
-                        </div>
+                        @foreach ($data['BahareyaRoom_images'] as $item)
+                            <div class="carousel-item active">
+                                <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $item)) }}"
+                                    class="side-img w-100" />
+                            </div>
+                        @endforeach
                     </div>
                     <button class="carousel-control-prev" type="button" data-target="#roomSlider2" data-slide="prev">
                         <span class="slider-arrow" aria-hidden="true">⟵</span>
@@ -173,7 +170,6 @@
                 </div>
             </div>
 
-        </div>
         </div>
         @endif
         <div class="modal fade" id="bookRoom-{{ $item->id }}" tabindex="-1" role="dialog"
