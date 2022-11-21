@@ -60,6 +60,7 @@
                         <div class="col-md-6">
                             <div id="roomSlider1" class="carousel slide room-slider" data-ride="carousel">
                                 <div class="carousel-inner">
+                                    @dd($item->image)
                                     @php
                                         $data['BahareyaRoom_images'] = explode(',', $item->image);
                                     @endphp
