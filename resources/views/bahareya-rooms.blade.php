@@ -64,10 +64,10 @@
                                     @php
                                         $data['BahareyaRoom_images'] = explode(',', $item->image);
                                     @endphp
-                                      @dd($data['BahareyaRoom_images'])
-                                    @foreach ($data['BahareyaRoom_images'] as $item)
+                                    @foreach ($data['BahareyaRoom_images'] as $image)
+                                 
                                         <div class="carousel-item active">
-                                            <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $item)) }}"
+                                            <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
                                                 class="side-img w-100" />
                                         </div>
                                     @endforeach
@@ -160,9 +160,9 @@
                         @php
                             $data['BahareyaRoom_images'] = explode(',', $item->image);
                         @endphp
-                        @foreach ($data['BahareyaRoom_images'] as $item)
+                        @foreach ($data['BahareyaRoom_images'] as $image)
                             <div class="carousel-item active">
-                                <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $item)) }}"
+                                <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
                                     class="side-img w-100" />
                             </div>
                         @endforeach
