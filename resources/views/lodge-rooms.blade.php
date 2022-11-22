@@ -11,14 +11,14 @@
                 </div>
             </div>
         </div>
-        <a class="carousel-control-prev gold-arrow" href="#carouselExampleControls" role="button" data-slide="prev">
+        {{-- <a class="carousel-control-prev gold-arrow" href="#carouselExampleControls" role="button" data-slide="prev">
             <span class="slider-arrow" aria-hidden="true">&#x27F5;</span>
             <span class="sr-only">Previous</span>
         </a>
         <a class="carousel-control-next gold-arrow" href="#carouselExampleControls" role="button" data-slide="next">
             <span class="slider-arrow" aria-hidden="true">&#x27F6;</span>
             <span class="sr-only">Next</span>
-        </a>
+        </a> --}}
     </div>
     <main>
         <div class="container">
