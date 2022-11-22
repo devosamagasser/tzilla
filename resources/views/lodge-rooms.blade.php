@@ -6,8 +6,8 @@
             <div class="carousel-item active">
                 <div class="overlay-gradient">
                     <img class="d-block w-100 sliderImg"
-                    src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $data['images'][0])) }}"
-                    alt="Slide">
+                        src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $data['images'][0])) }}"
+                        alt="Slide">
                 </div>
             </div>
         </div>
@@ -159,7 +159,15 @@
             </div>
 
             <div class="col-md-6">
-                <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100">
+                @php
+                    $data['LodgeRoom_images'] = explode(',', $item->image);
+                @endphp
+                @foreach ($data['LodgeRoom_images'] as $key => $image)
+                    <div class="carousel-item {{ $key == 0 ? ' active' : '' }}">
+                        <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
+                            class="side-img w-100" />
+                    </div>
+                @endforeach
             </div>
 
         </div>
