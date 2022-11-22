@@ -63,6 +63,7 @@
                                     @php
                                         $data['BahareyaRoom_images'] = explode(',', $item->image);
                                     @endphp
+                                    @dd($data['BahareyaRoom_images'])
                                     @foreach ($data['BahareyaRoom_images'] as $key => $image)
                                         <div class="carousel-item{{$key == 0 ? 'active' :""}}">
                                             <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
