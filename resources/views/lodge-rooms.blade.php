@@ -3,23 +3,13 @@
 @section('content')
     <div id="carouselExampleControls" class="carousel slide head-slider2">
         <div class="carousel-inner">
-            @if ($data['TzilaBahareya']->banner)
-                @foreach ($data['images'] as $key => $image)
-                    <div class="carousel-item {{ $key == 0 ? 'active' : '' }}">
-                        <a href="{{ route('tzila-bahareya') }}">
-                            <div class="overlay-gradient">
-                                <img class="d-block w-100 sliderImg"
-                                    src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
-                                    alt="Slide">
-                            </div>
-
-                        </a>
-                    </div>
-                @endforeach
-            @else
-                <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/slide-head2.jpg') }}" alt="Slide" />
-            @endif
-
+            <div class="carousel-item active">
+                <div class="overlay-gradient">
+                    <img class="d-block w-100 sliderImg"
+                    src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $data['images'][0])) }}"
+                    alt="Slide">
+                </div>
+            </div>
         </div>
         <a class="carousel-control-prev gold-arrow" href="#carouselExampleControls" role="button" data-slide="prev">
             <span class="slider-arrow" aria-hidden="true">&#x27F5;</span>

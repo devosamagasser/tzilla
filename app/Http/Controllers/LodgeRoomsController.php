@@ -15,7 +15,7 @@ class LodgeRoomsController extends Controller
     {
         $data['LodgeRoom'] = LodgeRoom::get();
         $data['subTitle'] = PageSubTitle::first();
-        $data['images'] = explode(",", $data['subTitle']->bahariya_room_banners);
+        $data['images'] = explode(",", $data['subTitle']->lodge_room_banners);
 
        // dd($data);
         return view('lodge-rooms', compact('data'));
