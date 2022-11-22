@@ -60,6 +60,7 @@
                         <div class="col-md-6">
                             <div id="roomSlider1" class="carousel slide room-slider" data-ride="carousel">
                                 <div class="carousel-inner">
+<<<<<<< HEAD
                                     <div class="carousel-item active">
                                         <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
                                     </div>
@@ -79,6 +80,19 @@
                                         <img src="{{ asset('assets/images/long-arrow-up.svg') }}"/>
                                         <span class="sr-only">Next</span>
                                     </button>
+=======
+                                    @php
+                                        $data['BahareyaRoom_images'] = explode(',', $item->image);
+                                    @endphp
+                                    @dd($data['BahareyaRoom_images'])
+                                    @foreach ($data['BahareyaRoom_images'] as $key => $image)
+                                        <div class="carousel-item{{$key == 0 ? 'active' :""}}">
+                                            <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
+                                                class="side-img w-100" />
+                                        </div>
+                                    @endforeach
+
+>>>>>>> ec9fd7b0d0c5d97c6d9c93ed02fe5f7e346caa1c
                                 </div>
                             </div>
                             <!-- <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"> -->
@@ -154,6 +168,7 @@
                 <!-- <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"> -->
                 <div id="roomSlider2" class="carousel slide room-slider" data-ride="carousel">
                     <div class="carousel-inner">
+<<<<<<< HEAD
                         <div class="carousel-item active">
                             <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
                         </div>
@@ -173,6 +188,17 @@
                             <img src="{{ asset('assets/images/long-arrow-up.svg') }}"/>
                             <span class="sr-only">Next</span>
                         </button>
+=======
+                        @php
+                        $data['BahareyaRoom_images'] = explode(',', $item->image);
+                    @endphp
+                    @foreach ($data['BahareyaRoom_images'] as $key => $image)
+                        <div class="carousel-item{{$key == 0 ? 'active' :""}}">
+                            <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
+                                class="side-img w-100" />
+                        </div>
+                    @endforeach
+>>>>>>> ec9fd7b0d0c5d97c6d9c93ed02fe5f7e346caa1c
                     </div>
                 </div>
             </div>
