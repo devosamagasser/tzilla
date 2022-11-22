@@ -156,14 +156,16 @@
                                             <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
                                         </div>
                                     </div>
-                                    <button class="carousel-control-prev" type="button" data-target="#roomSlider1" data-slide="prev">
-                                        <span class="slider-arrow" aria-hidden="true">⟵</span>
-                                        <span class="sr-only">Previous</span>
-                                    </button>
-                                    <button class="carousel-control-next" type="button" data-target="#roomSlider1" data-slide="next">
-                                        <span class="slider-arrow" aria-hidden="true">⟶</span>
-                                        <span class="sr-only">Next</span>
-                                    </button>
+                                    <div class="arrow-row">
+                                        <button class="carousel-control-prev" type="button" data-target="#roomSlider1" data-slide="prev">
+                                            <img src="{{ asset('assets/images/long-arrow-left.svg') }}" />
+                                            <span class="sr-only">Previous</span>
+                                        </button>
+                                        <button class="carousel-control-next" type="button" data-target="#roomSlider1" data-slide="next">
+                                            <img src="{{ asset('assets/images/long-arrow-up.svg') }}"/>
+                                            <span class="sr-only">Next</span>
+                                        </button>
+                                    </div>
                                 </div>
                             </div>
 
@@ -356,14 +358,16 @@
                                         <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
                                     </div>
                                 </div>
-                                <button class="carousel-control-prev" type="button" data-target="#roomSlider2" data-slide="prev">
-                                    <span class="slider-arrow" aria-hidden="true">⟵</span>
-                                    <span class="sr-only">Previous</span>
-                                </button>
-                                <button class="carousel-control-next" type="button" data-target="#roomSlider2" data-slide="next">
-                                    <span class="slider-arrow" aria-hidden="true">⟶</span>
-                                    <span class="sr-only">Next</span>
-                                </button>
+                                <div class="arrow-row">
+                                    <button class="carousel-control-prev" type="button" data-target="#roomSlider2" data-slide="prev">
+                                        <img src="{{ asset('assets/images/long-arrow-left.svg') }}" />
+                                        <span class="sr-only">Previous</span>
+                                    </button>
+                                    <button class="carousel-control-next" type="button" data-target="#roomSlider2" data-slide="next">
+                                        <img src="{{ asset('assets/images/long-arrow-up.svg') }}"/>
+                                        <span class="sr-only">Next</span>
+                                    </button>
+                                </div>
                             </div>
                         </div>
 
