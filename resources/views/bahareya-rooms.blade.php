@@ -158,28 +158,30 @@
                 <div id="roomSlider2" class="carousel slide room-slider" data-ride="carousel">
                     <div class="carousel-inner">
                         @php
-                        $data['BahareyaRoom_images'] = explode(',', $item->image);
-                    @endphp
-                    @foreach ($data['BahareyaRoom_images'] as $key => $image)
-                        <div class="carousel-item {{ $key == 0 ? ' active' : '' }}">
-                            <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
-                                class="side-img w-100" />
-                        </div>
-                    @endforeach
-                </div>
-                <div class="arrow-row">
-                    <button class="carousel-control-prev" type="button" data-target="#roomSlider2" data-slide="prev">
-                        <img src="{{ asset('assets/images/long-arrow-left.svg') }}" />
-                        <span class="sr-only">Previous</span>
-                    </button>
-                    <button class="carousel-control-next" type="button" data-target="#roomSlider2" data-slide="next">
-                        <img src="{{ asset('assets/images/long-arrow-up.svg') }}" />
-                        <span class="sr-only">Next</span>
-                    </button>
-                   
+                            $data['BahareyaRoom_images'] = explode(',', $item->image);
+                        @endphp
+                        @foreach ($data['BahareyaRoom_images'] as $key => $image)
+                            <div class="carousel-item {{ $key == 0 ? ' active' : '' }}">
+                                <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
+                                    class="side-img w-100" />
+                            </div>
+                        @endforeach
+                    </div>
+                    <div class="arrow-row">
+                        <button class="carousel-control-prev" type="button" data-target="#roomSlider2"
+                            data-slide="prev">
+                            <img src="{{ asset('assets/images/long-arrow-left.svg') }}" />
+                            <span class="sr-only">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-target="#roomSlider2"
+                            data-slide="next">
+                            <img src="{{ asset('assets/images/long-arrow-up.svg') }}" />
+                            <span class="sr-only">Next</span>
+                        </button>
+
+                    </div>
                 </div>
             </div>
-        </div>
 
         </div>
         </div>

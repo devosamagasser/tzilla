@@ -146,15 +146,15 @@
                                 <!-- <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"> -->
                                 <div id="roomSlider1" class="carousel slide room-slider" data-ride="carousel">
                                     <div class="carousel-inner">
-                                        <div class="carousel-item active">
-                                            <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
+                                        @php
+                                        $data['CampRoom_images'] = explode(',', $item->image);
+                                    @endphp
+                                    @foreach ($data['CampRoom_images'] as $key => $image)
+                                        <div class="carousel-item {{ $key == 0 ? ' active' : '' }}">
+                                            <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
+                                                class="side-img w-100" />
                                         </div>
-                                        <div class="carousel-item">
-                                            <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
-                                        </div>
-                                        <div class="carousel-item">
-                                            <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
-                                        </div>
+                                    @endforeach
                                     </div>
                                     <div class="arrow-row">
                                         <button class="carousel-control-prev" type="button" data-target="#roomSlider1" data-slide="prev">
@@ -348,15 +348,15 @@
                             <!-- <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"> -->
                             <div id="roomSlider2" class="carousel slide room-slider" data-ride="carousel">
                                 <div class="carousel-inner">
-                                    <div class="carousel-item active">
-                                        <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
+                                    @php
+                                    $data['CampRoom_images'] = explode(',', $item->image);
+                                @endphp
+                                @foreach ($data['CampRoom_images'] as $key => $image)
+                                    <div class="carousel-item {{ $key == 0 ? ' active' : '' }}">
+                                        <img src="{{ asset('storage/' . str_ireplace(['[', '"', ';', ']'], '', $image)) }}"
+                                            class="side-img w-100" />
                                     </div>
-                                    <div class="carousel-item">
-                                        <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
-                                    </div>
-                                    <div class="carousel-item">
-                                        <img src="{{ asset('storage/' . $item->image) }}" class="side-img w-100"/>
-                                    </div>
+                                @endforeach
                                 </div>
                                 <div class="arrow-row">
                                     <button class="carousel-control-prev" type="button" data-target="#roomSlider2" data-slide="prev">
