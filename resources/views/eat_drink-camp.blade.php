@@ -6,7 +6,7 @@
   <div class="carousel-inner">
     <div class="carousel-item active">
       <div class="overlay-gradient">
-        <img class="d-block w-100 sliderImg" src="{{asset('assets/images/camp-room-head.jpg')}}" alt="Slide">
+        <img class="d-block w-100 sliderImg" src="{{ asset('storage/' .$data['data']->banner)}}" alt="Slide">
       </div>
       <div class="slider-text">
         <p class="slide-title">{!!$data['subTitle']->camp_eat_title ?? "" !!}</p>

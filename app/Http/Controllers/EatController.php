@@ -23,6 +23,7 @@ class EatController extends Controller
     public function camp()
     {
         $data['data'] = Eat::where('type', 'camp')->first();
+        // dd($data['data']->banner);
         if(!$data['data']) abort(404);
 
         $data['images'] = explode(",", $data['data']->images);

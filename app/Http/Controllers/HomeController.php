@@ -39,7 +39,7 @@ class HomeController extends Controller
     {
         Contact::create($request->all());
         // dd($request->all());
-        return back()->with('success', 'Thank you for contacting me!');
+        return back()->with('success', 'Welcome to the family!');
     }
 
     public function booking(BookRequest $request)
@@ -118,7 +118,8 @@ class HomeController extends Controller
 
         return back()->with('success', 'Thank you for contacting me!');
     }
-        public function send(Request $request)
+    
+    public function send(Request $request)
     {
         RequestData::create([
             'first_name' => $request->first_name,
@@ -128,6 +129,6 @@ class HomeController extends Controller
             'inquiry' => $request->inquiry,
         ]);
 
-        return back()->with('success', 'Thank you for contacting me!');
+        return back()->with('success', 'Thank you for your email!');
     }
 }

@@ -5,7 +5,7 @@
         <div class="carousel-inner">
             <div class="carousel-item active">
                 <div class="overlay-gradient">
-                    <img class="d-block w-100 sliderImg" src="{{ asset('assets/images/bahareya-room-head.jpg') }}"
+                    <img class="d-block w-100 sliderImg" src="{{ asset('storage/' .$data['data']->banner)}}"
                         alt="Slide">
                 </div>
                 <div class="slider-text">

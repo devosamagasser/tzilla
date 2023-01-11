@@ -24,7 +24,7 @@
 
     <main>
         <div class="container">
-
+            
             @foreach ($data['BahareyaRoom'] as $key => $item)
                 @if ($key % 2 == 0)
                     @if (count($data['BahareyaRoom']) == $key + 1)
