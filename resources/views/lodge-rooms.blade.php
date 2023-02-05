@@ -37,10 +37,10 @@
                             <p class="medium-blue-text">
                                 {{ $item->body }}
                             </p>
-                            <p class="medium-blue-text mb-0">WeeK Day&#160;&#160;&#160;&#160;<span
+                            <p class="medium-blue-text mb-0">Weekday&#160;&#160;&#160;&#160;<span
                                     class="text-part1 side-title-green"> {{ $item->weeK_day }} LE</span><span
                                     class="text-part2 dark-blue-text">/night</span></p>
-                            <p class="medium-blue-text mb-0">Week End&#160;&#160;&#160;&#160;<span
+                            <p class="medium-blue-text mb-0">Weekend&#160;&#160;&#160;&#160;<span
                                     class="text-part1 side-title-green"> {{ $item->week_end }} LE</span><span
                                     class="text-part2 dark-blue-text">/night</span></p>
                             <div class="d-flex justify-content-between w-50 my-3">
@@ -94,10 +94,10 @@
                             <p class="medium-blue-text">
                                 {{ $item->body }}
                             </p>
-                            <p class="medium-blue-text mb-0">WeeK Day&#160;&#160;&#160;&#160;<span
+                            <p class="medium-blue-text mb-0">Weekday&#160;&#160;&#160;&#160;<span
                                     class="text-part1 side-title-green"> {{ $item->weeK_day }} LE</span><span
                                     class="text-part2 dark-blue-text">/night</span></p>
-                            <p class="medium-blue-text mb-0">Week End&#160;&#160;&#160;&#160;<span
+                            <p class="medium-blue-text mb-0">Weekend&#160;&#160;&#160;&#160;<span
                                     class="text-part1 side-title-green"> {{ $item->week_end }} LE</span><span
                                     class="text-part2 dark-blue-text">/night</span></p>
                             <div class="d-flex justify-content-between w-50 my-3">
@@ -135,10 +135,10 @@
                         class="side-title-green">{{ $item->title }}</span>
                 </p>
                 <p class="medium-blue-text">{{ $item->body }}.</p>
-                <p class="medium-blue-text mb-0">WeeK Day&#160;&#160;&#160;&#160;<span
+                <p class="medium-blue-text mb-0">Weekday&#160;&#160;&#160;&#160;<span
                         class="text-part1 side-title-green">{{ $item->weeK_day }} LE</span><span
                         class="text-part2 dark-blue-text">/night</span></p>
-                <p class="medium-blue-text mb-0">Week End&#160;&#160;&#160;&#160;<span
+                <p class="medium-blue-text mb-0">Weekend&#160;&#160;&#160;&#160;<span
                         class="text-part1 side-title-green">{{ $item->week_end }} LE</span><span
                         class="text-part2 dark-blue-text">/night</span></p>
                 <div class="d-flex justify-content-between w-50 my-3">
@@ -154,8 +154,9 @@
                     @endforeach
 
                 </div>
-                <button class="side-green-btn my-3 animated-btn mt-5">Book <span
-                        class="animated-arrow">&#8594;</span></button>
+                <button class="side-green-btn my-3 animated-btn mt-5" data-toggle="modal"
+                                data-target="#bookRoom-{{ $item->id }}">Book <span
+                                    class="animated-arrow">&#8594;</span></button>
             </div>
 
             <div class="col-md-6">
@@ -257,7 +258,10 @@
                             </div>
                             <div class="row">
                                 <div class="col-md-10 offset-md-1">
-                                    <button type="submit" class="side-blue-btn2">BOOK</button>
+                                    {{-- <button type="submit" class="side-blue-btn2">BOOK</button> --}}
+                                    <button class="side-green-btn my-3 animated-btn mt-5" data-toggle="modal"
+                                data-target="#bookRoom-{{ $item->id }}">Book <span
+                                    class="animated-arrow">&#8594;</span></button>
                                 </div>
                             </div>
                         </form>

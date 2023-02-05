@@ -7,7 +7,7 @@
       <div class="contact-section d-flex align-items-center">
       <div class="container">
         <div class="row align-items-center">
-          <div class="col-md-12 text-center p-4">
+          <div class="col-md-12 text-center p-4 mt-md-0 mt-5">
             <p class="mid-title dark-blue-text">Contact Us</p>
           </div>
         </div>
@@ -16,7 +16,7 @@
                 {{ Session::get('success') }}
             </div>
         @endif
-        <form action="{{route('contact')}}" method="POST" class="contact-page-form my-3 mt-5">
+        <form action="{{route('contact')}}" method="POST" class="contact-page-form my-3 mt-md-5">
             @csrf
             <div class="row mb-2">
               <div class="col-md-6">

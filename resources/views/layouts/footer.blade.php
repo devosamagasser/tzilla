@@ -11,7 +11,7 @@
                                 class="fab fa-facebook-f"></i></a>
                         <a href="https://instagram.com/tzila_lodge?utm_medium=copy_link" class="social-footer"><i
                                 class="fab fa-instagram"></i></a>
-                        <a href="tel:+20-12-7122-6771" class="social-footer"><i class="fab fa-twitter"></i></a>
+                        <a href="https://twitter.com/tzilalodge" class="social-footer"><i class="fab fa-twitter"></i></a>
                     </div>
                 </div>
             </div>
@@ -56,7 +56,7 @@
                                     class="fab fa-facebook-f"></i></a>
                             <a href="https://instagram.com/tzila_lodge?utm_medium=copy_link" class="social-footer"
                                 target="_blank"><i class="fab fa-instagram"></i></a>
-                            <a href="tel:+20-12-7122-6771" class="social-footer" target="_blank"><i
+                            <a href="https://twitter.com/tzilalodge" class="social-footer" target="_blank"><i
                                     class="fab fa-twitter"></i></a>
                             <!-- <a href="https://goo.gl/maps/MQBQ9aQMagSpy1gY9" class="social-footer"><i class="fas fa-map-marker-alt"></i></a> -->
                         </div>

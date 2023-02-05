@@ -46,7 +46,7 @@ class LodgeRoomsController extends Controller
         $date = new DateTime($request->to);
         $departure = $date->format('Y-m-d');
 
-        $booking_data = "https://manage.kwentra.com/reservation/online/#/filter?company=155&lang=en-us&date_format=YYYY-MM-DD&currency=EGP&max_num_rooms=1&children_dropdown_list=true&child_age_dropdown_list=false&room_type=".$room->url."&selling_types=Rooms&arrival=" . $data_From . "&departure=" . $departure . "&hotel_selection=%7B%22dropdown%22:true,%22allow_empty%22:true,%22destinations%22:true%7D&terminologies=%7B%22id%22:1,%22room%22:%22room%22,%22rooms%22:%22rooms%22,%22hotel%22:%22hotel%22,%22hotels%22:%22hotels%22%7D&selected_hotel=540&selling_type=rooms&instances=540&rooms_info=%5B%7B%22id%22:0,%22adults%22:" . $request->adults_number . ",%22children%22:".$request->children.",%22children_ages%22:%5B%5D%7D%5D";
+        $booking_data = "https://manage.kwentra.com/reservation/online/#/filter?company=155&lang=en-us&date_format=YYYY-MM-DD&currency=EGP&max_num_rooms=1&children_dropdown_list=true&child_age_dropdown_list=false&room_type=".$room->url."&selling_types=Rooms&arrival=" . $data_From . "&departure=" . $departure . "&hotel_selection=%7B%22dropdown%22:true,%22allow_empty%22:true,%22destinations%22:true%7D&terminologies=%7B%22id%22:1,%22room%22:%22room%22,%22rooms%22:%22rooms%22,%22hotel%22:%22hotel%22,%22hotels%22:%22hotels%22%7D&selected_hotel=541&selling_type=rooms&instances=541&rooms_info=%5B%7B%22id%22:0,%22adults%22:" . $request->adults_number . ",%22children%22:".$request->children.",%22children_ages%22:%5B%5D%7D%5D";
         // dd($booking_data);
         return redirect($booking_data);
         // return redirect(trim($booking_data));

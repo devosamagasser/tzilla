@@ -1686,6 +1686,11 @@ a, a:hover{
 	object-fit: cover;
 	object-position: center;
 }
+.page-video{
+	height: 100vh;
+	width: 100%;
+	object-fit: cover;
+}
 .page-card{
 	background-color: #14284D;
 	border-radius: 6px;
