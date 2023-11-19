@@ -40,11 +40,11 @@
             <div class="row mt-5">
                 <div class="col-xl-4 offset-xl-4 col-lg-4 offset-lg-4 col-md-6 offset-md-3">
                     <div class="d-flex justify-content-between">
-                        <a href="{{$data['subTitle']->facebook}}" class="bold-social"><i
+                        <a href="https://www.facebook.com/Tzilabahariya/" target="_blank" class="bold-social"><i
                                 class="fab fa-facebook-f"></i></a>
-                        <a href="{{$data['subTitle']->instagram}}" class="bold-social"><i
+                        <a href="https://www.instagram.com/tzila_bahariya/" target="_blank" class="bold-social"><i
                                 class="fab fa-instagram"></i></a>
-                        <a href="{{$data['subTitle']->youtube}}" class="bold-social"><i class="fab fa-youtube"></i></a>
+                        <a href="https://twitter.com/tzilabahariya/" target="_blank" class="bold-social"><i class="fab fa-twitter"></i></a>
                     </div>
                 </div>
             </div>

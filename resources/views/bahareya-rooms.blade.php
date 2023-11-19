@@ -38,10 +38,10 @@
                                     class="side-title-lightBlue">{{ $item->title }}</span></p>
                             <p class="medium-blue-text">{!! $item->body !!}</p>
                             <p class="medium-blue-text mb-0">Weekday&#160;&#160;&#160;&#160;<span
-                                    class="text-part1 side-title-lightBlue">{{ $item->week_day }} LE</span><span
+                                    class="text-part1 side-title-lightBlue">{{ $item->week_day }} USD</span><span
                                     class="text-part2 dark-blue-text">/night</span></p>
                             <p class="medium-blue-text mb-0">Weekend&#160;&#160;&#160;&#160;<span
-                                    class="text-part1 side-title-lightBlue">{{ $item->week_end }} LE</span><span
+                                    class="text-part1 side-title-lightBlue">{{ $item->week_end }} USD</span><span
                                     class="text-part2 dark-blue-text">/night</span></p>
                             <p class="slide-title light-blue-text mt-5 mb-0">Ameneties</p>
                             <div>
@@ -91,10 +91,10 @@
                                     class="side-title-lightBlue">{{ $item->title }}</span></p>
                             <p class="medium-blue-text">{!! $item->body !!}</p>
                             <p class="medium-blue-text mb-0">Weekday&#160;&#160;&#160;&#160;<span
-                                    class="text-part1 side-title-lightBlue">{{ $item->week_day }} LE</span><span
+                                    class="text-part1 side-title-lightBlue">{{ $item->week_day }} USD</span><span
                                     class="text-part2 dark-blue-text">/night</span></p>
                             <p class="medium-blue-text mb-0">Weekend&#160;&#160;&#160;&#160;<span
-                                    class="text-part1 side-title-lightBlue">{{ $item->week_end }} LE</span><span
+                                    class="text-part1 side-title-lightBlue">{{ $item->week_end }} USD</span><span
                                     class="text-part2 dark-blue-text">/night</span></p>
                             <div class="d-flex justify-content-between w-50 my-3">
                                 <p class="mb-0 dark-blue-text"><span class="pe-7s-box2 page-info2 align-middle"></span>
@@ -132,10 +132,10 @@
                 <p class="medium-blue-text">{!! $item->body !!}</p>
 
                 <p class="medium-blue-text mb-0">Weekday&#160;&#160;&#160;&#160;<span
-                        class="text-part1 side-title-lightBlue">{{ $item->week_day }} LE</span><span
+                        class="text-part1 side-title-lightBlue">{{ $item->week_day }} USD</span><span
                         class="text-part2 dark-blue-text">/night</span></p>
                 <p class="medium-blue-text mb-0">Weekend&#160;&#160;&#160;&#160;<span
-                        class="text-part1 side-title-lightBlue">{{ $item->week_end }} LE</span><span
+                        class="text-part1 side-title-lightBlue">{{ $item->week_end }} USD</span><span
                         class="text-part2 dark-blue-text">/night</span></p>
                 <div class="d-flex justify-content-between w-50 my-3">
                     <p class="mb-0 dark-blue-text"><span class="pe-7s-box2 page-info2 align-middle"></span>

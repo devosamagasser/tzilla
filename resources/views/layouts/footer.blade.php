@@ -7,9 +7,9 @@
                 </div>
                 <div class="col-8 offset-2 text-center my-3">
                     <div class="d-flex justify-content-between">
-                        <a href="https://m.facebook.com/TzilaLodge/" class="social-footer"><i
+                        <a href="https://www.facebook.com/people/Tzila-Hospitality/" class="social-footer"><i
                                 class="fab fa-facebook-f"></i></a>
-                        <a href="https://instagram.com/tzila_lodge?utm_medium=copy_link" class="social-footer"><i
+                        <a href="https://www.instagram.com/tzilahospitality/" class="social-footer"><i
                                 class="fab fa-instagram"></i></a>
                         <a href="https://twitter.com/tzilalodge" class="social-footer"><i class="fab fa-twitter"></i></a>
                     </div>
@@ -52,9 +52,9 @@
                         <p class="footer-title text-uppercase mb-5">Find us on</p>
                         <p class="mb-5 page-info bold-font"><a href="{{route('tzila-camp')}}">Tzila Hospitality</a></p>
                         <div class="d-flex justify-content-between">
-                            <a href="https://m.facebook.com/TzilaLodge/" class="social-footer" target="_blank"><i
+                            <a href="https://www.facebook.com/people/Tzila-Hospitality/100090517294389/" class="social-footer" target="_blank"><i
                                     class="fab fa-facebook-f"></i></a>
-                            <a href="https://instagram.com/tzila_lodge?utm_medium=copy_link" class="social-footer"
+                            <a href="https://www.instagram.com/tzilahospitality/" class="social-footer"
                                 target="_blank"><i class="fab fa-instagram"></i></a>
                             <a href="https://twitter.com/tzilalodge" class="social-footer" target="_blank"><i
                                     class="fab fa-twitter"></i></a>

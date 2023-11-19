@@ -32,11 +32,11 @@
                 <div class="row mt-5">
                     <div class="col-md-4 offset-md-4">
                         <div class="d-flex justify-content-between">
-                            <a href="{{$data['subTitle']->facebook}}" class="bold-social"><i
+                            <a href="https://www.facebook.com/TzilaLodge/" target="_blank" class="bold-social"><i
                                     class="fab fa-facebook-f"></i></a>
-                            <a href="{{$data['subTitle']->instagram}}" class="bold-social"><i
+                            <a href="https://www.instagram.com/tzila_lodge/" target="_blank" class="bold-social"><i
                                     class="fab fa-instagram"></i></a>
-                            <a href="{{$data['subTitle']->youtube}}" class="bold-social"><i class="fab fa-youtube"></i></a>
+                            <a href="https://twitter.com/tzilalodge"  target="_blank" class="bold-social"><i class="fab fa-twitter"></i></a>
                         </div>
                     </div>
                 </div>

@@ -443,6 +443,14 @@ select {
     top: 0;
     width: auto;
 }
+.nav-modal-form .modal-content{
+	background-color: #14284D;
+	color: #FFFFFF;
+}
+.nav-modal-form  .modal-header .close{
+	color: #FFFFFF;
+	opacity: 1;
+}
 .sliderImg{
 	height: 100vh;
 	object-fit: cover;

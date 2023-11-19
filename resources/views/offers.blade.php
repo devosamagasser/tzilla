@@ -88,11 +88,11 @@
                                         <p class="mid-text">  @if ($item->week_day != null and $item->week_end != null)
                                             <p class="mb-0 mt-auto"><span class="font-weight-bold">Week Day-</span>
                                                 {{ $item->week_day }}
-                                                L.E/
+                                                USD/
                                                 PP</p>
                                             <p><span class="font-weight-bold">Week End-</span>
                                                 {{ $item->week_end }}
-                                                L.E/ PP</p>
+                                                USD/ PP</p>
                                         @else
                                             <p class="mt-auto">{!! $item->note !!}</p>
                                         @endif</p>
@@ -146,11 +146,11 @@
                                         <p class="mid-text">  @if ($item->week_day != null and $item->week_end != null)
                                             <p class="mb-0 mt-auto"><span class="font-weight-bold">Week Day-</span>
                                                 {{ $item->week_day }}
-                                                L.E/
+                                                USD/
                                                 PP</p>
                                             <p><span class="font-weight-bold">Week End-</span>
                                                 {{ $item->week_end }}
-                                                L.E/ PP</p>
+                                                USD/ PP</p>
                                         @else
                                             <p class="mt-auto">{!! $item->note !!}</p>
                                         @endif</p>
@@ -206,11 +206,11 @@
                                         <p class="mid-text">  @if ($item->week_day != null and $item->week_end != null)
                                             <p class="mb-0 mt-auto"><span class="font-weight-bold">Week Day-</span>
                                                 {{ $item->week_day }}
-                                                L.E/
+                                                USD/
                                                 PP</p>
                                             <p><span class="font-weight-bold">Week End-</span>
                                                 {{ $item->week_end }}
-                                                L.E/ PP</p>
+                                                USD/ PP</p>
                                         @else
                                             <p class="mt-auto">{!! $item->note !!}</p>
                                         @endif</p>
