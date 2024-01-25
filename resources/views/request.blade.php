@@ -40,7 +40,14 @@
                         <div class="row mb-3">
                             <div class="col-md-12">
                                 <label class="yellow-text">First Name</label>
-                                <input type="text" class="form-control" id="fname" placeholder="" name="fname"
+                                <input type="text" class="form-control" id="fname" placeholder="" name="first_name"
+                                    required />
+                            </div>
+                        </div>
+                        <div class="row mb-3">
+                            <div class="col-md-12">
+                                <label class="yellow-text">Last Name</label>
+                                <input type="text" class="form-control" id="lname" placeholder="" name="last_name"
                                     required />
                             </div>
                         </div>
@@ -57,7 +64,7 @@
                                 <div class="contact-select">
                                     <select data-btn-class="btn-danger btn-block" required
                                         class="form-control contact-selection-bar" id="destination"
-                                        placeholder="Enter Tzila Location">
+                                        placeholder="Enter Tzila Location" name="type">
                                         <option disabled="true" selected="true"></option>
                                         <option>Tzila Bahariya</option>
                                         <option>Tzila Camp</option>
@@ -73,7 +80,7 @@
                                 <div class="contact-select">
                                     <select data-btn-class="btn-danger btn-block" required
                                         class="form-control contact-selection-bar" id="destination"
-                                        placeholder="Enter Tzila Location">
+                                        placeholder="Enter Tzila Location" name="subject">
                                         <option disabled="true" selected="true"></option>
                                         <option>Reservation</option>
                                         <option>Activities</option>
@@ -87,7 +94,7 @@
                         <div class="row mb-2">
                             <div class="col">
                                 <label class="yellow-text">Inquiry</label>
-                                <textarea class="form-control" rows="5" id="comment" placeholder=""required></textarea>
+                                <textarea class="form-control" rows="5" id="comment" name="massage" placeholder=""required></textarea>
                             </div>
                         </div>
                         <div class="row mt-5">

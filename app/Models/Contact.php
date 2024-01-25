@@ -9,6 +9,6 @@ class Contact extends Model
 {
     use HasFactory;
 
-    public $fillable = ['first_name','last_name','mobile','email','message','type'];
+    public $fillable = ['first_name','last_name','mobile','email','massage','type','subject'];
 
 }

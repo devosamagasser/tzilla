@@ -21,11 +21,11 @@
             <div class="row mb-2">
               <div class="col-md-6">
                 <label class="dark-blue-text">First Name</label>
-                <input type="text" class="form-control" id="fname" placeholder=""  required name="fname"/>
+                <input type="text" class="form-control" id="fname" placeholder=""  required name="first_name"/>
               </div>
               <div class="col-md-6">
                 <label class="dark-blue-text">Last Name</label> 
-                <input type="text" class="form-control" id="lname" placeholder="" required name="lname"/>
+                <input type="text" class="form-control" id="lname" placeholder="" required name="last_name"/>
               </div>
             </div>
             <div class="row mb-2">

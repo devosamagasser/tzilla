@@ -19,12 +19,12 @@
                     <div class="col">
                         <label class="medium-dark-blue-text">First Name</label>
                         <input type="text" class="form-control" id="fname" placeholder="Enter Your First Name..."
-                            name="fname" name="first_name" required>
+                             name="first_name" required>
                     </div>
                     <div class="col">
                         <label class="medium-dark-blue-text">Last Name</label>
                         <input type="text" class="form-control" id="lname" placeholder="Enter Your Last Name..."
-                            name="lname" name="last_name" required>
+                             name="last_name" required>
                     </div>
                 </div>
                 <div class="row mb-2">
@@ -39,6 +39,39 @@
                             placeholder="Enter Your Mobile Number..." name="mobile" name="mobile" required>
                     </div>
                 </div>
+                <div class="row mb-2">
+                    <div class="col-md-6">
+                        <label class="medium-dark-blue-text">Which Tzila?</label>
+                        <div class="contact-select">
+                          <select data-btn-class="btn-danger btn-block" name="type" required class="form-control contact-selection-bar" id="destination" placeholder="Enter Tzila Location">
+                            <option disabled="true" selected="true"></option>
+                            <option>Tzila Bahariya</option>
+                            <option>Tzila Camp</option>
+                            <option>Tzila Lodge</option>
+                          </select>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="medium-dark-blue-text page-info">Subject</label>
+                        <div class="contact-select">
+                          <select data-btn-class="btn-danger btn-block"  name="subject" required class="form-control contact-selection-bar" id="destination" placeholder="Enter Tzila Location">
+                            <option disabled="true" selected="true"></option>
+                            <option value="Reservation">Reservation</option>
+                            <option value="Activities">Activities</option>
+                            <option value="Feedback">Feedback</option>
+                            <option value="Complain">Complain</option>
+                            <option value="Special Requests & Events">Special Requests & Events</option>
+                          </select>
+                        </div>
+                    </div>
+            </div>
+            <div class="row mb-2">
+              <div class="col">
+                <label class="medium-dark-blue-text">What is your inquiry?</label>
+                <textarea class="form-control" rows="5" id="comment" name="massage" required placeholder=""></textarea>
+              </div>
+            </div>
+
 
                 <div class="row mb-2 my-5">
                     <div class="col text-center">

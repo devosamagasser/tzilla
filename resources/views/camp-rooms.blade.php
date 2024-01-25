@@ -63,11 +63,11 @@
                                             <p class="medium-blue-text mb-0">Single</p>
                                         </div>
                                         <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekdays <span class="text-part1 side-title-gold">{{ $item->single }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                            <p class="medium-blue-text mb-0"><span class="text-part1 side-title-gold">{{ $item->single }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
                                         </div>
-                                        <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->single_end }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div>
+                                      <!--   <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->single_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div> -->
                                     </div>
                                 @endif
 
@@ -77,11 +77,11 @@
                                         <p class="medium-blue-text mb-0">Double</p>
                                     </div>
                                     <div class="col-md-5">
-                                        <p class="medium-blue-text mb-0">Weekdays <span class="text-part1 side-title-gold">{{ $item->double }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        <p class="medium-blue-text mb-0"> <span class="text-part1 side-title-gold">{{ $item->double }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
                                     </div>
-                                    <div class="col-md-5">
-                                        <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->double_end }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                    </div>
+                               <!--      <div class="col-md-5">
+                                        <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->double_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                    </div> -->
                                 </div>
                                 @endif
                                 @if ($item->triple)
@@ -90,11 +90,11 @@
                                         <p class="medium-blue-text mb-0">Triple</p>
                                     </div>
                                     <div class="col-md-5">
-                                        <p class="medium-blue-text mb-0">Weekdays <span class="text-part1 side-title-gold">{{ $item->triple }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        <p class="medium-blue-text mb-0"> <span class="text-part1 side-title-gold">{{ $item->triple }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
                                     </div>
-                                    <div class="col-md-5">
-                                        <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->triple_end }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                    </div>
+                                    <!-- <div class="col-md-5">
+                                        <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->triple_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                    </div> -->
                                 </div>
                                 @endif
                                 @if ($item->quadruple)
@@ -103,16 +103,16 @@
                                             <p class="medium-blue-text mb-0">Quadruple</p>
                                         </div>
                                         <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekdays <span class="text-part1 side-title-gold">{{ $item->quadruple }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                            <p class="medium-blue-text mb-0"> <span class="text-part1 side-title-gold">{{ $item->quadruple }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
                                         </div>
-                                        <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div>
+                                        <!-- <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div> -->
                                     </div>
                                 @endif
                                 @if ($item->price)
                                     <p class="medium-blue-text mb-0">Price&#160;&#160;&#160;&#160;<span
-                                            class="text-part1 side-title-gold">+{{ $item->price }} USD</span><span
+                                            class="text-part1 side-title-gold">+{{ $item->price }} EGP</span><span
                                             class="text-part2 dark-blue-text">/night</span></p>
                                 @endif
 
@@ -180,11 +180,11 @@
                                             <p class="medium-blue-text mb-0">Single</p>
                                         </div>
                                         <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekdays <span class="text-part1 side-title-gold">{{ $item->single }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                            <p class="medium-blue-text mb-0"> <span class="text-part1 side-title-gold">{{ $item->single }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
                                         </div>
-                                        <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->single_end }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div>
+                                        <!-- <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->single_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div> -->
                                     </div>
                                 @endif
 
@@ -194,11 +194,11 @@
                                             <p class="medium-blue-text mb-0">Double</p>
                                         </div>
                                         <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekdays <span class="text-part1 side-title-gold">{{ $item->double }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                            <p class="medium-blue-text mb-0"> <span class="text-part1 side-title-gold">{{ $item->double }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
                                         </div>
-                                        <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->double_end }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div>
+                                       <!--  <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->double_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div> -->
                                     </div>
                                 @endif
                                 @if ($item->triple)
@@ -207,11 +207,11 @@
                                             <p class="medium-blue-text mb-0">Triple</p>
                                         </div>
                                         <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekdays <span class="text-part1 side-title-gold">{{ $item->triple }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                            <p class="medium-blue-text mb-0"> <span class="text-part1 side-title-gold">{{ $item->triple }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
                                         </div>
-                                        <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->triple_end }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div>
+                                       <!--  <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->triple_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div> -->
                                     </div>
                                 @endif
                                 @if ($item->quadruple)
@@ -220,16 +220,16 @@
                                             <p class="medium-blue-text mb-0">Quadruple</p>
                                         </div>
                                         <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekdays <span class="text-part1 side-title-gold">{{ $item->quadruple }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                            <p class="medium-blue-text mb-0"> <span class="text-part1 side-title-gold">{{ $item->quadruple }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
                                         </div>
-                                        <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }} USD</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div>
+                                        <!-- <div class="col-md-5">
+                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
+                                        </div> -->
                                     </div>
                                 @endif
                                 @if ($item->price)
                                     <p class="medium-blue-text mb-0">Price&#160;&#160;&#160;&#160;<span
-                                            class="text-part1 side-title-gold">+{{ $item->price }} USD</span><span
+                                            class="text-part1 side-title-gold">+{{ $item->price }} EGP</span><span
                                             class="text-part2 dark-blue-text">/night</span></p>
                                 @endif
                                 <div class="d-flex justify-content-between w-50 my-3">
@@ -274,50 +274,61 @@
                                     class="side-title-gold">{{ $item->title }}</span>
                             </p>
                             <p class="medium-blue-text">{!! $item->body !!}</p>
-                            <div class="d-flex justify-content-between w-50 my-3">
+                            <!-- <div class="d-flex justify-content-between w-50 my-3"> -->
                                 @if ($item->single)
+                                <div class="d-flex justify-content-between w-50 my-3">
                                     <p class="medium-blue-text mb-0">Single &#160;&#160;&#160;&#160;
-                                        Weekdays <span class="text-part1 side-title-gold">{{ $item->single }}
-                                            USD</span><span class="text-part2 dark-blue-text">/night</span>
-                                        &#160;&#160;&#160;
+                                         <span class="text-part1 side-title-gold">{{ $item->single }}
+                                            EGP</span><span class="text-part2 dark-blue-text">/night</span>
+                                      <!--   &#160;&#160;&#160;
                                         Weekends <span class="text-part1 side-title-gold">{{ $item->single_end }}
-                                            USD</span><span class="text-part2 dark-blue-text">/night</span>
+                                            EGP</span><span class="text-part2 dark-blue-text">/night</span> -->
                                     </p>
+                                </div>
                                 @endif
 
                                 @if ($item->double)
+                                <div class="d-flex justify-content-between w-50 my-3">
                                     <p class="medium-blue-text mb-0">Double &#160;&#160;&#160;&#160;
-                                        Weekdays <span class="text-part1 side-title-gold">{{ $item->double }}
-                                            USD</span><span class="text-part2 dark-blue-text">/night</span>
-                                        &#160;&#160;&#160;
+                                         <span class="text-part1 side-title-gold">{{ $item->double }}
+                                            EGP</span><span class="text-part2 dark-blue-text">/night</span>
+                                       <!--  &#160;&#160;&#160;
                                         Weekends <span class="text-part1 side-title-gold">{{ $item->double_end }}
-                                            USD</span><span class="text-part2 dark-blue-text">/night</span>
+                                            EGP</span><span class="text-part2 dark-blue-text">/night</span> -->
                                     </p>
+                                </div>
+
                                 @endif
                                 @if ($item->triple)
+                                <div class="d-flex justify-content-between w-50 my-3">
                                     <p class="medium-blue-text mb-0">Triple &#160;&#160;&#160;&#160;
-                                        Weekdays <span class="text-part1 side-title-gold">{{ $item->triple }}
-                                            USD</span><span class="text-part2 dark-blue-text">/night</span>
-                                        &#160;&#160;&#160;
+                                         <span class="text-part1 side-title-gold">{{ $item->triple }}
+                                            EGP</span><span class="text-part2 dark-blue-text">/night</span>
+                                        <!-- &#160;&#160;&#160;
                                         Weekends <span class="text-part1 side-title-gold">{{ $item->triple_end }}
-                                            USD</span><span class="text-part2 dark-blue-text">/night</span>
+                                            EGP</span><span class="text-part2 dark-blue-text">/night</span> -->
                                     </p>
+                                </div>
                                 @endif
                                 @if ($item->quadruple)
+                                <div class="d-flex justify-content-between w-50 my-3">
                                     <p class="medium-blue-text mb-0">Quadruple &#160;&#160;&#160;&#160;
-                                        Weekdays <span class="text-part1 side-title-gold">{{ $item->quadruple }}
-                                            USD</span><span class="text-part2 dark-blue-text">/night</span>
-                                        &#160;&#160;&#160;
+                                         <span class="text-part1 side-title-gold">{{ $item->quadruple }}
+                                            EGP</span><span class="text-part2 dark-blue-text">/night</span>
+                                       <!--  &#160;&#160;&#160;
                                         Weekends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }}
-                                            USD</span><span class="text-part2 dark-blue-text">/night</span>
+                                            EGP</span><span class="text-part2 dark-blue-text">/night</span> -->
                                     </p>
+                                </div>
                                 @endif
                                 @if ($item->price)
+                                <div class="d-flex justify-content-between w-50 my-3">
                                     <p class="medium-blue-text mb-0">Price&#160;&#160;&#160;&#160;<span
-                                            class="text-part1 side-title-gold">+{{ $item->price }} USD</span><span
+                                            class="text-part1 side-title-gold">+{{ $item->price }} EGP</span><span
                                             class="text-part2 dark-blue-text">/night</span></p>
+                                </div>
                                 @endif
-                            </div>
+                            <!-- </div> -->
                             <div class="d-flex justify-content-between w-50 my-3">
                                 @if ($item->sqm)
                                     <p class="mb-0 dark-blue-text"><span

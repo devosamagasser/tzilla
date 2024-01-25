@@ -209,11 +209,11 @@
                                         <p class="mid-text">  @if ($offer->week_day != null and $offer->week_end != null)
                                             <p class="mb-0 mt-auto"><span class="font-weight-bold">Week Day-</span>
                                                 {{ $offer->week_day }}
-                                                USD/
+                                                EGP/
                                                 PP</p>
                                             <p><span class="font-weight-bold">Week End-</span>
                                                 {{ $offer->week_end }}
-                                                USD/ PP</p>
+                                                EGP/ PP</p>
                                         @else
                                             <p class="mt-auto">{!! $offer->note !!}</p>
                                         @endif</p>
