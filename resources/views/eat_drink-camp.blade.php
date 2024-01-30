@@ -23,7 +23,13 @@
         <div class="col-md-10 offset-md-1 text-center">
           <p class="dark-blue-text mid-text">{!! $data['data']->body !!}</p>
         </div>
-        
+        <div style="display:flex;justify-content: center;width:100%">
+          <a href="{{asset(Storage::url((json_decode($data['data']->menu_link)[0]->download_link)))}}" class="d-flex" style="justify-content: center;">
+            <button class="side-blue-btn my-3 animated-btn">
+                Show Menu<span class="animated-arrow">→</span>
+              </button>
+          </a>
+         </div>
       </div>
     </div>
   </div>

@@ -12,6 +12,7 @@
                         <a href="https://www.instagram.com/tzilahospitality/" class="social-footer"><i
                                 class="fab fa-instagram"></i></a>
                         <a href="https://twitter.com/tzilalodge" class="social-footer"><i class="fab fa-twitter"></i></a>
+                           <a href="https://twitter.com/tzilalodge" class="social-footer"><i class="fab fa-tripadvisor"></i></a>
                     </div>
                 </div>
             </div>
@@ -58,6 +59,7 @@
                                 target="_blank"><i class="fab fa-instagram"></i></a>
                             <a href="https://twitter.com/tzilalodge" class="social-footer" target="_blank"><i
                                     class="fab fa-twitter"></i></a>
+                                     <a href="https://twitter.com/tzilalodge" class="social-footer"><i class="fab fa-tripadvisor" ></i></a>
                             <!-- <a href="https://goo.gl/maps/MQBQ9aQMagSpy1gY9" class="social-footer"><i class="fas fa-map-marker-alt"></i></a> -->
                         </div>
                         <!-- <p class="mb-3"><a href="tzila-lodge.html">Tzila Lodge</a></p>

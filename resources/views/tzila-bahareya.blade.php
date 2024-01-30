@@ -42,8 +42,18 @@
                 </div>
             </div> 
         </div>
+        <div class="d-flex" style="justify-content: center;margin:1rem 0">
+            <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
+                <a href="https://twitter.com/tzilalodge" class="social-footer" target="_blank"><i class="fas fa-envelope"></i>  {!! $data['TzilaBahareya']->email !!}</a>
+            </div>
+            <div style="margin:0 0.2rem" ></div>
+            <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
+                <a href="https://twitter.com/tzilalodge" class="social-footer" target="_blank"><i class="fas fa-phone"></i> {!! $data['TzilaBahareya']->phone_number !!}</a>
+            </div>
+        </div>
     </div>
-
+   
+  
     <div class="owl-carousel owl-theme gallery-carousel">
         @foreach ($data['images'] as $item)
             <div class="item">
