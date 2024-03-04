@@ -40,13 +40,32 @@
                 </div>
             </div>
         </div>
-         <div class="d-flex" style="justify-content: center;margin:1rem 0">
+         <!-- <div class="d-flex" style="justify-content: center;margin:1rem 0">
             <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
                 <a href="https://twitter.com/tzilalodge" class="social-footer" target="_blank"><i class="fas fa-envelope"></i>{!! $data['TzilaLodge']->email !!}</a>
             </div>
             <div style="margin:0 0.2rem" ></div>
             <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
                 <a href="https://twitter.com/tzilalodge" class="social-footer" target="_blank"><i class="fas fa-phone"></i>{!! $data['TzilaLodge']->phone_number !!}</a>
+            </div>
+        </div> -->
+        <div class="d-flex" style="justify-content: center;margin:1rem 0">
+            <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
+                <a href="https://www.google.com/maps/place/Tzila+Lodge/@29.394995,30.4947117,17z/data=!3m1!4b1!4m9!3m8!1s0x14595d834998b67f:0x8d0cf566" class="social-footer" target="_blank"><i class="fa fa-map-marker"></i>  </a>
+            </div>
+            
+     <div style="margin:0 0.2rem"></div>
+            <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
+                <a href="tel:1005383653" class="social-footer" target="_blank"><i class="fas fa-phone"></i> </a>
+            </div>
+     <div style="margin:0 0.2rem"></div><div style="margin:0 0.2rem"></div>
+            
+            <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
+                <a href="https://www.instagram.com/tzila_lodge/?hl=en" class="social-footer" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+      <div style="margin:0 0.2rem"></div><div style="margin:0 0.2rem"></div>
+    <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
+                <a href="https://www.facebook.com/TzilaLodge/" class="social-footer" target="_blank"><i class="fab fa-facebook"></i> </a>
             </div>
         </div>
     </div>

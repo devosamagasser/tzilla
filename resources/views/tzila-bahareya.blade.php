@@ -42,13 +42,32 @@
                 </div>
             </div> 
         </div>
-        <div class="d-flex" style="justify-content: center;margin:1rem 0">
+        <!-- <div class="d-flex" style="justify-content: center;margin:1rem 0">
             <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
                 <a href="https://twitter.com/tzilalodge" class="social-footer" target="_blank"><i class="fas fa-envelope"></i>  {!! $data['TzilaBahareya']->email !!}</a>
             </div>
             <div style="margin:0 0.2rem" ></div>
             <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
                 <a href="https://twitter.com/tzilalodge" class="social-footer" target="_blank"><i class="fas fa-phone"></i> {!! $data['TzilaBahareya']->phone_number !!}</a>
+            </div>
+        </div> -->
+        <div class="d-flex" style="justify-content: center;margin:1rem 0">
+            <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
+                <a href="https://www.google.com/maps/place/Tzila+Bahariya/@28.3446528,28.8063003,17z/data=!3m1!4b1!4m10!3m9!1s0x1442ad32399eaba9:0x692" class="social-footer" target="_blank"><i class="fa fa-map-marker"></i>  </a>
+            </div>
+            
+     <div style="margin:0 0.2rem"></div>
+            <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
+                <a href="tel:1095708771" class="social-footer" target="_blank"><i class="fas fa-phone"></i> </a>
+            </div>
+     <div style="margin:0 0.2rem"></div><div style="margin:0 0.2rem"></div>
+            
+            <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
+                <a href="https://www.instagram.com/tzila_bahariya/?hl=en" class="social-footer" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+      <div style="margin:0 0.2rem"></div><div style="margin:0 0.2rem"></div>
+    <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
+                <a href="https://www.facebook.com/Tzilabahariya" class="social-footer" target="_blank"><i class="fab fa-facebook"></i> </a>
             </div>
         </div>
     </div>

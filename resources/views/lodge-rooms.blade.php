@@ -37,9 +37,139 @@
                             <p class="medium-blue-text">
                                 {{ $item->body }}
                             </p>
-                            <p class="medium-blue-text mb-0">&#160;&#160;&#160;&#160;<span
+                            <!-- <p class="medium-blue-text mb-0">&#160;&#160;&#160;&#160;<span
                                     class="text-part1 side-title-green"> {{ $item->weeK_day }} EGP</span><span
-                                    class="text-part2 dark-blue-text">/night</span></p>
+                                    class="text-part2 dark-blue-text">/night</span></p> -->
+                                    <div style="
+    /* display: flex; */
+    /* background: #9da7896e; */
+    /* align-content: center; */
+    /* align-items: center; */
+    /* padding: 2rem; */
+    /* border: none; */
+    /* flex-direction: row; */
+">
+<table style="
+    /* width: 20rem; */
+    /* text-align: center; */
+    /* float: right; */
+    flex-direction: column;
+    /* display: flex; */
+    /* margin: auto; */
+    /* border-top: transparent; */
+" class="table table-responsive">
+  <thead style="/* direction: rtl; */">
+    <tr style="
+    /* border: transparent; */
+">
+    <td colspan="3" class="r-padded medium-blue-text" style="
+    border-top: transparent;
+"></td>
+    
+        <td colspan="3" class="r-padded medium-blue-text" style="
+    border-top: transparent;
+">Weekdays</td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border-top: transparent;
+">Weekend</td>
+   </tr>
+    <tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    border-top: transparent;
+"><large><div id="print-foot"><i class="fas fa-male guest-icon" <="" i=""></i></div></large></td>
+    
+        <td class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    width: 2rem;
+    background: #e0dada;
+    /* padding: 0.4rem; */
+" colspan="3"><large>{{ $item->single }} LE</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    background: #e0dada;
+    direction: ltr;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{ $item->single_end }} LE</div></large></td>
+     
+    
+    </tr>
+    
+    <tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    /* background: #e0dada; */
+    border-top: transparent;
+"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+</large>
+<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+</td>
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    background: #e0dada;
+"><large>{{ $item->double }} LE</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    direction: ltr;
+    background: #e0dada;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{ $item->double_end }} LE</div></large></td>
+     
+    
+    </tr><tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    border-top: transparent;
+"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+</large>
+<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+    <large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+</td>
+
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    background: #e0dada;
+"><large>{{ $item->triple }} LE</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    direction: ltr;
+    background: #e0dada;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{ $item->triple_end }} LE</div></large></td>
+     
+    
+    </tr>
+    
+    
+       
+  </thead>
+  </table>
+      </div>
                             <!-- <p class="medium-blue-text mb-0">Weekend&#160;&#160;&#160;&#160;<span
                                     class="text-part1 side-title-green"> {{ $item->week_end }} EGP</span><span
                                     class="text-part2 dark-blue-text">/night</span></p> -->
@@ -94,9 +224,139 @@
                             <p class="medium-blue-text">
                                 {{ $item->body }}
                             </p>
-                            <p class="medium-blue-text mb-0">&#160;&#160;&#160;&#160;<span
+                            <!-- <p class="medium-blue-text mb-0">&#160;&#160;&#160;&#160;<span
                                     class="text-part1 side-title-green"> {{ $item->weeK_day }} EGP</span><span
-                                    class="text-part2 dark-blue-text">/night</span></p>
+                                    class="text-part2 dark-blue-text">/night</span></p> -->
+                                    <div style="
+    /* display: flex; */
+    /* background: #9da7896e; */
+    /* align-content: center; */
+    /* align-items: center; */
+    /* padding: 2rem; */
+    /* border: none; */
+    /* flex-direction: row; */
+">
+<table style="
+    /* width: 20rem; */
+    /* text-align: center; */
+    /* float: right; */
+    flex-direction: column;
+    /* display: flex; */
+    /* margin: auto; */
+    /* border-top: transparent; */
+" class="table table-responsive">
+  <thead style="/* direction: rtl; */">
+    <tr style="
+    /* border: transparent; */
+">
+    <td colspan="3" class="r-padded medium-blue-text" style="
+    border-top: transparent;
+"></td>
+    
+        <td colspan="3" class="r-padded medium-blue-text" style="
+    border-top: transparent;
+">Weekdays</td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border-top: transparent;
+">Weekend</td>
+   </tr>
+    <tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    border-top: transparent;
+"><large><div id="print-foot"><i class="fas fa-male guest-icon" <="" i=""></i></div></large></td>
+    
+        <td class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    width: 2rem;
+    background: #e0dada;
+    /* padding: 0.4rem; */
+" colspan="3"><large>{{ $item->single }} LE</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    background: #e0dada;
+    direction: ltr;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{ $item->single_end }} LE</div></large></td>
+     
+    
+    </tr>
+    
+    <tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    /* background: #e0dada; */
+    border-top: transparent;
+"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+</large>
+<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+</td>
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    background: #e0dada;
+"><large>{{ $item->double }} LE</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    direction: ltr;
+    background: #e0dada;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{ $item->double_end }} LE</div></large></td>
+     
+    
+    </tr><tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    border-top: transparent;
+"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+</large>
+<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+    <large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+</td>
+
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    background: #e0dada;
+"><large>{{ $item->triple }} LE</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    direction: ltr;
+    background: #e0dada;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{ $item->triple_end }} LE</div></large></td>
+     
+    
+    </tr>
+    
+    
+       
+  </thead>
+  </table>
+      </div>
                             <!-- <p class="medium-blue-text mb-0">Weekend&#160;&#160;&#160;&#160;<span
                                     class="text-part1 side-title-green"> {{ $item->week_end }} EGP</span><span
                                     class="text-part2 dark-blue-text">/night</span></p> -->
@@ -135,12 +395,143 @@
                         class="side-title-green">{{ $item->title }}</span>
                 </p>
                 <p class="medium-blue-text">{{ $item->body }}.</p>
-                <p class="medium-blue-text mb-0">&#160;&#160;&#160;&#160;<span
+                <!-- <p class="medium-blue-text mb-0">&#160;&#160;&#160;&#160;<span
                         class="text-part1 side-title-green">{{ $item->weeK_day }} EGP</span><span
-                        class="text-part2 dark-blue-text">/night</span></p>
+                        class="text-part2 dark-blue-text">/night</span></p> -->
+                
                 <!-- <p class="medium-blue-text mb-0">Weekend&#160;&#160;&#160;&#160;<span
                         class="text-part1 side-title-green">{{ $item->week_end }} EGP</span><span
                         class="text-part2 dark-blue-text">/night</span></p> -->
+                        <div style="
+    /* display: flex; */
+    /* background: #9da7896e; */
+    /* align-content: center; */
+    /* align-items: center; */
+    /* padding: 2rem; */
+    /* border: none; */
+    /* flex-direction: row; */
+">
+<table style="
+    /* width: 20rem; */
+    /* text-align: center; */
+    /* float: right; */
+    flex-direction: column;
+    /* display: flex; */
+    /* margin: auto; */
+    /* border-top: transparent; */
+" class="table table-responsive">
+  <thead style="/* direction: rtl; */">
+    <tr style="
+    /* border: transparent; */
+">
+    <td colspan="3" class="r-padded medium-blue-text" style="
+    border-top: transparent;
+"></td>
+    
+        <td colspan="3" class="r-padded medium-blue-text" style="
+    border-top: transparent;
+">Weekdays</td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border-top: transparent;
+">Weekend</td>
+   </tr>
+    <tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    border-top: transparent;
+"><large><div id="print-foot"><i class="fas fa-male guest-icon" <="" i=""></i></div></large></td>
+    
+        <td class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    width: 2rem;
+    background: #e0dada;
+    /* padding: 0.4rem; */
+" colspan="3"><large>{{ $item->single }} LE</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    background: #e0dada;
+    direction: ltr;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{ $item->single_end }} LE</div></large></td>
+     
+    
+    </tr>
+    
+    <tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    /* background: #e0dada; */
+    border-top: transparent;
+"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+</large>
+<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+</td>
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    background: #e0dada;
+"><large>{{ $item->double }} LE</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    direction: ltr;
+    background: #e0dada;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{ $item->double_end }} LE</div></large></td>
+     
+    
+    </tr><tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    border-top: transparent;
+"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+</large>
+<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+    <large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+</td>
+
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    background: #e0dada;
+"><large>{{ $item->triple }} LE</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    direction: ltr;
+    background: #e0dada;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{ $item->triple_end }} LE</div></large></td>
+     
+    
+    </tr>
+    
+    
+       
+  </thead>
+  </table>
+      </div>        
                 <div class="d-flex justify-content-between w-50 my-3">
                     <p class="mb-0 dark-blue-text"><span class="pe-7s-box2 page-info2 align-middle"></span>
                         {{ $item->sqm }} sqm</p>
