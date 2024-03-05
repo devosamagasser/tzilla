@@ -2,6 +2,9 @@
 
 namespace App\Http\Controllers;
 
+use App\Mail\ContactMail;
+use App\Mail\SaharinaMail;
+use App\Notifications\SaharinaNotification;
 use DateTime;
 use App\Models\Home;
 use App\Models\Offer;
@@ -15,6 +18,7 @@ use Illuminate\Http\Request;
 use App\Http\Requests\BookRequest;
 use App\Models\PageSubTitle;
 use Illuminate\Support\Facades\Http;
+use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\Redirect;
 use Illuminate\Support\Facades\Validator;
 
@@ -37,7 +41,16 @@ class HomeController extends Controller
 
     public function contact(Request $request)
     {
-        Contact::create($request->all());
+        $contact = Contact::create($request->all());
+
+        if ($contact->type == "Tzila Bahariya") {
+            Mail::to('bahariya@tzila.com')->send(new ContactMail($contact));
+        } elseif ($contact->type == "Tzila Lodge") {
+            Mail::to('lodge@tzila.com')->send(new ContactMail($contact));
+        } elseif ($contact->type == "Tzila Camp") {
+            Mail::to('resevations@tzila.com')->send(new ContactMail($contact));
+        }
+        
         // dd($request->all());
         return back()->with('success', 'Welcome to the family!');
     }
@@ -122,14 +135,16 @@ class HomeController extends Controller
     
     public function send(Request $request)
     {
-        RequestData::create([
+        $request_data = RequestData::create([
             'first_name' => $request->first_name,
             'email' => $request->email,
             'destination' => $request->destination,
             'subject' => $request->subject,
             'inquiry' => $request->inquiry,
         ]);
-
+        // RequestData::where('id', $request_data->id)->first()->notify(new SaharinaNotification());
+        // $request_data->notify(SaharinaNotification::class);
+        Mail::to('info@saharina.co')->send(new SaharinaMail($request_data));
         return back()->with('success', 'Thank you for your email!');
     }
 }

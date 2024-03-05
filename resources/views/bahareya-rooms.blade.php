@@ -126,6 +126,7 @@
     border-top: transparent;
 ">Weekend</td>
    </tr>
+   @if($item->single > 0)
     <tr style="
     direction: rtl;
 ">
@@ -154,6 +155,7 @@
      
     
     </tr>
+    @endif
     
     <tr style="
     direction: rtl;

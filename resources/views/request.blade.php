@@ -64,7 +64,7 @@
                                 <div class="contact-select">
                                     <select data-btn-class="btn-danger btn-block" required
                                         class="form-control contact-selection-bar" id="destination"
-                                        placeholder="Enter Tzila Location" name="type">
+                                        placeholder="Enter Tzila Location" name="destination">
                                         <option disabled="true" selected="true"></option>
                                         <option>Tzila Bahariya</option>
                                         <option>Tzila Camp</option>
@@ -94,7 +94,7 @@
                         <div class="row mb-2">
                             <div class="col">
                                 <label class="yellow-text">Inquiry</label>
-                                <textarea class="form-control" rows="5" id="comment" name="massage" placeholder=""required></textarea>
+                                <textarea class="form-control" rows="5" id="comment" name="inquiry" placeholder=""required></textarea>
                             </div>
                         </div>
                         <div class="row mt-5">
