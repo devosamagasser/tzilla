@@ -442,11 +442,37 @@
     background: #e0dada;
 "><large><div id="print-foot" style="
     /* direction: ltr; */
-">{{$item->quadruple}} LE</div></large></td>
+">{{$item->quadruple}} LE</div></large>
+</td>
      
-    
+
+</td>
+<tr style="
+    direction: rtl;
+">  
+<td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    border-top: transparent;
+"></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    padding: 0.3rem;
+    font-size: 14px;
+    text-align: center;
+"><p style="
+    color: #e0cd95;
+">(Non-Resident)</p></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    padding: 0.3rem;
+    font-size: 14px;
+    text-align: center;
+"><div id="print-foot" style="
+    /* direction: ltr; */
+    color: #e0cd95;
+">(Resident)</div><p></p></td>
+
     </tr>
-       
+    </tr> 
   </thead>
   </table>
       </div>
