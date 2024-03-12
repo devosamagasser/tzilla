@@ -57,64 +57,179 @@
                                         class="side-title-gold">{{ $item->title }}</span></p>
                                 <p class="medium-blue-text mb-0">{!! $item->body !!}</p>
 
-                                @if ($item->single)
-                                    <div class="row align-items-end">
-                                        <div class="col-md-2">
-                                            <p class="medium-blue-text mb-0">Single</p>
-                                        </div>
-                                        <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0"><span class="text-part1 side-title-gold">{{ $item->single }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div>
-                                      <!--   <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->single_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div> -->
-                                    </div>
-                                @endif
+                                <div style="
+    /* display: flex; */
+    /* background: #9da7896e; */
+    /* align-content: center; */
+    /* align-items: center; */
+    /* padding: 2rem; */
+    /* border: none; */
+    /* flex-direction: row; */
+">
+<table style="
+    /* width: 20rem; */
+    /* text-align: center; */
+    /* float: right; */
+    flex-direction: column;
+    /* display: flex; */
+    /* margin: auto; */
+    /* border-top: transparent; */
+" class="table table-responsive">
+  <thead style="/* direction: rtl; */">
+    <tr style="
+    /* border: transparent; */
+">
+        
+    
+    
+        <td class="r-padded medium-blue-text" style="
+    border-top: transparent;
+    /* width: 100%; */
+    /* margin: 2rem; */
+    /* text-align: center; */
+    /* padding: 0 5rem; */
+" colspan="100000"><span style="
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    padding-left: 3rem;
+"></span></td>
+        
+   <td class="r-padded medium-blue-text" style="
+    border-top: transparent;
+    /* width: 100%; */
+    /* margin: 2rem; */
+    text-align: center;
+" colspan="100000"></td></tr>
+    <tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    border-top: transparent;
+"><large><div id="print-foot"><i class="fas fa-male guest-icon" <="" i=""></i></div></large></td>
+    
+        <td class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    width: 2rem;
+    background: #e0dada;
+    /* padding: 0.4rem; */
+" colspan="3"><large> ${{$item->single_dollar}}</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    background: #e0dada;
+    direction: ltr;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+"> {{$item->single}} LE</div></large></td>
+     
+    
+    </tr>
+    
+    <tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    /* background: #e0dada; */
+    border-top: transparent;
+"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+</large>
+<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+</td>
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    background: #e0dada;
+"><large>${{$item->double_dollar}}</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    direction: ltr;
+    background: #e0dada;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+"> {{$item->double}} LE</div></large></td>
+     
+    
+    </tr><tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    border-top: transparent;
+"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+</large>
+<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+    <large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+</td>
 
-                                @if ($item->double)
-                                <div class="row align-items-end">
-                                    <div class="col-md-2">
-                                        <p class="medium-blue-text mb-0">Double</p>
-                                    </div>
-                                    <div class="col-md-5">
-                                        <p class="medium-blue-text mb-0"> <span class="text-part1 side-title-gold">{{ $item->double }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                    </div>
-                               <!--      <div class="col-md-5">
-                                        <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->double_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                    </div> -->
-                                </div>
-                                @endif
-                                @if ($item->triple)
-                                <div class="row align-items-end">
-                                    <div class="col-md-2">
-                                        <p class="medium-blue-text mb-0">Triple</p>
-                                    </div>
-                                    <div class="col-md-5">
-                                        <p class="medium-blue-text mb-0"> <span class="text-part1 side-title-gold">{{ $item->triple }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                    </div>
-                                    <!-- <div class="col-md-5">
-                                        <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->triple_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                    </div> -->
-                                </div>
-                                @endif
-                                @if ($item->quadruple)
-                                    <div class="row align-items-end">
-                                        <div class="col-md-2">
-                                            <p class="medium-blue-text mb-0">Quadruple</p>
-                                        </div>
-                                        <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0"> <span class="text-part1 side-title-gold">{{ $item->quadruple }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div>
-                                        <!-- <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div> -->
-                                    </div>
-                                @endif
-                                @if ($item->price)
-                                    <p class="medium-blue-text mb-0">Price&#160;&#160;&#160;&#160;<span
-                                            class="text-part1 side-title-gold">+{{ $item->price }} EGP</span><span
-                                            class="text-part2 dark-blue-text">/night</span></p>
-                                @endif
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    background: #e0dada;
+"><large>${{$item->triple_dollar}}</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    direction: ltr;
+    background: #e0dada;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{$item->triple}} LE</div></large></td>
+
+     
+    
+    </tr>
+    
+    <tr style="
+    direction: rtl;
+">
+    
+<td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    border-top: transparent;
+">
+
+    
+</td>
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    padding: 0.3rem;
+    font-size: 14px;
+    text-align: center;
+"><p style="
+    color: #e0cd95;
+">(Non-Resident)</p></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    padding: 0.3rem;
+    font-size: 14px;
+    text-align: center;
+"><div id="print-foot" style="
+    /* direction: ltr; */
+    color: #e0cd95;
+">(Resident)</div><p></p></td>
+     
+    
+    </tr>
+    
+       
+  </thead>
+  </table>
+      </div>
 
                                 <div class="d-flex justify-content-between w-50 my-3">
                                     @if ($item->sqm)
@@ -174,64 +289,170 @@
                                         class="side-title-gold">{{ $item->title }}</span></p>
                                 <p class="medium-blue-text mb-0">{!! $item->body !!}</p>
                                 
-                                @if ($item->single)
-                                    <div class="row align-items-end">
-                                        <div class="col-md-2">
-                                            <p class="medium-blue-text mb-0">Single</p>
-                                        </div>
-                                        <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0"> <span class="text-part1 side-title-gold">{{ $item->single }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div>
-                                        <!-- <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->single_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div> -->
-                                    </div>
-                                @endif
+                                <div style="
+    /* display: flex; */
+    /* background: #9da7896e; */
+    /* align-content: center; */
+    /* align-items: center; */
+    /* padding: 2rem; */
+    /* border: none; */
+    /* flex-direction: row; */
+">
+<table style="
+    /* width: 20rem; */
+    /* text-align: center; */
+    /* float: right; */
+    flex-direction: column;
+    /* display: flex; */
+    /* margin: auto; */
+    /* border-top: transparent; */
+" class="table table-responsive">
+  <thead style="/* direction: rtl; */">
+    <tr style="
+    /* border: transparent; */
+">
+    <td colspan="3" class="r-padded medium-blue-text" style="
+    border-top: transparent;
+"></td>
+    
+        <td colspan="3" class="r-padded medium-blue-text" style="
+    border-top: transparent;
+"></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border-top: transparent;
+"></td>
+   </tr>
+       <tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    border-top: transparent;
+"><large><div id="print-foot"><i class="fas fa-male guest-icon" <="" i=""></i></div></large></td>
+    
+        <td class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    width: 2rem;
+    background: #e0dada;
+    /* padding: 0.4rem; */
+" colspan="3"><large>${{$item->single_dollar}}</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    background: #e0dada;
+    direction: ltr;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{$item->single}} LE</div></large></td>
+     
+    
+    </tr>
+        
+    <tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    /* background: #e0dada; */
+    border-top: transparent;
+"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+</large>
+<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+</td>
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    background: #e0dada;
+"><large>${{$item->double_dollar}}</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    direction: ltr;
+    background: #e0dada;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{$item->double}} LE</div></large></td>
+     
+    
+    </tr><tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    border-top: transparent;
+"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+</large>
+<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+    <large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+</td>
 
-                                @if ($item->double)
-                                    <div class="row align-items-end">
-                                        <div class="col-md-2">
-                                            <p class="medium-blue-text mb-0">Double</p>
-                                        </div>
-                                        <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0"> <span class="text-part1 side-title-gold">{{ $item->double }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div>
-                                       <!--  <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->double_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div> -->
-                                    </div>
-                                @endif
-                                @if ($item->triple)
-                                    <div class="row align-items-end">
-                                        <div class="col-md-2">
-                                            <p class="medium-blue-text mb-0">Triple</p>
-                                        </div>
-                                        <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0"> <span class="text-part1 side-title-gold">{{ $item->triple }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div>
-                                       <!--  <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->triple_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div> -->
-                                    </div>
-                                @endif
-                                @if ($item->quadruple)
-                                    <div class="row align-items-end">
-                                        <div class="col-md-2">
-                                            <p class="medium-blue-text mb-0">Quadruple</p>
-                                        </div>
-                                        <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0"> <span class="text-part1 side-title-gold">{{ $item->quadruple }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div>
-                                        <!-- <div class="col-md-5">
-                                            <p class="medium-blue-text mb-0">Weekends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }} EGP</span><span class="text-part2 dark-blue-text">/night</span></p>
-                                        </div> -->
-                                    </div>
-                                @endif
-                                @if ($item->price)
-                                    <p class="medium-blue-text mb-0">Price&#160;&#160;&#160;&#160;<span
-                                            class="text-part1 side-title-gold">+{{ $item->price }} EGP</span><span
-                                            class="text-part2 dark-blue-text">/night</span></p>
-                                @endif
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    background: #e0dada;
+"><large>${{$item->triple_dollar}}</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    direction: ltr;
+    background: #e0dada;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{$item->triple}} LE</div></large></td>
+     
+    
+    </tr>
+    
+    <tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    border-top: transparent;
+"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+</large>
+<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+    <large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+<large><i class="fas fa-male guest-icon" <="" i=""></i></large></td>
+
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    background: #e0dada;
+"><large>${{$item->quadruple_dollar}}</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    direction: ltr;
+    background: #e0dada;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{$item->quadruple}} LE</div></large></td>
+     
+    
+    </tr>
+       
+  </thead>
+  </table>
+      </div>
+
+                                
+                               
                                 <div class="d-flex justify-content-between w-50 my-3">
                                     @if ($item->sqm)
                                         <p class="mb-0 dark-blue-text"><span
@@ -275,59 +496,179 @@
                             </p>
                             <p class="medium-blue-text">{!! $item->body !!}</p>
                             <!-- <div class="d-flex justify-content-between w-50 my-3"> -->
-                                @if ($item->single)
-                                <div class="d-flex justify-content-between w-50 my-3">
-                                    <p class="medium-blue-text mb-0">Single &#160;&#160;&#160;&#160;
-                                         <span class="text-part1 side-title-gold">{{ $item->single }}
-                                            EGP</span><span class="text-part2 dark-blue-text">/night</span>
-                                      <!--   &#160;&#160;&#160;
-                                        Weekends <span class="text-part1 side-title-gold">{{ $item->single_end }}
-                                            EGP</span><span class="text-part2 dark-blue-text">/night</span> -->
-                                    </p>
-                                </div>
-                                @endif
+                            <div style="
+    /* display: flex; */
+    /* background: #9da7896e; */
+    /* align-content: center; */
+    /* align-items: center; */
+    /* padding: 2rem; */
+    /* border: none; */
+    /* flex-direction: row; */
+">
+<table style="
+    /* width: 20rem; */
+    /* text-align: center; */
+    /* float: right; */
+    flex-direction: column;
+    /* display: flex; */
+    /* margin: auto; */
+    /* border-top: transparent; */
+" class="table table-responsive">
+  <thead style="/* direction: rtl; */">
+    <tr style="
+    /* border: transparent; */
+">
+        
+    
+    
+        <td class="r-padded medium-blue-text" style="
+    border-top: transparent;
+    /* width: 100%; */
+    /* margin: 2rem; */
+    /* text-align: center; */
+    /* padding: 0 5rem; */
+" colspan="100000"><span style="
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    padding-left: 3rem;
+"></span></td>
+        
+   <td class="r-padded medium-blue-text" style="
+    border-top: transparent;
+    /* width: 100%; */
+    /* margin: 2rem; */
+    text-align: center;
+" colspan="100000"></td></tr>
+    <tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    border-top: transparent;
+"><large><div id="print-foot"><i class="fas fa-male guest-icon" <="" i=""></i></div></large></td>
+    
+        <td class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    width: 2rem;
+    background: #e0dada;
+    /* padding: 0.4rem; */
+" colspan="3"><large> ${{$item->single_dollar}}</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    background: #e0dada;
+    direction: ltr;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+"> {{$item->single}} LE</div></large></td>
+     
+    
+    </tr>
+    
+    <tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    /* background: #e0dada; */
+    border-top: transparent;
+"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+</large>
+<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+</td>
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    background: #e0dada;
+"><large>${{$item->double_dollar}}</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    direction: ltr;
+    background: #e0dada;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+"> {{$item->double}} LE</div></large></td>
+     
+    
+    </tr><tr style="
+    direction: rtl;
+">
+    <td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    border-top: transparent;
+"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+</large>
+<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+    <large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+</td>
 
-                                @if ($item->double)
-                                <div class="d-flex justify-content-between w-50 my-3">
-                                    <p class="medium-blue-text mb-0">Double &#160;&#160;&#160;&#160;
-                                         <span class="text-part1 side-title-gold">{{ $item->double }}
-                                            EGP</span><span class="text-part2 dark-blue-text">/night</span>
-                                       <!--  &#160;&#160;&#160;
-                                        Weekends <span class="text-part1 side-title-gold">{{ $item->double_end }}
-                                            EGP</span><span class="text-part2 dark-blue-text">/night</span> -->
-                                    </p>
-                                </div>
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    direction: ltr;
+    background: #e0dada;
+"><large>${{$item->triple_dollar}}</large></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    border: 1px solid #14284d;
+    text-align: center;
+    vertical-align: middle;
+    direction: ltr;
+    background: #e0dada;
+"><large><div id="print-foot" style="
+    /* direction: ltr; */
+">{{$item->triple}} LE</div></large></td>
 
-                                @endif
-                                @if ($item->triple)
-                                <div class="d-flex justify-content-between w-50 my-3">
-                                    <p class="medium-blue-text mb-0">Triple &#160;&#160;&#160;&#160;
-                                         <span class="text-part1 side-title-gold">{{ $item->triple }}
-                                            EGP</span><span class="text-part2 dark-blue-text">/night</span>
-                                        <!-- &#160;&#160;&#160;
-                                        Weekends <span class="text-part1 side-title-gold">{{ $item->triple_end }}
-                                            EGP</span><span class="text-part2 dark-blue-text">/night</span> -->
-                                    </p>
-                                </div>
-                                @endif
-                                @if ($item->quadruple)
-                                <div class="d-flex justify-content-between w-50 my-3">
-                                    <p class="medium-blue-text mb-0">Quadruple &#160;&#160;&#160;&#160;
-                                         <span class="text-part1 side-title-gold">{{ $item->quadruple }}
-                                            EGP</span><span class="text-part2 dark-blue-text">/night</span>
-                                       <!--  &#160;&#160;&#160;
-                                        Weekends <span class="text-part1 side-title-gold">{{ $item->quadruple_end }}
-                                            EGP</span><span class="text-part2 dark-blue-text">/night</span> -->
-                                    </p>
-                                </div>
-                                @endif
-                                @if ($item->price)
-                                <div class="d-flex justify-content-between w-50 my-3">
-                                    <p class="medium-blue-text mb-0">Price&#160;&#160;&#160;&#160;<span
-                                            class="text-part1 side-title-gold">+{{ $item->price }} EGP</span><span
-                                            class="text-part2 dark-blue-text">/night</span></p>
-                                </div>
-                                @endif
+     
+    
+    </tr>
+    
+    <tr style="
+    direction: rtl;
+">
+    
+<td colspan="3" class="l-padded medium-blue-text" style="
+    text-align: center;
+    /* display: flex; */
+    border-top: transparent;
+">
+
+    
+</td>
+    
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    padding: 0.3rem;
+    font-size: 14px;
+    text-align: center;
+"><p style="
+    color: #e0cd95;
+">(Non-Resident)</p></td>
+        <td colspan="3" class="l-padded medium-blue-text" style="
+    padding: 0.3rem;
+    font-size: 14px;
+    text-align: center;
+"><div id="print-foot" style="
+    /* direction: ltr; */
+    color: #e0cd95;
+">(Resident)</div><p></p></td>
+     
+    
+    </tr>
+    
+       
+  </thead>
+  </table>
+      </div>
                             <!-- </div> -->
                             <div class="d-flex justify-content-between w-50 my-3">
                                 @if ($item->sqm)
