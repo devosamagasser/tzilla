@@ -599,7 +599,9 @@
 "> {{$item->double}} LE</div></large></td>
      
     
-    </tr><tr style="
+    </tr>
+    @if ($item->triple != 0)
+    <tr style="
     direction: rtl;
 ">
     <td colspan="3" class="l-padded medium-blue-text" style="
@@ -632,7 +634,7 @@
      
     
     </tr>
-    
+    @endif
     <tr style="
     direction: rtl;
 ">

@@ -144,7 +144,9 @@
 "> {{$item->double}} LE</div></large></td>
      
     
-    </tr><tr style="
+    </tr>
+    @if ($item->triple != 0)
+    <tr style="
     direction: rtl;
 ">
     <td colspan="3" class="l-padded medium-blue-text" style="
@@ -157,7 +159,7 @@
     <large><i class="fas fa-male guest-icon" <="" i=""></i></large>
 </td>
 
-    
+
         <td colspan="3" class="l-padded medium-blue-text" style="
     border: 1px solid #14284d;
     text-align: center;
@@ -177,7 +179,7 @@
      
     
     </tr>
-    
+    @endif
     <tr style="
     direction: rtl;
 ">
@@ -283,7 +285,9 @@
 ">{{$item->double_end}} LE</div></large></td>
      
     
-    </tr><tr style="
+    </tr>
+    @if ($item->triple_end != 0)
+    <tr style="
     direction: rtl;
 ">
     
@@ -307,6 +311,7 @@
      
     
     </tr>
+    @endif
     <tr style="
     direction: rtl;
 ">
@@ -497,7 +502,10 @@
 "> {{$item->double}} LE</div></large></td>
      
     
-    </tr><tr style="
+    </tr>
+    
+    @if ($item->triple != 0)
+    <tr style="
     direction: rtl;
 ">
     <td colspan="3" class="l-padded medium-blue-text" style="
@@ -530,7 +538,7 @@
      
     
     </tr>
-    
+    @endif
     <tr style="
     direction: rtl;
 ">
@@ -636,7 +644,9 @@
 ">{{$item->double_end}} LE</div></large></td>
      
     
-    </tr><tr style="
+    </tr>
+    @if ($item->triple_end != 0)
+    <tr style="
     direction: rtl;
 ">
     
@@ -660,6 +670,7 @@
      
     
     </tr>
+    @endif
     <tr style="
     direction: rtl;
 ">
@@ -838,7 +849,9 @@
 "> {{$item->double}} LE</div></large></td>
      
     
-    </tr><tr style="
+    </tr>
+    @if ($item->triple != 0)
+    <tr style="
     direction: rtl;
 ">
     <td colspan="3" class="l-padded medium-blue-text" style="
@@ -871,7 +884,7 @@
      
     
     </tr>
-    
+    @endif
     <tr style="
     direction: rtl;
 ">
@@ -977,7 +990,9 @@
 ">{{$item->double_end}} LE</div></large></td>
      
     
-    </tr><tr style="
+    </tr>
+    @if ($item->triple_end != 0)
+    <tr style="
     direction: rtl;
 ">
     
@@ -1001,6 +1016,7 @@
      
     
     </tr>
+    @endif
     <tr style="
     direction: rtl;
 ">
