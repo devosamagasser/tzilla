@@ -58,7 +58,7 @@
             
      <div style="margin:0 0.2rem"></div>
             <div style="display: flex;justify-content: center;margin: 0.5rem 0;">
-                <a href="tel:1095708771" class="social-footer" target="_blank"><i class="fas fa-phone"></i> </a>
+                <a href="tel:01095708771" class="social-footer" target="_blank"><i class="fas fa-phone"></i> </a>
             </div>
      <div style="margin:0 0.2rem"></div><div style="margin:0 0.2rem"></div>
             

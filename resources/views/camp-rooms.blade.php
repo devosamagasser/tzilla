@@ -211,17 +211,19 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width: 6rem;
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
     font-size: 14px;
+    width: 6rem;
     text-align: center;
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
      
     
     </tr>
@@ -459,17 +461,19 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+     width: 6rem;
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+     width: 6rem;
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
 
     </tr>
     </tr> 
@@ -678,17 +682,19 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width: 6rem;
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width: 6rem;
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
      
     
     </tr>

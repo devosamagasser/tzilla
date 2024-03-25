@@ -37,7 +37,7 @@
                             <p class="side-double-line-blue side-title-darkBlue"><span
                                     class="side-title-lightBlue">{{ $item->title }}</span></p>
                             <p class="medium-blue-text">{!! $item->body !!}</p>
-                            <div style="
+                            <div class="mob" style="
     display: flex;
     /* background: #9da7896e; */
     /* align-content: center; */
@@ -55,11 +55,11 @@
     /* display: flex; */
     /* margin: auto; */
     /* border-top: transparent; */
-" class="table table-responsive">
-  <thead style="/* direction: rtl; */">
-    <tr style="
-    /* border: transparent; */
-">
+    " class="table table-responsive">
+        <thead style="/* direction: rtl; */">
+            <tr style="
+            /* border: transparent; */
+            ">
         
     
     
@@ -82,13 +82,12 @@
     /* margin: 2rem; */
     text-align: center;
 " colspan="100000"></td></tr>
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     <td colspan="3" class="l-padded medium-blue-text" style="
     text-align: center;
     border-top: transparent;
-"><large><div id="print-foot"><i class="fas fa-male guest-icon" <="" i=""></i></div></large></td>
+     border-left:transparent;
+"><large><div id="print-foot"><i class="fas fa-male guest-icon" ></i></div></large></td>
     
         <td class="l-padded medium-blue-text" style="
     border: 1px solid #14284d;
@@ -111,17 +110,16 @@
     
     </tr>
     
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     <td colspan="3" class="l-padded medium-blue-text" style="
     text-align: center;
     /* display: flex; */
     /* background: #e0dada; */
     border-top: transparent;
-"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+     border-left:transparent;
+"><large><i class="fas fa-male guest-icon"></i>
 </large>
-<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+<large><i class="fas fa-male guest-icon"></i></large>
 </td>
     
         <td colspan="3" class="l-padded medium-blue-text" style="
@@ -141,17 +139,16 @@
 "> {{$item->double}} LE</div></large></td>
      
     
-    </tr><tr style="
-    direction: rtl;
-">
+    </tr><tr >
     <td colspan="3" class="l-padded medium-blue-text" style="
     text-align: center;
     /* display: flex; */
+     border-left:transparent;
     border-top: transparent;
-"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+"><large><i class="fas fa-male guest-icon" ></i>
 </large>
-<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
-    <large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+<large><i class="fas fa-male guest-icon" ></i></large>
+    <large><i class="fas fa-male guest-icon" ></i></large>
 </td>
 
     
@@ -175,9 +172,7 @@
     
     </tr>
     
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     
 <td colspan="3" class="l-padded medium-blue-text" style="
     text-align: center;
@@ -192,17 +187,19 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
      
     
     </tr>
@@ -210,6 +207,7 @@
        
   </thead>
   </table><table style="
+  
     /* width: 20rem; */
     /* text-align: center; */
     /* float: right; */
@@ -217,7 +215,7 @@
     /* display: flex; */
     /* margin: auto; */
     /* border-top: transparent; */
-" class="table table-responsive">
+" class="table table-responsive mob-marg">
     
   <thead style="/* direction: rtl; */">
     <tr style="
@@ -232,9 +230,7 @@
 "><div>Weekend
 </div></td>
    </tr>
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     
     
         <td class="l-padded medium-blue-text" style="
@@ -258,9 +254,7 @@
     
     </tr>
     
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     
     
         <td colspan="3" class="l-padded medium-blue-text" style="
@@ -280,9 +274,7 @@
 ">{{$item->double_end}} LE</div></large></td>
      
     
-    </tr><tr style="
-    direction: rtl;
-">
+    </tr><tr >
     
 
     
@@ -304,9 +296,7 @@
      
     
     </tr>
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     
 
     
@@ -314,17 +304,20 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
+
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
      
     
     </tr>
@@ -386,7 +379,7 @@
                             <!-- <p class="medium-blue-text mb-0">&#160;&#160;&#160;&#160;<span
                                     class="text-part1 side-title-lightBlue">{{ $item->week_day }} EGP</span><span
                                     class="text-part2 dark-blue-text">/night</span></p> -->
-                                    <div style="
+                                    <div class="mob" style="
     display: flex;
     /* background: #9da7896e; */
     /* align-content: center; */
@@ -431,13 +424,12 @@
     /* margin: 2rem; */
     text-align: center;
 " colspan="100000"></td></tr>
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     <td colspan="3" class="l-padded medium-blue-text" style="
     text-align: center;
     border-top: transparent;
-"><large><div id="print-foot"><i class="fas fa-male guest-icon" <="" i=""></i></div></large></td>
+     border-left:transparent;
+"><large><div id="print-foot"><i class="fas fa-male guest-icon" ></i></div></large></td>
     
         <td class="l-padded medium-blue-text" style="
     border: 1px solid #14284d;
@@ -460,17 +452,16 @@
     
     </tr>
     
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     <td colspan="3" class="l-padded medium-blue-text" style="
     text-align: center;
     /* display: flex; */
     /* background: #e0dada; */
     border-top: transparent;
-"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+     border-left:transparent;
+"><large><i class="fas fa-male guest-icon" ></i>
 </large>
-<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+<large><i class="fas fa-male guest-icon" ></i></large>
 </td>
     
         <td colspan="3" class="l-padded medium-blue-text" style="
@@ -490,17 +481,16 @@
 "> {{$item->double}} LE</div></large></td>
      
     
-    </tr><tr style="
-    direction: rtl;
-">
+    </tr><tr >
     <td colspan="3" class="l-padded medium-blue-text" style="
     text-align: center;
     /* display: flex; */
     border-top: transparent;
-"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+     border-left:transparent;
+"><large><i class="fas fa-male guest-icon" ></i>
 </large>
-<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
-    <large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+<large><i class="fas fa-male guest-icon"  ></i></large>
+    <large><i class="fas fa-male guest-icon"  ></i></large>
 </td>
 
     
@@ -524,9 +514,7 @@
     
     </tr>
     
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     
 <td colspan="3" class="l-padded medium-blue-text" style="
     text-align: center;
@@ -541,17 +529,20 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
+
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
      
     
     </tr>
@@ -559,6 +550,7 @@
        
   </thead>
   </table><table style="
+  
     /* width: 20rem; */
     /* text-align: center; */
     /* float: right; */
@@ -566,7 +558,7 @@
     /* display: flex; */
     /* margin: auto; */
     /* border-top: transparent; */
-" class="table table-responsive">
+" class="table table-responsive mob-marg">
     
   <thead style="/* direction: rtl; */">
     <tr style="
@@ -581,9 +573,7 @@
 "><div>Weekend
 </div></td>
    </tr>
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     
     
         <td class="l-padded medium-blue-text" style="
@@ -607,9 +597,7 @@
     
     </tr>
     
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     
     
         <td colspan="3" class="l-padded medium-blue-text" style="
@@ -629,9 +617,7 @@
 ">{{$item->double_end}} LE</div></large></td>
      
     
-    </tr><tr style="
-    direction: rtl;
-">
+    </tr><tr >
     
 
     
@@ -653,9 +639,7 @@
      
     
     </tr>
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     
 
     
@@ -663,17 +647,20 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
+
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
      
     
     </tr>
@@ -723,7 +710,7 @@
                 <!-- <p class="medium-blue-text mb-0">&#160;&#160;&#160;&#160;<span
                         class="text-part1 side-title-lightBlue">{{ $item->week_day }} EGP</span><span
                         class="text-part2 dark-blue-text">/night</span></p> -->
-                        <div style="
+                        <div  class="mob" style="
     display: flex;
     /* background: #9da7896e; */
     /* align-content: center; */
@@ -768,13 +755,12 @@
     /* margin: 2rem; */
     text-align: center;
 " colspan="100000"></td></tr>
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     <td colspan="3" class="l-padded medium-blue-text" style="
     text-align: center;
     border-top: transparent;
-"><large><div id="print-foot"><i class="fas fa-male guest-icon" <="" i=""></i></div></large></td>
+     border-left:transparent;
+"><large><div id="print-foot"><i class="fas fa-male guest-icon"  ></i></div></large></td>
     
         <td class="l-padded medium-blue-text" style="
     border: 1px solid #14284d;
@@ -797,17 +783,16 @@
     
     </tr>
     
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     <td colspan="3" class="l-padded medium-blue-text" style="
     text-align: center;
     /* display: flex; */
     /* background: #e0dada; */
     border-top: transparent;
-"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+    border-left:transparent;
+"><large><i class="fas fa-male guest-icon"  ></i>
 </large>
-<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+<large><i class="fas fa-male guest-icon"  ></i></large>
 </td>
     
         <td colspan="3" class="l-padded medium-blue-text" style="
@@ -827,17 +812,16 @@
 "> {{$item->double}} LE</div></large></td>
      
     
-    </tr><tr style="
-    direction: rtl;
-">
+    </tr><tr >
     <td colspan="3" class="l-padded medium-blue-text" style="
     text-align: center;
     /* display: flex; */
     border-top: transparent;
-"><large><i class="fas fa-male guest-icon" <="" i=""></i>
+    border-left:transparent;
+"><large><i class="fas fa-male guest-icon"  ></i>
 </large>
-<large><i class="fas fa-male guest-icon" <="" i=""></i></large>
-    <large><i class="fas fa-male guest-icon" <="" i=""></i></large>
+<large><i class="fas fa-male guest-icon"  ></i></large>
+    <large><i class="fas fa-male guest-icon"  ></i></large>
 </td>
 
     
@@ -861,9 +845,7 @@
     
     </tr>
     
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     
 <td colspan="3" class="l-padded medium-blue-text" style="
     text-align: center;
@@ -878,17 +860,20 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
+
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
      
     
     </tr>
@@ -896,6 +881,7 @@
        
   </thead>
   </table><table style="
+  
     /* width: 20rem; */
     /* text-align: center; */
     /* float: right; */
@@ -903,7 +889,7 @@
     /* display: flex; */
     /* margin: auto; */
     /* border-top: transparent; */
-" class="table table-responsive">
+" class="table table-responsive mob-marg" >
     
   <thead style="/* direction: rtl; */">
     <tr style="
@@ -918,9 +904,7 @@
 "><div>Weekend
 </div></td>
    </tr>
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     
     
         <td class="l-padded medium-blue-text" style="
@@ -944,9 +928,7 @@
     
     </tr>
     
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     
     
         <td colspan="3" class="l-padded medium-blue-text" style="
@@ -966,9 +948,7 @@
 ">{{$item->double_end}} LE</div></large></td>
      
     
-    </tr><tr style="
-    direction: rtl;
-">
+    </tr><tr >
     
 
     
@@ -990,9 +970,7 @@
      
     
     </tr>
-    <tr style="
-    direction: rtl;
-">
+    <tr >
     
 
     
@@ -1000,17 +978,20 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
+
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
      
     
     </tr>

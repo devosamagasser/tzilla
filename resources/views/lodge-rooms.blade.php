@@ -40,7 +40,7 @@
                             <!-- <p class="medium-blue-text mb-0">&#160;&#160;&#160;&#160;<span
                                     class="text-part1 side-title-green"> {{ $item->weeK_day }} EGP</span><span
                                     class="text-part2 dark-blue-text">/night</span></p> -->
-                                    <div style="
+                                    <div class="mob" style="
     display: flex;
     /* background: #9da7896e; */
     /* align-content: center; */
@@ -197,17 +197,20 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
+
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
      
     
     </tr>
@@ -222,7 +225,7 @@
     /* display: flex; */
     /* margin: auto; */
     /* border-top: transparent; */
-" class="table table-responsive">
+" class="table table-responsive mob-marg">
     
   <thead style="/* direction: rtl; */">
     <tr style="
@@ -322,17 +325,19 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width: 6rem;
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width: 6rem;
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
      
     
     </tr>
@@ -398,7 +403,7 @@
                             <!-- <p class="medium-blue-text mb-0">&#160;&#160;&#160;&#160;<span
                                     class="text-part1 side-title-green"> {{ $item->weeK_day }} EGP</span><span
                                     class="text-part2 dark-blue-text">/night</span></p> -->
-                                    <div style="
+                                    <div class="mob" style="
     display: flex;
     /* background: #9da7896e; */
     /* align-content: center; */
@@ -556,17 +561,20 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
+
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
      
     
     </tr>
@@ -581,7 +589,7 @@
     /* display: flex; */
     /* margin: auto; */
     /* border-top: transparent; */
-" class="table table-responsive">
+" class="table table-responsive mob-marg">
     
   <thead style="/* direction: rtl; */">
     <tr style="
@@ -681,17 +689,19 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
+    width:6rem;
     font-size: 14px;
     text-align: center;
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
      
     
     </tr>
@@ -745,7 +755,8 @@
                 <!-- <p class="medium-blue-text mb-0">Weekend&#160;&#160;&#160;&#160;<span
                         class="text-part1 side-title-green">{{ $item->week_end }} EGP</span><span
                         class="text-part2 dark-blue-text">/night</span></p> -->
-                        <div style="
+                        <div   class="mob" style="
+                        
     display: flex;
     /* background: #9da7896e; */
     /* align-content: center; */
@@ -902,17 +913,19 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
      
     
     </tr>
@@ -927,7 +940,7 @@
     /* display: flex; */
     /* margin: auto; */
     /* border-top: transparent; */
-" class="table table-responsive">
+" class="table table-responsive mob-marg">
     
   <thead style="/* direction: rtl; */">
     <tr style="
@@ -1027,17 +1040,20 @@
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
 "><p style="
     color: #e0cd95;
-">(Non-Resident)</p></td>
+">(Foreigners)</p></td>
         <td colspan="3" class="l-padded medium-blue-text" style="
     padding: 0.3rem;
     font-size: 14px;
     text-align: center;
+    width:6rem;
+
 "><div id="print-foot" style="
     /* direction: ltr; */
     color: #e0cd95;
-">(Resident)</div><p></p></td>
+">(Residents)</div><p></p></td>
      
     
     </tr>
