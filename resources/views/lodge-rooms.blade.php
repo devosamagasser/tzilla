@@ -101,7 +101,7 @@
                                 {{ $item->body }}
                             </p>
                             <div class="switch-mobile" style=" display: flex; justify-content: space-evenly; align-items: center;">
-                                <span>Residents</span>
+                                <span>Egyptians</span>
                                     <label class="switch">
                               <input type="checkbox" id='currencyCheckboxMobile{{$item->id}}' class='currencyCheckboxMobile'>
                               <span class="slider round"></span>
@@ -433,7 +433,7 @@
                                 {{ $item->body }}
                             </p>
                             <div class="switch-mobile" style=" display: flex; justify-content: space-evenly; align-items: center;">
-                                <span>Residents</span>
+                                <span>Egyptians</span>
                                     <label class="switch">
                               <input type="checkbox" id='currencyCheckbox{{$item->id}}' class='currencyCheckbox'>
                               <span class="slider round"></span>
@@ -749,7 +749,7 @@
                 </p>
                 <p class="medium-blue-text">{{ $item->body }}.</p>
                 <div class="switch-mobile" style=" display: flex; justify-content: space-evenly; align-items: center;">
-                    <span>Residents</span>
+                    <span>Egyptians</span>
                         <label class="switch">
                   <input type="checkbox" id='currencyCheckbox{{$item->id}}' class='currencyCheckbox'>
                   <span class="slider round"></span>
