@@ -48,7 +48,7 @@ class HomeController extends Controller
         } elseif ($contact->type == "Tzila Lodge") {
             Mail::to('lodge@tzila.com')->send(new ContactMail($contact));
         } elseif ($contact->type == "Tzila Camp") {
-            Mail::to('resevations@tzila.com')->send(new ContactMail($contact));
+            Mail::to('Reservations@tzila.com')->send(new ContactMail($contact));
         }
         
         // dd($request->all());

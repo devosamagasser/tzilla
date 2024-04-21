@@ -764,6 +764,14 @@
             <div class="modal-dialog modal-dialog-centered" role="document">
                 <div class="modal-content form-modal">
                     <div class="modal-body">
+                        @if (count($errors) > 0)
+                        @foreach ($errors->all() as $error)
+                        <div class="alert alert-danger">
+                            {{$error}}
+                        </div>
+                        @endforeach
+                       
+                    @endif
                         <form action="{{ route('camp-rooms-book',['id'=>$item->id]) }}" method="POST" id="booking_form">
                             @csrf
                             <div class="row">
