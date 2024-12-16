@@ -8,6 +8,8 @@
 
 <script type="text/javascript " src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js "></script>
 <script src="https://ajax.aspnetcdn.com/ajax/jquery.validate/1.11.1/jquery.validate.min.js"></script>
+ <script src="https://www.google.com/recaptcha/api.js"></script>
+
 
 <script src="{{ asset('assets/js/datePicker.js') }}"></script>
 
@@ -171,5 +173,10 @@
         });
     });
 </script>
+ <script>
+   function onSubmit(token) {
+     document.getElementById("contact-form").submit();
+   }
+ </script>
 
 </html>

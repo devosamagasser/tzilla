@@ -49,6 +49,12 @@ class ContactMail extends Mailable
         );
     }
 
+    public function build()
+    {
+        return $this->view('mails.contact')
+                    ->subject('Contact Mail - ' . $this->details->type);
+    }
+
     /**
      * Get the attachments for the message.
      *

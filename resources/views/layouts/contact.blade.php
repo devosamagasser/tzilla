@@ -13,7 +13,7 @@
                     {{ Session::get('success') }}
                 </div>
             @endif
-            <form action="{{ route('contact') }}" method="POST" class="contact-form my-3 mt-5">
+            <form action="{{ route('contact') }}" method="POST" class="contact-form my-3 mt-5" id="contact-form">
                 @csrf
                 <div class="row mb-2">
                     <div class="col">
@@ -75,7 +75,9 @@
 
                 <div class="row mb-2 my-5">
                     <div class="col text-center">
-                        <button class="mid-dark-blue-btn">Submit</button>
+                        <button class="mid-dark-blue-btn g-recaptcha" 
+                        data-sitekey="6Le6olYqAAAAAFuBeLALkX3i1qOLYqWZe5gUc8v8" data-callback='onSubmit' 
+                        data-action='submit'>Submit</button>
                     </div>
                 </div>
             </form>
