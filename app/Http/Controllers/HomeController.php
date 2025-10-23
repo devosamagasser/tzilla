@@ -50,7 +50,7 @@ class HomeController extends Controller
         } elseif ($contact->type == "Tzila Camp") {
             Mail::to('Reservations@tzila.com')->send(new ContactMail($contact));
         }
-        
+
         // dd($request->all());
         return back()->with('success', 'Welcome to the family!');
     }
@@ -120,19 +120,19 @@ class HomeController extends Controller
     {
         return view('contact-us');
 
-    } 
+    }
       public function sendRequest()
     {
         return view('request');
 
-    } 
+    }
     public function sendContactUs(Request $request)
     {
         Con::create($request->all());
 
         return back()->with('success', 'Thank you for contacting me!');
     }
-    
+
     public function send(Request $request)
     {
         $request_data = RequestData::create([
